@@ -1,0 +1,23 @@
+==============================================================================
+Can AI ‘Rot Your Brain’? - Speaking   (lesson_id=636ae240801240faa49b3cda741161c8)
+主题: Technology / Outsmarting AI Hallucinations   状态: new   发布日期: 14 Dec (Mon)   截止: 30 Jun (Wed)
+==============================================================================
+
+## Easy?   (满分 100%)   
+### Introduction
+  [1] (fillin) Complete the sentences, using the correct word from the options given. Each word can be used only once.
+       • The findings were [[unsettling]], showing a dramatic drop in brain activity for ChatGPT users.
+  [2] (fillin) Complete the sentences, using the correct word from the options given. Each word can be used only once.
+       • They relied on the AI platform as a mental [[crutch]] instead of as a tool.
+  [3] (fillin) Complete the sentences, using the correct word from the options given. Each word can be used only once.
+       • A recent study examined how using AI affects human [[cognition]].
+  [4] (fillin) Complete the sentences, using the correct word from the options given. Each word can be used only once.
+       • The study raises questions about AI potentially [[rewiring]] our brains for less effortful thought.
+  [5] (fillin) Complete the sentences, using the correct word from the options given. Each word can be used only once.
+       • The speaker concludes that this dependency could cause people to lose their intellectual [[edge]].
+  [6] (fillin) Complete the sentences, using the correct word from the options given. Each word can be used only once.
+       • The group using only search engines displayed a [[moderate]] amount of neural engagement.
+  [7] (fillin) Complete the sentences, using the correct word from the options given. Each word can be used only once.
+       • The ChatGPT-only group showed very little mental [[processing]] of the information in their essays.
+  [8] (fillin) Complete the sentences, using the correct word from the options given. Each word can be used only once.
+       • When the brain-only group was finally given AI, their brain activity [[surged]] as they actively engaged with the tool.

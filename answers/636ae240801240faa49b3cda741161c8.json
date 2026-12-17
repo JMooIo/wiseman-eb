@@ -1,0 +1,189 @@
+{
+ "meta": {
+  "lesson_id": "636ae240801240faa49b3cda741161c8",
+  "title": "Can AI ‘Rot Your Brain’? - Speaking",
+  "theme": "Technology",
+  "module": "Outsmarting AI Hallucinations",
+  "release": "14 Dec (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Can AI 'Rot Your Brain'?",
+  "level": "Level 5",
+  "type": "speaking",
+  "seed": 45,
+  "groups": [
+   {
+    "name": "Easy?",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The findings were [[unsettling]], showing a dramatic drop in brain activity for ChatGPT users.",
+          "blanks": [
+           {
+            "answer": "unsettling",
+            "alternatives": [
+             "unsettling"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• They relied on the AI platform as a mental [[crutch]] instead of as a tool.",
+          "blanks": [
+           {
+            "answer": "crutch",
+            "alternatives": [
+             "crutch"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• A recent study examined how using AI affects human [[cognition]].",
+          "blanks": [
+           {
+            "answer": "cognition",
+            "alternatives": [
+             "cognition"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The study raises questions about AI potentially [[rewiring]] our brains for less effortful thought.",
+          "blanks": [
+           {
+            "answer": "rewiring",
+            "alternatives": [
+             "rewiring"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The speaker concludes that this dependency could cause people to lose their intellectual [[edge]].",
+          "blanks": [
+           {
+            "answer": "edge",
+            "alternatives": [
+             "edge"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The group using only search engines displayed a [[moderate]] amount of neural engagement.",
+          "blanks": [
+           {
+            "answer": "moderate",
+            "alternatives": [
+             "moderate"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The ChatGPT-only group showed very little mental [[processing]] of the information in their essays.",
+          "blanks": [
+           {
+            "answer": "processing",
+            "alternatives": [
+             "processing"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• When the brain-only group was finally given AI, their brain activity [[surged]] as they actively engaged with the tool.",
+          "blanks": [
+           {
+            "answer": "surged",
+            "alternatives": [
+             "surged"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/outsmarting_ai_hallucinations/eb05_can_ai_rot_your_brain_speaking/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "lesson_id": "4d5b83ddb66f4024bbd6b7be6f48d41e",
+  "title": "The Perfection Paradox - Writing",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 1: Recharge in the 852: Movement, Mindset, and Screen Time",
+  "release": "5 Oct (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "The Perfection Paradox",
+  "level": "Level 5",
+  "type": "writing",
+  "seed": 78,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Complete the paragraph, using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "For many teenagers, social media is (1) [[woven into]] everyday life. Although it helps young people connect, feeds can present an (2) [[idealised/idealized]] version of reality. These images may make ordinary experiences seem (3) [[inadequate]] and (4) [[reinforce/trigger]] insecurity. Some students scroll (5) [[compulsively]], and certain posts can (6) [[trigger/reinforce]] anxiety. Despite its risks, online communities can also provide support. Students can choose accounts (7) [[deliberately]] and take a short digital (8) [[detox]] when they need a break. Social media can be useful, though, when it supports rather than undermines well-being. In spite of feeling pressure to stay online, students can set limits on their screen time.",
+          "blanks": [
+           {
+            "answer": "woven into",
+            "alternatives": [
+             "woven into"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "idealised/idealized",
+            "alternatives": [
+             "idealised",
+             "idealized"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "inadequate",
+            "alternatives": [
+             "inadequate"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "reinforce/trigger",
+            "alternatives": [
+             "reinforce",
+             "trigger"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "compulsively",
+            "alternatives": [
+             "compulsively"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "trigger/reinforce",
+            "alternatives": [
+             "trigger",
+             "reinforce"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "deliberately",
+            "alternatives": [
+             "deliberately"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "detox",
+            "alternatives": [
+             "detox"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/recharge_in_the_852_movement_mindset_and_screen_time/eb05_the_perfection_paradox_writing/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

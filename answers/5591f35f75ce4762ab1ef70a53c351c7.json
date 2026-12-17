@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "lesson_id": "5591f35f75ce4762ab1ef70a53c351c7",
+  "title": "Beyond Rescue - Writing",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 2: Behind the Call: Scams, Trafficking and Technology",
+  "release": "23 Nov (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Beyond Rescue",
+  "level": "Level 5",
+  "type": "writing",
+  "seed": 12,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct words and phrases from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "A job advertisement looked (1) [[convincing]] and promised a high salary. Furthermore, the recruiter used these promises to (2) [[deceive]] people and draw them into a scam. Later, the authorities began investigating the (3) [[fraud]].",
+          "blanks": [
+           {
+            "answer": "convincing",
+            "alternatives": [
+             "convincing"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "deceive",
+            "alternatives": [
+             "deceive"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "fraud",
+            "alternatives": [
+             "fraud"
+            ],
+            "selection": null
+           }
+          ]
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "However, the initial (4) [[relief]] of being rescued did not immediately solve every problem. Some survivors felt (5) [[ashamed]] about what had happened, even though they had been tricked. In addition, they might also be (6) [[vulnerable]] if they had lost their documents, money, or access to support. Consequently, families and support workers must step in to help survivors begin to rebuild their lives and seek (7) [[justice]].",
+          "blanks": [
+           {
+            "answer": "relief",
+            "alternatives": [
+             "relief"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "ashamed",
+            "alternatives": [
+             "ashamed"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "vulnerable",
+            "alternatives": [
+             "vulnerable"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "justice",
+            "alternatives": [
+             "justice"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/behind_the_call_scams_trafficking_and_technology/eb05_beyond_rescue_writing/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

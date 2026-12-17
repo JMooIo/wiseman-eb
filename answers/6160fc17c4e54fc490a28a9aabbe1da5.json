@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "lesson_id": "6160fc17c4e54fc490a28a9aabbe1da5",
+  "title": "Love vs. Attraction - Speaking",
+  "theme": "The Individual and Society",
+  "module": "Navigating Respectful Relationships",
+  "release": "30 Nov (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Love vs. Attraction",
+  "level": "Level 5",
+  "type": "speaking",
+  "seed": 10,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• As Emma stood backstage, waiting for her cue, she felt an overwhelming [[adrenaline rush]], her heart racing with excitement and nerves.",
+          "blanks": [
+           {
+            "answer": "adrenaline rush",
+            "alternatives": [
+             "adrenaline rush"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• When she finally stepped out onto the stage, she noticed the [[subtle]] changes in the audience's mood as her performance began to capture their attention.",
+          "blanks": [
+           {
+            "answer": "subtle",
+            "alternatives": [
+             "subtle"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• The scene she was acting out was [[picture-perfect/picture perfect]] as if it had been taken straight from a movie.",
+          "blanks": [
+           {
+            "answer": "picture-perfect/picture perfect",
+            "alternatives": [
+             "picture-perfect",
+             "picture perfect"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• However, as the play went on, Emma's character was tasked with [[confronting]] difficult truths about her past.",
+          "blanks": [
+           {
+            "answer": "confronting",
+            "alternatives": [
+             "confronting"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• Through the powerful dialogue, her character focused on [[mending]] relationships that had been broken.",
+          "blanks": [
+           {
+            "answer": "mending",
+            "alternatives": [
+             "mending"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• By the end of the play, it was clear that true love, like her character had found, was [[built on the foundation of]] trust and understanding, not mere attraction.",
+          "blanks": [
+           {
+            "answer": "built on the foundation of",
+            "alternatives": [
+             "built on the foundation of"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• In the final moments, her character stood [[at ease]], no longer burdened by her past.",
+          "blanks": [
+           {
+            "answer": "at ease",
+            "alternatives": [
+             "at ease"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• The performance showed that real love, unlike a fleeting crush, is not [[easily discarded]]; it remains strong through time.",
+          "blanks": [
+           {
+            "answer": "easily discarded",
+            "alternatives": [
+             "easily discarded"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/navigating_respectful_relationships/eb05_love_vs_attraction_speaking/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

@@ -1,0 +1,625 @@
+{
+ "meta": {
+  "lesson_id": "36f52451eb804c759acd740e2fcd162a",
+  "title": "The Pursuit of Happiness - Listening",
+  "theme": "The Individual and Society",
+  "module": "The Art and Science of Happiness",
+  "release": "12 Oct (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "The Pursuit of Happiness",
+  "level": "Level 5",
+  "type": "listening",
+  "seed": 44,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "85",
+    "description": "There are 8 questions. You can get a max of 85%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "What does the narrator tell us some people believe about the meaning of life?",
+        "options": [
+         "that there is one single meaning of life",
+         "that there is no meaning at all",
+         "that we should be happy above all else",
+         "that life never has any purpose"
+        ],
+        "correct_raw": "V",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "that there is one single meaning of life"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the beginning of the video: 'Some people believe that there is one single meaning of life.'"
+       },
+       {
+        "type": "smc",
+        "text": "At the beginning of the video, what adjective is used to mean 'of or relating to the universe'?",
+        "options": [
+         "plan",
+         "discovery",
+         "comic",
+         "cosmic"
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "cosmic"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the beginning of the video: '… human beings are part of some larger cosmic plan.'"
+       },
+       {
+        "type": "smc",
+        "text": "Humanists believe the universe was created for a specific purpose.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "C",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the beginning of the video: 'Some people believe… the universe was created for a purpose… some larger cosmic plan… A humanist view of meaning in life is different. Humanists do not see that there is any obvious purpose to the universe…'"
+       },
+       {
+        "type": "smc",
+        "text": "According to the humanist approach, where do we find meaning in life?",
+        "options": [
+         "in the universe",
+         "from God",
+         "in our own lives",
+         "out in space"
+        ],
+        "correct_raw": "T",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "in our own lives"
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the beginning of the video: 'Meaning is not something out there waiting to be discovered, but something we create in our own lives.'"
+       },
+       {
+        "type": "smc",
+        "text": "The narrator Stephen Fry describes the universe as:",
+        "options": [
+         "vast and old",
+         "ours",
+         "small",
+         "spacious"
+        ],
+        "correct_raw": "V",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "vast and old"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the middle of the video: 'And although this vast and incredibly old universe was not created for us...'"
+       },
+       {
+        "type": "smc",
+        "text": "What DOESN'T Steven Fry mention as being something bigger than ourselves that we are all connected to?",
+        "options": [
+         "nature",
+         "family and community",
+         "a past tradition",
+         "happiness"
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "happiness"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the middle of the video: '… all of us are connected to something bigger than ourselves, whether it is family and community, a tradition stretching into the past… or the beautiful, wider natural world on which we were born and our species evolved.' The 'wider natural world' is the same as 'nature'."
+       },
+       {
+        "type": "smc",
+        "text": "What does Steven Fry mean when he says there are 'no simple recipes for living'?",
+        "options": [
+         "Cooking is hard work.",
+         "Everybody will find happiness in life in their own unique way.",
+         "Life is easy if we follow a strict set of instructions.",
+         "We should all be the same."
+        ],
+        "correct_raw": "C",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "Everybody will find happiness in life in their own unique way."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the middle of the video: 'There are no simple recipes for living that are applicable to all people.' This implies that there are no standard instructions for all of us to follow. Instead, each person will have their own way to live their lives, with their own meaning and their own path to happiness."
+       },
+       {
+        "type": "smc",
+        "text": "What interest is NOT listed in Stephen Fry's examples of different paths to happiness?",
+        "options": [
+         "football",
+         "watching soap operas",
+         "gardening",
+         "drawing"
+        ],
+        "correct_raw": "V",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "football"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the end of the video: 'One person may like drawing… watching soap operas… gardening...'"
+       },
+       {
+        "type": "smc",
+        "text": "What word is used to describe enjoying a nice wine?",
+        "options": [
+         "gulping",
+         "sloshing",
+         "sipping",
+         "savouring"
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "savouring"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the end of the video: '…savouring a favourite wine.'"
+       },
+       {
+        "type": "smc",
+        "text": "In one of the examples given of what people like to do, where does the narrator suggest that a person might like to go walking?",
+        "options": [
+         "on the beach",
+         "in the garden",
+         "in the woods",
+         "in space"
+        ],
+        "correct_raw": "T",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "in the woods"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the end of the video: 'One person may like … walking in the woods.'"
+       },
+       {
+        "type": "smc",
+        "text": "How many ways does the narrator suggest there could be to find meaning in life?",
+        "options": [
+         "at least a thousand",
+         "over a million",
+         "exactly ten",
+         "approximately fourteen"
+        ],
+        "correct_raw": "V",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "at least a thousand"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the end of the video: 'We may find meaning… in a thousand other ways…'"
+       },
+       {
+        "type": "smc",
+        "text": "According to Steven Fry, when is the time to be happy?",
+        "options": [
+         "when we find meaning",
+         "now",
+         "tomorrow",
+         "when we get a new hobby"
+        ],
+        "correct_raw": "C",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "now"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the end of the video: 'The time to be happy is now…'"
+       },
+       {
+        "type": "smc",
+        "text": "What is the viewpoint put forward by this video presentation?",
+        "options": [
+         "humanist",
+         "atheist",
+         "religious",
+         "agnostic"
+        ],
+        "correct_raw": "V",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "humanist"
+         }
+        ],
+        "explanation": "Explanation: This is a thematic question. Refer to the whole of the video, and in particular the beginning: 'A humanist view of meaning in life is different.' After this, the rest of the video explains more about the humanist viewpoint."
+       },
+       {
+        "type": "smc",
+        "text": "What is the purpose of this video?",
+        "options": [
+         "to explain why Steven Fry is happy",
+         "to discuss religious belief",
+         "to illustrate the humanist view of meaning and suggest ways to be happy",
+         "to instruct us that there is only one way to be happy"
+        ],
+        "correct_raw": "T",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "to illustrate the humanist view of meaning and suggest ways to be happy"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the whole of the video."
+       },
+       {
+        "type": "smc",
+        "text": "What is the underlying message about human beings as portrayed in this presentation?",
+        "options": [
+         "We are all the same.",
+         "We are all different.",
+         "We need to find a new hobby.",
+         "We have evolved."
+        ],
+        "correct_raw": "C",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "We are all different."
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the whole of the video."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Challenging",
+    "score": "100",
+    "description": "There are 12 questions. Answer all the questions correctly to get the best possible of 100%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "What does the narrator tell us some people believe about the meaning of life?",
+        "options": [
+         "that there is one single meaning of life",
+         "that there is no meaning at all",
+         "that we should be happy above all else",
+         "that life never has any purpose"
+        ],
+        "correct_raw": "V",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "that there is one single meaning of life"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the beginning of the video: 'Some people believe that there is one single meaning of life.'"
+       },
+       {
+        "type": "smc",
+        "text": "At the beginning of the video, what adjective is used to mean 'of or relating to the universe'?",
+        "options": [
+         "plan",
+         "discovery",
+         "comic",
+         "cosmic"
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "cosmic"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the beginning of the video: '… human beings are part of some larger cosmic plan.'"
+       },
+       {
+        "type": "smc",
+        "text": "True or false? Humanists believe the universe was created for a specific purpose.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "C",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the beginning of the video: 'Some people believe… the universe was created for a purpose… some larger cosmic plan… A humanist view of meaning in life is different. Humanists do not see that there is any obvious purpose to the universe…'"
+       },
+       {
+        "type": "smc",
+        "text": "According to the humanist approach, where do we find meaning in life?",
+        "options": [
+         "in the universe",
+         "from God",
+         "in our own lives",
+         "out in space"
+        ],
+        "correct_raw": "T",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "in our own lives"
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the beginning of the video: 'Meaning is not something out there waiting to be discovered, but something we create in our own lives.'"
+       },
+       {
+        "type": "smc",
+        "text": "The narrator Stephen Fry describes the universe as:",
+        "options": [
+         "vast and old",
+         "ours",
+         "small",
+         "spacious"
+        ],
+        "correct_raw": "V",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "vast and old"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the middle of the video: 'And although this vast and incredibly old universe was not created for us...'"
+       },
+       {
+        "type": "smc",
+        "text": "What DOESN'T Steven Fry mention as being something bigger than ourselves that we are all connected to?",
+        "options": [
+         "nature",
+         "family and community",
+         "a past tradition",
+         "happiness"
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "happiness"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the middle of the video: '… all of us are connected to something bigger than ourselves, whether it is family and community, a tradition stretching into the past… or the beautiful, wider natural world on which we were born and our species evolved.' The 'wider natural world' is the same as 'nature'."
+       },
+       {
+        "type": "smc",
+        "text": "What does Steven Fry mean when he says there are 'no simple recipes for living'?",
+        "options": [
+         "Cooking is hard work.",
+         "Everybody will find happiness in life in their own unique way.",
+         "Life is easy if we follow a strict set of instructions.",
+         "We should all be the same."
+        ],
+        "correct_raw": "C",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "Everybody will find happiness in life in their own unique way."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the middle of the video: 'There are no simple recipes for living that are applicable to all people.' This implies that there are no standard instructions for all of us to follow. Instead, each person will have their own way to live their lives, with their own meaning and their own path to happiness."
+       },
+       {
+        "type": "smc",
+        "text": "What interest is NOT listed in Stephen Fry's examples of different paths to happiness?",
+        "options": [
+         "football",
+         "watching soap operas",
+         "gardening",
+         "drawing"
+        ],
+        "correct_raw": "V",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "football"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the end of the video: 'One person may like drawing… watching soap operas… gardening...'"
+       },
+       {
+        "type": "smc",
+        "text": "What word is used to describe enjoying a nice wine?",
+        "options": [
+         "gulping",
+         "sloshing",
+         "sipping",
+         "savouring"
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "savouring"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the end of the video: '…savouring a favourite wine.'"
+       },
+       {
+        "type": "smc",
+        "text": "In one of the examples given of what people like to do, where does the narrator suggest that a person might like to go walking?",
+        "options": [
+         "on the beach",
+         "in the garden",
+         "in the woods",
+         "in space"
+        ],
+        "correct_raw": "T",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "in the woods"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the end of the video: 'One person may like … walking in the woods.'"
+       },
+       {
+        "type": "smc",
+        "text": "How many ways does the narrator suggest there could be to find meaning in life?",
+        "options": [
+         "at least a thousand",
+         "over a million",
+         "exactly ten",
+         "approximately fourteen"
+        ],
+        "correct_raw": "V",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "at least a thousand"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the end of the video: 'We may find meaning… in a thousand other ways…'"
+       },
+       {
+        "type": "smc",
+        "text": "According to Steven Fry, when is the time to be happy?",
+        "options": [
+         "when we find meaning",
+         "now",
+         "tomorrow",
+         "when we get a new hobby"
+        ],
+        "correct_raw": "C",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "now"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the end of the video: 'The time to be happy is now…'"
+       },
+       {
+        "type": "smc",
+        "text": "What is the viewpoint put forward by this video presentation?",
+        "options": [
+         "humanist",
+         "atheist",
+         "religious",
+         "agnostic"
+        ],
+        "correct_raw": "V",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "humanist"
+         }
+        ],
+        "explanation": "Explanation: This is a thematic question. Refer to the whole of the video, and in particular the beginning: 'A humanist view of meaning in life is different.' After this, the rest of the video explains more about the humanist viewpoint."
+       },
+       {
+        "type": "smc",
+        "text": "What is the purpose of this video?",
+        "options": [
+         "to explain why Steven Fry is happy",
+         "to discuss religious belief",
+         "to illustrate the humanist view of meaning and suggest ways to be happy",
+         "to instruct us that there is only one way to be happy"
+        ],
+        "correct_raw": "T",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "to illustrate the humanist view of meaning and suggest ways to be happy"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the whole of the video."
+       },
+       {
+        "type": "smc",
+        "text": "What is the underlying message about human beings as portrayed in this presentation?",
+        "options": [
+         "We are all the same.",
+         "We are all different.",
+         "We need to find a new hobby.",
+         "We have evolved."
+        ],
+        "correct_raw": "C",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "We are all different."
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the whole of the video."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/the_art_and_science_of_happiness/eb05_the_pursuit_of_happiness_listening/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

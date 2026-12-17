@@ -1,0 +1,213 @@
+==============================================================================
+The Perfection Paradox - Reading   (lesson_id=e957548a172b403ab4d1704ac76cd6e4)
+主题: Hot Issues / Hot Issue 1: Recharge in the 852: Movement, Mindset, and Screen Time   状态: new   发布日期: 28 Sep (Mon)   截止: 30 Jun (Wed)
+==============================================================================
+
+## Easy   (满分 85%)   There are 8 questions. You can get a max of 85%.
+### Introduction
+  [1] (smc) Refer to Text 1. What is the main idea of paragraph 1?
+       1. Social media always improves students' self-esteem.
+       2. Instagram and TikTok are mainly used for educational purposes.
+       3. Most senior secondary students avoid social media after school.
+       4. Social media can make average routines feel highly disappointing.
+       ✔ 答案: 4. Social media can make average routines feel highly disappointing.
+       💡 This is a thematic question. Refer to paragraph 1: Social media posts can create an atmosphere in which ordinary life appears inadequate, causing struggling students to feel unsuccessful when they compare themselves with polished images.
+  [2] (smc) Refer to Text 1. True or false? The text suggests that students often forget the time while browsing digital platforms after lessons.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 1. true
+       💡 This is a factual question. Refer to paragraph 1: The passage says that students transition to Instagram or TikTok after school and may 'lose track of time'.
+  [3] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • In the end, the habit of closely watching others and measuring one's own life is mutually strengthened by [[insecurity]].
+       💡 This is a vocabulary question. Refer to paragraph 2: 'Likewise, an anxious student sees posts about twelve-hour study sessions. Ultimately, attention, comparison and insecurity reinforce one another.'
+  [4] (smc) Refer to Text 1. What is the effect of algorithms on the content users see?
+       1. They prevent users from seeing any similar content.
+       2. They limit the range of topics displayed.
+       3. They remove all posts connected with students' concerns.
+       4. They ensure that every user receives completely different material.
+       ✔ 答案: 2. They limit the range of topics displayed.
+       💡 This is a factual question. Refer to paragraph 2: The passage states that 'the feed gradually narrows, showing content that confirms existing concerns'.
+  [5] (smc) Refer to Text 1. What does the phrase 'reinforce one another' in paragraph 2 suggest?
+       1. Students can easily separate their feelings from online content.
+       2. Attention, comparison and insecurity disappear over time.
+       3. Attention, comparison and insecurity make one another stronger.
+       4. Online platforms encourage students to ignore their concerns.
+       ✔ 答案: 3. Attention, comparison and insecurity make one another stronger.
+       💡 This is an inference question. Paragraph 2 explains that algorithms repeatedly show content related to users' concerns. As a result, attention, comparison and insecurity strengthen one another in a continuing cycle.
+  [6] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • Although working out may initially be about building physical power, it can turn into an obsessive habit aimed solely at winning others' [[approval]].
+       💡 This is a vocabulary question. Refer to paragraph 3: 'A person may begin exercising to feel stronger but continue compulsively to gain approval.'
+  [7] (smc) Refer to Text 1. True or false? The author believes that all online communities are harmful.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is an inference question. Refer to paragraph 3: The author admits that online communities can provide genuine support, useful revision methods and encouragement for safe exercise. Therefore, the author does not consider all online communities harmful.
+  [8] (smc) Refer to Text 1. Why does the author recommend a short period without social media before sleep?
+       1. to safeguard sleep quality and calm the mind
+       2. to help students complete more online activities
+       3. to encourage students to follow more fitness creators
+       4. to ensure that students abandon technology completely
+       ✔ 答案: 1. to safeguard sleep quality and calm the mind
+       💡 This is a factual question. Refer to paragraph 4: 'A short period without social media before sleep can also protect rest and reduce mental stimulation.'
+  [9] (smc) Refer to Text 2. What does the author mean by saying that the view of social media as 'merely a tool' is incomplete?
+       1. Students should stop using social media for learning.
+       2. Social media is used only for entertainment and communication.
+       3. Social media shapes users' exposure and personal standards.
+       4. Social media has no influence on students' opinions about themselves.
+       ✔ 答案: 3. Social media shapes users' exposure and personal standards.
+       💡 This is an inference question. Refer to paragraphs 1 and 2: The author accepts that social media can help people communicate, learn and relax, but explains that the content repeatedly shown can also reshape how students judge themselves.
+  [10] (smc) Refer to Text 2. True or false? The author suggests that the problem is only the amount of time students spend online.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to paragraph 2: '... the problem isn't just time spent online, but the content repeatedly shown and the expectations it creates.'
+  [11] (smc) Refer to Text 2. How do algorithms intensify pressure on students?
+       1. They monitor viewing habits to continuously push repetitive content.
+       2. They prevent students from viewing examination-related material.
+       3. They show students a balanced selection of completely unrelated topics.
+       4. They encourage students to spend less time paying attention online.
+       ✔ 答案: 1. They monitor viewing habits to continuously push repetitive content.
+       💡 This is a factual question. Refer to paragraph 3: 'This pressure is intensified by algorithms designed to prolong attention. They track what users watch and offer more of the same.'
+  [12] (smc) Refer to Text 2. What does the phrase 'their combined effect' in paragraph 3 refer to?
+       1. the effect of online communities offering useful strategies
+       2. the effect of students studying different subjects at the same time
+       3. the effect of many frequent, subtle posts accumulating
+       4. the effect of examination results on students' school performance
+       ✔ 答案: 3. the effect of many frequent, subtle posts accumulating
+       💡 This is a reference question. Refer to paragraph 3. The phrase follows the explanation that individual messages may seem harmless, but many similar messages can appear together and create powerful pressure.
+  [13] (smc) Refer to Text 2. True or false? The author completely dismisses the benefits of online study and fitness communities.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to paragraph 4: The author acknowledges that study accounts can exchange useful strategies, fitness groups can make healthy habits enjoyable and students can find encouragement online. However, these benefits should be considered alongside commercial interests.
+  [14] (fillin) Refer to Text 2. Complete the sentence, using ONE word from the text:
+       • Constructive habits ought to preserve our rest, social ties, and psychological [[stability]].
+       💡 This is a vocabulary question. Refer to paragraph 5: '... healthy discipline should protect sleep, relationships and mental stability ...'
+  [15] (polling) (无题干)
+       （非题目）
+
+## Challenging   (满分 100%)   There are 12 questions. Answer all the questions correctly to get the best possible of 100%.
+### Introduction
+  [1] (smc) Refer to Text 1. What is the main idea of paragraph 1?
+       1. Social media always improves students' self-esteem.
+       2. Instagram and TikTok are mainly used for educational purposes.
+       3. Most senior secondary students avoid social media after school.
+       4. Social media can make average routines feel highly disappointing.
+       ✔ 答案: 4. Social media can make average routines feel highly disappointing.
+       💡 This is a thematic question. Refer to paragraph 1: Social media posts can create an atmosphere in which ordinary life appears inadequate, causing struggling students to feel unsuccessful when they compare themselves with polished images.
+  [2] (smc) Refer to Text 1. True or false? The text suggests that students often forget the time while browsing digital platforms after lessons.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 1. true
+       💡 This is a factual question. Refer to paragraph 1: The passage says that students transition to Instagram or TikTok after school and may 'lose track of time'.
+  [3] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • In the end, the habit of closely watching others and measuring one's own life is mutually strengthened by [[insecurity]].
+       💡 This is a vocabulary question. Refer to paragraph 2: 'Likewise, an anxious student sees posts about twelve-hour study sessions. Ultimately, attention, comparison and insecurity reinforce one another.'
+  [4] (smc) Refer to Text 1. What is the effect of algorithms on the content users see?
+       1. They prevent users from seeing any similar content.
+       2. They limit the range of topics displayed.
+       3. They remove all posts connected with students' concerns.
+       4. They ensure that every user receives completely different material.
+       ✔ 答案: 2. They limit the range of topics displayed.
+       💡 This is a factual question. Refer to paragraph 2: The passage states that 'the feed gradually narrows, showing content that confirms existing concerns'.
+  [5] (smc) Refer to Text 1. What does the phrase 'reinforce one another' in paragraph 2 suggest?
+       1. Students can easily separate their feelings from online content.
+       2. Attention, comparison and insecurity disappear over time.
+       3. Attention, comparison and insecurity make one another stronger.
+       4. Online platforms encourage students to ignore their concerns.
+       ✔ 答案: 3. Attention, comparison and insecurity make one another stronger.
+       💡 This is an inference question. Paragraph 2 explains that algorithms repeatedly show content related to users' concerns. As a result, attention, comparison and insecurity strengthen one another in a continuing cycle.
+  [6] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • Although working out may initially be about building physical power, it can turn into an obsessive habit aimed solely at winning others' [[approval]].
+       💡 This is a vocabulary question. Refer to paragraph 3: 'A person may begin exercising to feel stronger but continue compulsively to gain approval.'
+  [7] (smc) Refer to Text 1. True or false? The author believes that all online communities are harmful.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is an inference question. Refer to paragraph 3: The author admits that online communities can provide genuine support, useful revision methods and encouragement for safe exercise. Therefore, the author does not consider all online communities harmful.
+  [8] (smc) Refer to Text 1. Why does the author recommend a short period without social media before sleep?
+       1. to safeguard sleep quality and calm the mind
+       2. to help students complete more online activities
+       3. to encourage students to follow more fitness creators
+       4. to ensure that students abandon technology completely
+       ✔ 答案: 1. to safeguard sleep quality and calm the mind
+       💡 This is a factual question. Refer to paragraph 4: 'A short period without social media before sleep can also protect rest and reduce mental stimulation.'
+  [9] (smc) Refer to Text 2. What does the author mean by saying that the view of social media as 'merely a tool' is incomplete?
+       1. Students should stop using social media for learning.
+       2. Social media is used only for entertainment and communication.
+       3. Social media shapes users' exposure and personal standards.
+       4. Social media has no influence on students' opinions about themselves.
+       ✔ 答案: 3. Social media shapes users' exposure and personal standards.
+       💡 This is an inference question. Refer to paragraphs 1 and 2: The author accepts that social media can help people communicate, learn and relax, but explains that the content repeatedly shown can also reshape how students judge themselves.
+  [10] (smc) Refer to Text 2. True or false? The author suggests that the problem is only the amount of time students spend online.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to paragraph 2: '... the problem isn't just time spent online, but the content repeatedly shown and the expectations it creates.'
+  [11] (smc) Refer to Text 2. How do algorithms intensify pressure on students?
+       1. They monitor viewing habits to continuously push repetitive content.
+       2. They prevent students from viewing examination-related material.
+       3. They show students a balanced selection of completely unrelated topics.
+       4. They encourage students to spend less time paying attention online.
+       ✔ 答案: 1. They monitor viewing habits to continuously push repetitive content.
+       💡 This is a factual question. Refer to paragraph 3: 'This pressure is intensified by algorithms designed to prolong attention. They track what users watch and offer more of the same.'
+  [12] (smc) Refer to Text 2. What does the phrase 'their combined effect' in paragraph 3 refer to?
+       1. the effect of online communities offering useful strategies
+       2. the effect of students studying different subjects at the same time
+       3. the effect of many frequent, subtle posts accumulating
+       4. the effect of examination results on students' school performance
+       ✔ 答案: 3. the effect of many frequent, subtle posts accumulating
+       💡 This is a reference question. Refer to paragraph 3. The phrase follows the explanation that individual messages may seem harmless, but many similar messages can appear together and create powerful pressure.
+  [13] (smc) Refer to Text 2. True or false? The author completely dismisses the benefits of online study and fitness communities.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to paragraph 4: The author acknowledges that study accounts can exchange useful strategies, fitness groups can make healthy habits enjoyable and students can find encouragement online. However, these benefits should be considered alongside commercial interests.
+  [14] (fillin) Refer to Text 2. Complete the sentence, using ONE word from the text:
+       • Constructive habits ought to preserve our rest, social ties, and psychological [[stability]].
+       💡 This is a vocabulary question. Refer to paragraph 5: '... healthy discipline should protect sleep, relationships and mental stability ...'
+  [15] (smc) Refer to Text 1. What does the 'manufactured ideal' in paragraph 5 refer to?
+       1. an academic target set by a student's school
+       2. an artificial image of perfection created through online content
+       3. a personal goal developed without social-media influence
+       4. a realistic standard based on every student's daily life
+       ✔ 答案: 2. an artificial image of perfection created through online content
+       💡 This is a vocabulary question. Paragraph 5 explains that algorithmic echo-chambers can make a manufactured ideal seem like an objective standard. The phrase refers to an artificial image that appears to represent normal or perfect life.
+  [16] (smc) Refer to Text 1. What is the main message of paragraph 5?
+       1. Students should stop using all digital platforms immediately.
+       2. Online visibility is more important than personal meaning.
+       3. Algorithmic content always accurately represents a person's identity.
+       4. Students should separate true progress from obsessive online sharing.
+       ✔ 答案: 4. Students should separate true progress from obsessive online sharing.
+       💡 This is a thematic question. Refer to paragraph 5: The author argues that screens should not define identity and that students should make digital participation a choice rather than a condition of belonging.
+  [17] (smc) Refer to Text 2. Why does the author mention commercial interests in paragraph 4?
+       1. to suggest that all products promoted online are dangerous
+       2. to prove that students should never buy stationery or sports equipment
+       3. to explain why online communities have stopped supporting students
+       4. to show that motivational content often drives sales
+       ✔ 答案: 4. to show that motivational content often drives sales
+       💡 This is an inference question. Refer to paragraph 4: The author explains that products and lifestyles are promoted through carefully constructed images of success, encouraging students to purchase the means of achieving that success.
+  [18] (smc) Refer to Text 2. What does the phrase 'the dichotomy between online success and offline failure' suggest?
+       1. the idea that online success always leads to academic success
+       2. the clear difference between using technology at school and at home
+       3. the harmful contrast between digital achievements and real-world struggles
+       4. the separation between study accounts and fitness groups
+       ✔ 答案: 3. the harmful contrast between digital achievements and real-world struggles
+       💡 This is a vocabulary question. Refer to paragraph 6: The word 'dichotomy' refers to a division between two contrasting ideas. In this context, it describes the harmful belief that online success must be contrasted with offline failure.
+  [19] (smc) Refer to Text 2. What is the author's main conclusion in paragraph 6?
+       1. Students should avoid all online communication.
+       2. Digital tools aid wellness only when users manage their own focus.
+       3. Digital freedom depends on being available to online platforms at all times.
+       4. Students should measure their worth through online engagement.
+       ✔ 答案: 2. Digital tools aid wellness only when users manage their own focus.
+       💡 This is a thematic question. Refer to paragraph 6: The author argues that students can reclaim unmeasured time and develop a less commercial understanding of self-worth. Technology should serve wellbeing rather than consume it.
+  [20] (polling) (无题干)
+       （非题目）

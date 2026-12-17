@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "lesson_id": "281c737042424c3696d6ef35c7a4ebeb",
+  "title": "A Phenomenal Era – Taylor Swift - Writing",
+  "theme": "Popular Culture",
+  "module": "Celebfluence",
+  "release": "2 Nov (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "A Phenomenal Era – Taylor Swift",
+  "level": "Level 5",
+  "type": "writing",
+  "seed": 14,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Type the correct word into each sentence from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• Swift's records sell millions of copies when released, which is notably [[unprecedented]] in this modern age of streaming platforms.",
+          "blanks": [
+           {
+            "answer": "unprecedented",
+            "alternatives": [
+             "unprecedented"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word into each sentence from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• This incredible [[feat]] also shows us the amazing power and popularity of Taylor Swift.",
+          "blanks": [
+           {
+            "answer": "feat",
+            "alternatives": [
+             "feat"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word into each sentence from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• However, her [[stance]] towards the streaming platforms where she insisted on being paid, resulted in resentment from some platform providers.",
+          "blanks": [
+           {
+            "answer": "stance",
+            "alternatives": [
+             "stance"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word into each sentence from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• It is because of this belief that Swift's music was [[conspicuously]] absent from platforms such as Spotify when they first emerged.",
+          "blanks": [
+           {
+            "answer": "conspicuously",
+            "alternatives": [
+             "conspicuously"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word into each sentence from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• Swift also insisted on being paid and providers such as Apple [[acquiesced]] to her demands.",
+          "blanks": [
+           {
+            "answer": "acquiesced",
+            "alternatives": [
+             "acquiesced"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word into each sentence from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• Meanwhile, Swift was able to demonstrate an amazing business [[manoeuvre/maneuver]] that allowed her to be paid by platform providers such as Apple.",
+          "blanks": [
+           {
+            "answer": "manoeuvre/maneuver",
+            "alternatives": [
+             "manoeuvre",
+             "maneuver"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word into each sentence from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• However, this stance hasn't resulted in any [[volatility]] or reduced appreciation from fans, as she continues to be one of the most popular female artists in the world.",
+          "blanks": [
+           {
+            "answer": "volatility",
+            "alternatives": [
+             "volatility"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/celebfluence/eb05_a_phenomenal_era_taylor_swift_writing/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

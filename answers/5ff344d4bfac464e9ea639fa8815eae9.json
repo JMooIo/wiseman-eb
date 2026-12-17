@@ -1,0 +1,200 @@
+{
+ "meta": {
+  "lesson_id": "5ff344d4bfac464e9ea639fa8815eae9",
+  "title": "Breaking the Stigma - Writing",
+  "theme": "Social Issues",
+  "module": "Mental Health Matters",
+  "release": "21 Sep (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Breaking the Stigma",
+  "level": "Level 5",
+  "type": "writing",
+  "seed": 66,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Type the correct word after each definition, using one of the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• Of someone or something (usually an illness) persisting for a long time",
+          "blanks": []
+         },
+         {
+          "template": "[[chronic]]",
+          "blanks": [
+           {
+            "answer": "chronic",
+            "alternatives": [
+             "chronic"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word after each definition, using one of the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• knowledge of a particular subject",
+          "blanks": []
+         },
+         {
+          "template": "[[literacy]]",
+          "blanks": [
+           {
+            "answer": "literacy",
+            "alternatives": [
+             "literacy"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word after each definition, using one of the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• serious and immediate danger",
+          "blanks": []
+         },
+         {
+          "template": "[[peril]]",
+          "blanks": [
+           {
+            "answer": "peril",
+            "alternatives": [
+             "peril"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word after each definition, using one of the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The state of having no energy or enthusiasm because of overworking or stress",
+          "blanks": []
+         },
+         {
+          "template": "[[burnout]]",
+          "blanks": [
+           {
+            "answer": "burnout",
+            "alternatives": [
+             "burnout"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word after each definition, using one of the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• widespread in a particular area or time",
+          "blanks": []
+         },
+         {
+          "template": "[[prevalent]]",
+          "blanks": [
+           {
+            "answer": "prevalent",
+            "alternatives": [
+             "prevalent"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word after each definition, using one of the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• the formation of ideas or concepts",
+          "blanks": []
+         },
+         {
+          "template": "[[ideation]]",
+          "blanks": [
+           {
+            "answer": "ideation",
+            "alternatives": [
+             "ideation"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word after each definition, using one of the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• make a belief become part of your attitude or way of thinking",
+          "blanks": []
+         },
+         {
+          "template": "[[internalised/internalized]]",
+          "blanks": [
+           {
+            "answer": "internalised/internalized",
+            "alternatives": [
+             "internalised",
+             "internalized"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/mental_health_matters/eb05_breaking_the_stigma_writing/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

@@ -1,0 +1,608 @@
+{
+ "meta": {
+  "lesson_id": "70aaeb9dd5a24b40be1bc322a855732e",
+  "title": "The Perfection Paradox - Listening",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 1: Recharge in the 852: Movement, Mindset, and Screen Time",
+  "release": "28 Sep (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "The Perfection Paradox",
+  "level": "Level 5",
+  "type": "listening",
+  "seed": 68,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "85",
+    "description": "There are 8 questions. You can get a max of 85%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "What emotional problem may develop when people constantly compare reality with edited online images?",
+        "options": [
+         "They may become less interested in social interaction.",
+         "They may struggle to accept their genuine appearance.",
+         "They may become more physically active.",
+         "They may improve their confidence without difficulty."
+        ],
+        "correct_raw": "{",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "They may struggle to accept their genuine appearance."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the beginning of the video: 'you're already setting the seed for emotional issues' and 'it's going to be that much more difficult to feel good, just being our true selves and who we are.'"
+       },
+       {
+        "type": "smc",
+        "text": "What does Dr. Lauren suggest about repeatedly altering one's appearance online?",
+        "options": [
+         "It can make accepting one's natural self more challenging.",
+         "It encourages people to spend less time online.",
+         "It makes people more comfortable with their imperfections.",
+         "It improves a person's emotional wellbeing."
+        ],
+        "correct_raw": "8",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "It can make accepting one's natural self more challenging."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the beginning of the video: 'So if we always have to doctor ourselves up in order to feel good, then we definitely, I mean, it's going to be that much more difficult to feel good, just being our true selves and who we are.'"
+       },
+       {
+        "type": "smc",
+        "text": "What broader effect does the host associate with using filters in everyday life?",
+        "options": [
+         "People become more willing to reveal their true feelings.",
+         "People begin presenting an altered version of themselves in many areas.",
+         "People stop worrying about their physical appearance.",
+         "People develop healthier relationships with social media."
+        ],
+        "correct_raw": "{",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "People begin presenting an altered version of themselves in many areas."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'It's like we have to put up a filter for our entire lives. So we're presenting a picture that's not necessarily our true selves, both physically, mentally, and in our everyday lives.'"
+       },
+       {
+        "type": "smc",
+        "text": "Why does the host consider the beauty filters particularly harmful?",
+        "options": [
+         "They are difficult for teenagers to access.",
+         "They are only used by professional models.",
+         "They make edited images appear natural and believable.",
+         "They prevent users from sharing photographs."
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "They make edited images appear natural and believable."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'That's what I think is damaging: that it doesn't look retouched or filtered. It just looks like, \"Oh, well, that's the way she looks.\"'"
+       },
+       {
+        "type": "smc",
+        "text": "Why did Isabel and her peers decide to investigate social media use?",
+        "options": [
+         "They wanted to examine a health concern affecting people around them.",
+         "They were asked to design a new social media application.",
+         "They wanted to compare different smartwatch brands.",
+         "They planned to study the effects of outdoor exercise."
+        ],
+        "correct_raw": "8",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "They wanted to examine a health concern affecting people around them."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: '... we were asked to focus on a health problem in our community. So we decided to focus in on this topic and see how it impacted us mentally, as well as physically.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentence, using ONE word from the video:",
+        "sets": [
+         {
+          "template": "• To demonstrate their true-to-life quality, the production staff evaluated the beauty edits to reveal exactly how [[realistic]] they appear.",
+          "blanks": [
+           {
+            "answer": "realistic",
+            "alternatives": [
+             "realistic"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a factual and vocabulary question. Refer to the middle of the video: '... one of our production team members put a few of these Instagram beauty filters to the test to show just how realistic they are.'"
+       },
+       {
+        "type": "smc",
+        "text": "What happened to the participants' heart rates during the three-day break?",
+        "options": [
+         "They rose steadily throughout the experiment.",
+         "They remained exactly the same.",
+         "They became lower.",
+         "They increased only while the participants were sleeping."
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "They became lower."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'we found that the watches showed that our heart rates actually decreased and our stress levels also decreased.'"
+       },
+       {
+        "type": "smc",
+        "text": "What improvement did the participants experience in their sleep?",
+        "options": [
+         "They slept fewer hours but felt more energetic.",
+         "They experienced more restorative sleep and slept for longer.",
+         "They stopped entering REM sleep.",
+         "They slept only during the daytime."
+        ],
+        "correct_raw": "{",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "They experienced more restorative sleep and slept for longer."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'We also saw a change in both the quality and quantity of our sleep.' The participants also reported that 'we were also increasing the number of hours we were getting every night.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentence, using ONE word from the video:",
+        "sets": [
+         {
+          "template": "• To measure bodily changes, the students took a three-day break to cleanse themselves from the apps, describing this period as a short [[detox]].",
+          "blanks": [
+           {
+            "answer": "detox",
+            "alternatives": [
+             "detox"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a factual and vocabulary question. Refer to the middle of the video: '... we used smartwatch technology, just like little fitness trackers, and we saw how a short detox from social media actually affected our physical health.'"
+       },
+       {
+        "type": "smc",
+        "text": "What comparison did the additional experiment make?",
+        "options": [
+         "the effect of posting a photograph compared with taking a short walk",
+         "the difference between sleeping and studying",
+         "the effect of watching videos compared with eating meals",
+         "the difference between using two types of fitness trackers"
+        ],
+        "correct_raw": "8",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "the effect of posting a photograph compared with taking a short walk"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: '... we found that when we wore the watches, our heart rates spiked more when we posted to Instagram than when we did moderate exercise such as walking.'"
+       },
+       {
+        "type": "smc",
+        "text": "What can be inferred from the higher heart rate recorded during Instagram posting?",
+        "options": [
+         "Posting online may create considerable physical stress.",
+         "Walking is more stressful than using social media.",
+         "The participants were not affected by online approval.",
+         "Exercise had no effect on the participants' bodies."
+        ],
+        "correct_raw": "8",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "Posting online may create considerable physical stress."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the middle of the video: 'So I think that really speaks to how much Instagram affects our bodies and how stressful it can be when we're actually posting a picture.'"
+       },
+       {
+        "type": "smc",
+        "text": "Why does Dr. Lauren consider the students' findings meaningful?",
+        "options": [
+         "Their conclusions were based only on personal opinions.",
+         "Their results came from observing key bodily signs linked to stress.",
+         "Their experiment lasted several months.",
+         "Their study involved hundreds of professional athletes."
+        ],
+        "correct_raw": "{",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "Their results came from observing key bodily signs linked to stress."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: '... they were measuring, monitoring the key physiological aspects of stress in a scientific way. So I mean, there is some validity to their studies here.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Challenging",
+    "score": "100",
+    "description": "There are 12 questions. Answer all the questions correctly to get the best possible of 100%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "What emotional problem may develop when people constantly compare reality with edited online images?",
+        "options": [
+         "They may become less interested in social interaction.",
+         "They may struggle to accept their genuine appearance.",
+         "They may become more physically active.",
+         "They may improve their confidence without difficulty."
+        ],
+        "correct_raw": "{",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "They may struggle to accept their genuine appearance."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the beginning of the video: 'you're already setting the seed for emotional issues' and 'it's going to be that much more difficult to feel good, just being our true selves and who we are.'"
+       },
+       {
+        "type": "smc",
+        "text": "What does Dr. Lauren suggest about repeatedly altering one's appearance online?",
+        "options": [
+         "It can make accepting one's natural self more challenging.",
+         "It encourages people to spend less time online.",
+         "It makes people more comfortable with their imperfections.",
+         "It improves a person's emotional wellbeing."
+        ],
+        "correct_raw": "8",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "It can make accepting one's natural self more challenging."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the beginning of the video: 'So if we always have to doctor ourselves up in order to feel good, then we definitely, I mean, it's going to be that much more difficult to feel good, just being our true selves and who we are.'"
+       },
+       {
+        "type": "smc",
+        "text": "What broader effect does the host associate with using filters in everyday life?",
+        "options": [
+         "People become more willing to reveal their true feelings.",
+         "People begin presenting an altered version of themselves in many areas.",
+         "People stop worrying about their physical appearance.",
+         "People develop healthier relationships with social media."
+        ],
+        "correct_raw": "{",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "People begin presenting an altered version of themselves in many areas."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'It's like we have to put up a filter for our entire lives. So we're presenting a picture that's not necessarily our true selves, both physically, mentally, and in our everyday lives.'"
+       },
+       {
+        "type": "smc",
+        "text": "Why does the host consider the beauty filters particularly harmful?",
+        "options": [
+         "They are difficult for teenagers to access.",
+         "They are only used by professional models.",
+         "They make edited images appear natural and believable.",
+         "They prevent users from sharing photographs."
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "They make edited images appear natural and believable."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'That's what I think is damaging: that it doesn't look retouched or filtered. It just looks like, \"Oh, well, that's the way she looks.\"'"
+       },
+       {
+        "type": "smc",
+        "text": "Why did Isabel and her peers decide to investigate social media use?",
+        "options": [
+         "They wanted to examine a health concern affecting people around them.",
+         "They were asked to design a new social media application.",
+         "They wanted to compare different smartwatch brands.",
+         "They planned to study the effects of outdoor exercise."
+        ],
+        "correct_raw": "8",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "They wanted to examine a health concern affecting people around them."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: '... we were asked to focus on a health problem in our community. So we decided to focus in on this topic and see how it impacted us mentally, as well as physically.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentence, using ONE word from the video:",
+        "sets": [
+         {
+          "template": "• To demonstrate their true-to-life quality, the production staff evaluated the beauty edits to reveal exactly how [[realistic]] they appear.",
+          "blanks": [
+           {
+            "answer": "realistic",
+            "alternatives": [
+             "realistic"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a factual and vocabulary question. Refer to the middle of the video: '... one of our production team members put a few of these Instagram beauty filters to the test to show just how realistic they are.'"
+       },
+       {
+        "type": "smc",
+        "text": "What happened to the participants' heart rates during the three-day break?",
+        "options": [
+         "They rose steadily throughout the experiment.",
+         "They remained exactly the same.",
+         "They became lower.",
+         "They increased only while the participants were sleeping."
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "They became lower."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'we found that the watches showed that our heart rates actually decreased and our stress levels also decreased.'"
+       },
+       {
+        "type": "smc",
+        "text": "What improvement did the participants experience in their sleep?",
+        "options": [
+         "They slept fewer hours but felt more energetic.",
+         "They experienced more restorative sleep and slept for longer.",
+         "They stopped entering REM sleep.",
+         "They slept only during the daytime."
+        ],
+        "correct_raw": "{",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "They experienced more restorative sleep and slept for longer."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'We also saw a change in both the quality and quantity of our sleep.' The participants also reported that 'we were also increasing the number of hours we were getting every night.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentence, using ONE word from the video:",
+        "sets": [
+         {
+          "template": "• To measure bodily changes, the students took a three-day break to cleanse themselves from the apps, describing this period as a short [[detox]].",
+          "blanks": [
+           {
+            "answer": "detox",
+            "alternatives": [
+             "detox"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a factual and vocabulary question. Refer to the middle of the video: '... we used smartwatch technology, just like little fitness trackers, and we saw how a short detox from social media actually affected our physical health.'"
+       },
+       {
+        "type": "smc",
+        "text": "What comparison did the additional experiment make?",
+        "options": [
+         "the effect of posting a photograph compared with taking a short walk",
+         "the difference between sleeping and studying",
+         "the effect of watching videos compared with eating meals",
+         "the difference between using two types of fitness trackers"
+        ],
+        "correct_raw": "8",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "the effect of posting a photograph compared with taking a short walk"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: '... we found that when we wore the watches, our heart rates spiked more when we posted to Instagram than when we did moderate exercise such as walking.'"
+       },
+       {
+        "type": "smc",
+        "text": "What can be inferred from the higher heart rate recorded during Instagram posting?",
+        "options": [
+         "Posting online may create considerable physical stress.",
+         "Walking is more stressful than using social media.",
+         "The participants were not affected by online approval.",
+         "Exercise had no effect on the participants' bodies."
+        ],
+        "correct_raw": "8",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "Posting online may create considerable physical stress."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the middle of the video: 'So I think that really speaks to how much Instagram affects our bodies and how stressful it can be when we're actually posting a picture.'"
+       },
+       {
+        "type": "smc",
+        "text": "Why does Dr. Lauren consider the students' findings meaningful?",
+        "options": [
+         "Their conclusions were based only on personal opinions.",
+         "Their results came from observing key bodily signs linked to stress.",
+         "Their experiment lasted several months.",
+         "Their study involved hundreds of professional athletes."
+        ],
+        "correct_raw": "{",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "Their results came from observing key bodily signs linked to stress."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: '... they were measuring, monitoring the key physiological aspects of stress in a scientific way. So I mean, there is some validity to their studies here.'"
+       },
+       {
+        "type": "smc",
+        "text": "What does Dr. Lauren identify as one benefit of taking a break from social media?",
+        "options": [
+         "It allows the body to recover from unnecessary stress.",
+         "It eliminates the need for regular sleep.",
+         "It makes physical exercise more difficult.",
+         "It causes heart rates to rise during rest."
+        ],
+        "correct_raw": "8",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "It allows the body to recover from unnecessary stress."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the end of the video: '... if you're not getting the proper rest and your heart rate is spiking without doing any exercise, of course having some relief from that is a good thing for those three days.'"
+       },
+       {
+        "type": "smc",
+        "text": "What can be inferred about the participants' feelings after the detox?",
+        "options": [
+         "They found it harder to manage their daily routines.",
+         "They regretted spending less time online.",
+         "They became more worried about missing online content.",
+         "They felt refreshed despite being temporarily disconnected."
+        ],
+        "correct_raw": "t",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "They felt refreshed despite being temporarily disconnected."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the end of the video: '... although we were missing out on everything, it was so refreshing to get a break and to be able to get that sleep.'"
+       },
+       {
+        "type": "smc",
+        "text": "What can be inferred about the reliability of the students' initial findings?",
+        "options": [
+         "The results were based entirely on information from social media companies.",
+         "The results were collected from a very large population.",
+         "The results should be treated as an early indication rather than a final conclusion.",
+         "The results could not be connected to physical health."
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "The results should be treated as an early indication rather than a final conclusion."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the middle of the video: '... our pilot study was actually done on ourselves through the competition.' The term 'pilot study' suggests that the investigation was an initial test rather than a definitive study."
+       },
+       {
+        "type": "smc",
+        "text": "What does the use of smartwatch data suggest about the students' approach to their investigation?",
+        "options": [
+         "They depended mainly on personal impressions.",
+         "They tried to support their observations with measurable evidence.",
+         "They avoided examining physical reactions.",
+         "They focused only on the appearance of social media users."
+        ],
+        "correct_raw": "{",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "They tried to support their observations with measurable evidence."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the middle of the video: '... we used smartwatch technology, just like little fitness trackers' and '... they were measuring, monitoring the key physiological aspects of stress in a scientific way.'"
+       },
+       {
+        "type": "smc",
+        "text": "What can be inferred about the effects of pandemic isolation on the students' social media habits?",
+        "options": [
+         "It probably contributed to heavier use of social platforms.",
+         "It caused them to lose interest in online communication.",
+         "It encouraged them to spend more time exercising outdoors.",
+         "It prevented them from noticing changes in their wellbeing."
+        ],
+        "correct_raw": "8",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "It probably contributed to heavier use of social platforms."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the middle of the video: 'especially during the isolation from the pandemic, we noticed an increase in social media usage among our peers and ourselves.'"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/recharge_in_the_852_movement_mindset_and_screen_time/eb05_the_perfection_paradox_listening/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

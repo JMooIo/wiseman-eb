@@ -1,0 +1,1064 @@
+{
+ "meta": {
+  "lesson_id": "4e3f42933bad46b394f6f8918dc39a36",
+  "title": "Can AI ‘Rot Your Brain’? - Reading",
+  "theme": "Technology",
+  "module": "Outsmarting AI Hallucinations",
+  "release": "7 Dec (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Can AI 'Rot Your Brain'?",
+  "level": "Level 5",
+  "type": "reading",
+  "seed": 26,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "85",
+    "description": "There are 8 questions. You can get a max of 85%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does the term 'cognitive debt' mean in paragraph 1?",
+        "options": [
+         "immediate brain damage",
+         "delayed productivity benefits",
+         "accumulated costs from reduced mental practice",
+         "permanent loss of memory capacity"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "accumulated costs from reduced mental practice"
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 1: '... \"cognitive debt\": when frequent outsourcing of planning and drafting reduces the practice that strengthens core skills.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Which trade-off is highlighted when participants start with AI?",
+        "options": [
+         "They write more slowly but think more deeply.",
+         "They produce cleaner-looking drafts but invest less mental effort.",
+         "They generate more original content with stronger analysis.",
+         "They remember more details but struggle with structure."
+        ],
+        "correct_raw": "U",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "They produce cleaner-looking drafts but invest less mental effort."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 2: '... worked faster and produced prose that was tidier ... engaged less actively with ideas.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What evidence suggests 'shallow processing' among AI-first users?",
+        "options": [
+         "difficulty recalling specifics from their own recent writing",
+         "higher satisfaction scores",
+         "faster completion times",
+         "improved critical thinking"
+        ],
+        "correct_raw": "h",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "difficulty recalling specifics from their own recent writing"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 3: 'showed poor recall of details from the essays they had just produced, suggesting shallow processing.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. In paragraph 2, 'cognitive offloading' means ________________.",
+        "options": [
+         "delegating mental steps to external tools",
+         "removing irrelevant information from memory",
+         "prioritising creative tasks over analytic ones",
+         "improving memory through repetition"
+        ],
+        "correct_raw": "h",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "delegating mental steps to external tools"
+         }
+        ],
+        "explanation": "This is a vocabulary-in-context question. Refer to paragraph 2: '... \"cognitive offloading\", in which external tools handle steps the mind would otherwise perform.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Why does the author criticise the headlines mentioned?",
+        "options": [
+         "They deny AI has any productivity benefits.",
+         "They focus only on younger learners.",
+         "They discourage the use of AI for any purpose.",
+         "They misrepresent nuanced research as literal harm."
+        ],
+        "correct_raw": "N",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "They misrepresent nuanced research as literal harm."
+         }
+        ],
+        "explanation": "This is a thematic-evaluation question. Refer to paragraph 1: '... headlines ... oversimplify the evidence ... Rather than literal damage, scholars discuss \"cognitive debt\".'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Which reasoning best explains why AI-first users struggled when writing unaided later?",
+        "options": [
+         "Their vocabulary became too advanced for independent work.",
+         "The AI erased previous drafts.",
+         "Initial reliance prevented practice of analytical steps needed later.",
+         "They became overconfident and ignored instructions."
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "Initial reliance prevented practice of analytical steps needed later."
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 2: '... external tools handle steps the mind would otherwise perform' and paragraph 3: 'struggled more when later asked to write without it.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What is the recommended approach to balance AI use with learning?",
+        "options": [
+         "Avoid AI entirely to protect thinking skills.",
+         "Use AI first to save time, then think later.",
+         "Begin with personal effort, then turn to AI strategically.",
+         "Let AI make all planning decisions for consistency."
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "Begin with personal effort, then turn to AI strategically."
+         }
+        ],
+        "explanation": "This is a thematic-synthesis question. Refer to paragraph 4: 'Begin with your own cognitive effort before turning to AI' and paragraph 5: 'AI offers short-term convenience ... if used as a first resort.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Frequent outsourcing of planning and drafting can incur long-term cognitive [[debt]].",
+          "blanks": [
+           {
+            "answer": "debt",
+            "alternatives": [
+             "debt"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to paragraph 1: ' ... \"cognitive debt\": when frequent outsourcing of planning and drafting reduces the practice that strengthens core skills.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• With AI support, writers tended to produce work whose organisation appeared noticeably [[tidier]].",
+          "blanks": [
+           {
+            "answer": "tidier",
+            "alternatives": [
+             "tidier"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to paragraph 2: '... produced prose that was tidier in structure.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Students barely remembering what they have just written points to [[shallow]] levels of mental processing.",
+          "blanks": [
+           {
+            "answer": "shallow",
+            "alternatives": [
+             "shallow"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 3: '... showed poor recall ... suggesting shallow processing.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. True or false? The passage argues that AI never provides educational benefits.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "U",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 5: 'AI offers short-term convenience' indicates some benefits, though risks exist. The text acknowledges benefits while warning of risks."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. True or false? The studies included detailed comparisons between different AI models beyond ChatGPT.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "not given"
+         }
+        ],
+        "explanation": "This is an inference question. The text mentions 'ChatGPT' and 'AI assistant' but provides no details about comparisons between different models. No specific model-to-model comparisons are described."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What central tension does paragraph 1 introduce?",
+        "options": [
+         "universal rejection of AI by educators",
+         "replacement of all human jobs by AI",
+         "efficiency gains versus possible weakening of core skills",
+         "complete elimination of memory tasks"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "efficiency gains versus possible weakening of core skills"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 1: 'While these technologies offer unprecedented efficiency ... acting as a cognitive crutch ... weakening the very skills they are designed to support.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Which potential outcome is NOT explicitly mentioned as a risk of over-reliance on AI?",
+        "options": [
+         "decline in problem-solving skills",
+         "reduced analytical depth",
+         "creativity being stifled",
+         "poorer time management skills"
+        ],
+        "correct_raw": "N",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "poorer time management skills"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 3: '... decline in problem-solving ... reduced capacity for deep, analytical thought ... stifling of creativity.' Time management is not mentioned."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What is the main function of the calculator comparison?",
+        "options": [
+         "to argue that tools can extend, not erase, human ability",
+         "to show that AI will replace teachers",
+         "to prove AI is superior to human intelligence",
+         "to discourage the use of automation"
+        ],
+        "correct_raw": "h",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "to argue that tools can extend, not erase, human ability"
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 4: 'Just as calculators did not eliminate our mathematical understanding ... AI can act as a partner.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What does the metaphor 'double-edged sword' convey about AI?",
+        "options": [
+         "It is mostly harmful in education.",
+         "It has no measurable effects.",
+         "It carries both benefits and risks.",
+         "It guarantees creativity."
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "It carries both benefits and risks."
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to paragraph 5: '... presents a double-edged sword ... does not inherently \"rot the brain\" ... potential to foster intellectual laziness.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Why might neural engagement be weaker with heavy AI use?",
+        "options": [
+         "AI causes biological brain damage.",
+         "AI encrypts information, making it less memorable.",
+         "Users skip effortful processes by outsourcing tasks.",
+         "Users are forced to multitask excessively."
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "Users skip effortful processes by outsourcing tasks."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 2: '... delegate critical thinking and memory tasks ... weaker neural engagement and poorer information recall.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Which statement best reconciles the opposing views presented?",
+        "options": [
+         "AI should replace human thought in routine and complex tasks.",
+         "Only experts should be allowed to use AI.",
+         "AI inevitably causes cognitive decline.",
+         "AI is neutral; outcomes depend on how we integrate it into thinking."
+        ],
+        "correct_raw": "N",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "AI is neutral; outcomes depend on how we integrate it into thinking."
+         }
+        ],
+        "explanation": "This is a reference question. Refer to paragraphs 4–5: '... many argue that AI is not a threat but a powerful tool that augments human intelligence ... The danger lies not in the existence of AI, but in our uncritical and passive consumption of it.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 2. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Used well, AI can free us from routine chores and support [[complex]] problem-solving.",
+          "blanks": [
+           {
+            "answer": "complex",
+            "alternatives": [
+             "complex"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a vocabulary-in-context question. Refer to paragraph 4: 'freeing up ... for higher-order thinking ... complex problem-solving.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. True or false? The text provides quantitative statistics comparing AI users and non-users.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "U",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a scope question. The passage references research and an MIT study but gives no numerical data. No statistics are provided."
+       },
+       {
+        "type": "polling",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Challenging",
+    "score": "100",
+    "description": "There are 12 questions. Answer all the questions correctly to get the best possible of 100%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does the term 'cognitive debt' mean in paragraph 1?",
+        "options": [
+         "immediate brain damage",
+         "delayed productivity benefits",
+         "accumulated costs from reduced mental practice",
+         "permanent loss of memory capacity"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "accumulated costs from reduced mental practice"
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 1: '... \"cognitive debt\": when frequent outsourcing of planning and drafting reduces the practice that strengthens core skills.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Which trade-off is highlighted when participants start with AI?",
+        "options": [
+         "They write more slowly but think more deeply.",
+         "They produce cleaner-looking drafts but invest less mental effort.",
+         "They generate more original content with stronger analysis.",
+         "They remember more details but struggle with structure."
+        ],
+        "correct_raw": "U",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "They produce cleaner-looking drafts but invest less mental effort."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 2: '... worked faster and produced prose that was tidier ... engaged less actively with ideas.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What evidence suggests 'shallow processing' among AI-first users?",
+        "options": [
+         "difficulty recalling specifics from their own recent writing",
+         "higher satisfaction scores",
+         "faster completion times",
+         "improved critical thinking"
+        ],
+        "correct_raw": "h",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "difficulty recalling specifics from their own recent writing"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 3: 'showed poor recall of details from the essays they had just produced, suggesting shallow processing.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. In paragraph 2, 'cognitive offloading' means ________________.",
+        "options": [
+         "delegating mental steps to external tools",
+         "removing irrelevant information from memory",
+         "prioritising creative tasks over analytic ones",
+         "improving memory through repetition"
+        ],
+        "correct_raw": "h",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "delegating mental steps to external tools"
+         }
+        ],
+        "explanation": "This is a vocabulary-in-context question. Refer to paragraph 2: '... \"cognitive offloading\", in which external tools handle steps the mind would otherwise perform.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What characterises the writing of AI assisted groups?",
+        "options": [
+         "distinctive voice and varied phrasing",
+         "increasingly complex sentence structures",
+         "more formulaic and less authentic output",
+         "more accurate self-quotation"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "more formulaic and less authentic output"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 5: 'less original, often generic, and reliant on similar phrasing.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Which sequence led to stronger engagement and recall?",
+        "options": [
+         "starting with AI and finishing without it",
+         "alternating between AI and no AI in each paragraph",
+         "starting independently, then bringing in AI later",
+         "using AI at the end to correct grammar only"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "starting independently, then bringing in AI later"
+         }
+        ],
+        "explanation": "This is a factual-inference question. Refer to paragraph 7: '... those who started independently and only later used ChatGPT were more strategic ... demonstrated better recall.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Why does the author criticise the headlines mentioned?",
+        "options": [
+         "They deny that AI has any productivity benefits.",
+         "They focus only on younger learners.",
+         "They discourage the use of AI for any purpose.",
+         "They misrepresent nuanced research as literal harm."
+        ],
+        "correct_raw": "N",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "They misrepresent nuanced research as literal harm."
+         }
+        ],
+        "explanation": "This is a thematic-evaluation question. Refer to paragraph 1: 'headlines ... oversimplify the evidence ... Rather than literal damage, scholars discuss \"cognitive debt\".'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What learning outcome is directly linked to a lack of deep learning?",
+        "options": [
+         "improved creativity",
+         "poor recall of one's own writing",
+         "a higher sense of authorship",
+         "faster drafting speeds"
+        ],
+        "correct_raw": "U",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "poor recall of one's own writing"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 4: 'AI users rarely remembered or quoted accurately ..., suggesting little deep learning.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What is meant by 'reduced ownership' among AI-reliant participants?",
+        "options": [
+         "They plagiarised from peers.",
+         "They claimed stronger authorship than peers.",
+         "They refused to submit assignments.",
+         "They felt less responsible for the work produced."
+        ],
+        "correct_raw": "N",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "They felt less responsible for the work produced."
+         }
+        ],
+        "explanation": "This is a reference question. Refer to paragraph 6: '... reported the lowest sense of authorship, since the system generated much of the work.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Which reasoning best explains why AI-first users struggled when writing unaided later?",
+        "options": [
+         "Their vocabulary became too advanced for independent work.",
+         "The AI erased previous drafts.",
+         "Initial reliance prevented practice of analytical steps needed later.",
+         "They became overconfident and ignored instructions."
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "Initial reliance prevented practice of analytical steps needed later."
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 2: '... external tools handle steps the mind would otherwise perform' and paragraph 3: '... struggled more when later asked to write without it.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What is the recommended approach to balance AI use with learning?",
+        "options": [
+         "Avoid AI entirely to protect thinking skills.",
+         "Use AI first to save time, then think later.",
+         "Begin with personal effort, then turn to AI strategically.",
+         "Let AI make all planning decisions for consistency."
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "Begin with personal effort, then turn to AI strategically."
+         }
+        ],
+        "explanation": "This is a thematic-synthesis question. Refer to paragraph 8: 'Begin with your own cognitive effort before turning to AI' and paragraph 9: 'AI offers short-term convenience ... if used as a first resort.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Frequent outsourcing of planning and drafting can incur long-term cognitive [[debt]].",
+          "blanks": [
+           {
+            "answer": "debt",
+            "alternatives": [
+             "debt"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to paragraph 1: '... \"cognitive debt\": when frequent outsourcing of planning and drafting reduces the practice that strengthens core skills.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• With AI support, writers tended to produce work whose organisation appeared noticeably [[tidier]].",
+          "blanks": [
+           {
+            "answer": "tidier",
+            "alternatives": [
+             "tidier"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to paragraph 2: 'produced prose that was tidier in structure.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Students barely remembering what they have just written points to [[shallow]] levels of mental processing.",
+          "blanks": [
+           {
+            "answer": "shallow",
+            "alternatives": [
+             "shallow"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 3: 'showed poor recall ... suggesting shallow processing.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Outputs assisted by AI frequently sounded [[generic]], lacking distinctive voice.",
+          "blanks": [
+           {
+            "answer": "generic",
+            "alternatives": [
+             "generic"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to paragraph 5: '... less original, often generic.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Learners who drafted first on their own, then brought in ChatGPT, were notably more [[strategic]] in how they used the tool.",
+          "blanks": [
+           {
+            "answer": "strategic",
+            "alternatives": [
+             "strategic"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to paragraph 7: '... were more strategic.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. True or false? Students who started independently maintained higher engagement than those who started with ChatGPT.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "h",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "true"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 7: '... were more strategic, sustained higher engagement.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. True or false? The passage argues that AI never provides educational benefits.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "U",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 9: 'AI offers short-term convenience' indicates some benefits, though risks exist. The text acknowledges benefits while warning of risks."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. True or false? The studies included detailed comparisons between different AI models beyond ChatGPT.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "not given"
+         }
+        ],
+        "explanation": "This is an inference question. The text mentions 'ChatGPT' and 'AI assistant' but provides no detail about comparisons between different models. No specific model-to-model comparisons are described."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What central tension does paragraph 1 introduce?",
+        "options": [
+         "universal rejection of AI by educators",
+         "replacement of all human jobs by AI",
+         "efficiency gains versus possible weakening of core skills",
+         "complete elimination of memory tasks"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "efficiency gains versus possible weakening of core skills"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 1: 'While these technologies offer unprecedented efficiency ... acting as a cognitive crutch ... weakening the very skills they are designed to support.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Which potential outcome is NOT explicitly mentioned as a risk of over-reliance on AI?",
+        "options": [
+         "decline in problem-solving skills",
+         "reduced analytical depth",
+         "creativity being stifled",
+         "poorer time management skills"
+        ],
+        "correct_raw": "N",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "poorer time management skills"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 3: '... decline in problem-solving ... reduced capacity for deep, analytical thought ... stifling of creativity.' Time management is not mentioned."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What is the main function of the calculator comparison?",
+        "options": [
+         "to argue that tools can extend, not erase, human ability",
+         "to show that AI will replace teachers",
+         "to prove AI is superior to human intelligence",
+         "to discourage the use of automation"
+        ],
+        "correct_raw": "h",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "to argue that tools can extend, not erase, human ability"
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 4: 'Just as calculators did not eliminate our mathematical understanding ... AI can act as a partner.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What does the metaphor 'double-edged sword' convey about AI?",
+        "options": [
+         "It is mostly harmful in education.",
+         "It has no measurable effects.",
+         "It carries both benefits and risks.",
+         "It guarantees creativity."
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "It carries both benefits and risks."
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to paragraph 5: '... presents a double-edged sword ... does not inherently \"rot the brain\" ... potential to foster intellectual laziness.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Why might neural engagement be weaker with heavy AI use?",
+        "options": [
+         "AI causes biological brain damage.",
+         "AI encrypts information, making it less memorable.",
+         "Users skip effortful processes by outsourcing tasks.",
+         "Users are forced to multitask excessively."
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "Users skip effortful processes by outsourcing tasks."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 2: '... delegate critical thinking and memory tasks ... weaker neural engagement and poorer information recall.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Which statement best reconciles the opposing views presented?",
+        "options": [
+         "AI should replace human thought in routine and complex tasks.",
+         "Only experts should be allowed to use AI.",
+         "AI inevitably causes cognitive decline.",
+         "AI is neutral; outcomes depend on how we integrate it into thinking."
+        ],
+        "correct_raw": "N",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "AI is neutral; outcomes depend on how we integrate it into thinking."
+         }
+        ],
+        "explanation": "This is a reference question. Refer to paragraphs 4–5: '... many argue that AI is not a threat but a powerful tool that augments human intelligence ... The danger lies not in the existence of AI, but in our uncritical and passive consumption of it.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 2. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Used well, AI can free us from routine chores and support [[complex]] problem-solving.",
+          "blanks": [
+           {
+            "answer": "complex",
+            "alternatives": [
+             "complex"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a vocabulary-in-context question. Refer to paragraph 4: 'freeing up ... for higher-order thinking ... complex problem-solving.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. True or false? The text provides quantitative statistics comparing AI users and non-users.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "U",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a scope question. The passage references research and an MIT study but gives no numerical data. No statistics are provided."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. The phrase 'path of least mental resistance' implies that over-reliance on AI may:",
+        "options": [
+         "sharpen memory through constant practice.",
+         "make users avoid effortful thinking.",
+         "increase motivation to solve problems unaided.",
+         "force deeper analytical engagement."
+        ],
+        "correct_raw": "U",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "make users avoid effortful thinking."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 2: '... consistently choosing the path of least mental resistance ... atrophying our cognitive \"muscles\".'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Which role is NOT attributed to AI in the supportive view?",
+        "options": [
+         "tireless research assistant",
+         "brainstorming partner",
+         "personalised tutor",
+         "autonomous moral decision-maker"
+        ],
+        "correct_raw": "N",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "autonomous moral decision-maker"
+         }
+        ],
+        "explanation": "This is a factual recognition question. Refer to paragraph 4: 'tireless research assistant ... brainstorming partner ... tutor ... personalised learning experiences.' Autonomous moral decision-maker is not mentioned."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. According to paragraph 4, what is the key determinant of AI's impact on thinking?",
+        "options": [
+         "the brand of AI tool selected",
+         "the speed of internet connection",
+         "how strategically the user employs it",
+         "the number of features it offers"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "how strategically the user employs it"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 4: 'The key... is not the tool itself, but the manner in which it is used ... A strategic approach ... can enhance productivity and creativity.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Which action does the author most strongly recommend to reduce risks?",
+        "options": [
+         "banning AI in schools",
+         "promoting mindful, literate and judicious use",
+         "limiting AI to entertainment only",
+         "relying solely on human tutors"
+        ],
+        "correct_raw": "U",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "promoting mindful, literate and judicious use"
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 5: '... cultivate a culture of mindful engagement ... promoting digital literacy ... wield these powerful tools judiciously.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 2. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Some fear that AI can become a mental [[crutch]], weakening the very skills it is meant to assist.",
+          "blanks": [
+           {
+            "answer": "crutch",
+            "alternatives": [
+             "crutch"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a vocabulary-in-context question. Refer to paragraph 1: 'acting as a cognitive crutch ... weakening the very skills.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. True or false? The passage claims AI can help users focus on innovation by taking over repetitive tasks.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "h",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "true"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 4: 'liberate us from mundane and repetitive tasks, freeing up ... for higher-order thinking, such as innovation.' The text links AI's support to freeing capacity for innovation."
+       },
+       {
+        "type": "polling",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/outsmarting_ai_hallucinations/eb05_can_ai_rot_your_brain_reading/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

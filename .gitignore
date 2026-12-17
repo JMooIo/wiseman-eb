@@ -1,0 +1,12 @@
+# 本地凭证 / 会话状态（绝不提交）
+cookies.json
+state_full.json
+spark_state.json
+chrome-profile/
+__pycache__/
+*.pyc
+_vc.js
+_st.js
+# 旧的探索脚本与产物
+out/
+*.log

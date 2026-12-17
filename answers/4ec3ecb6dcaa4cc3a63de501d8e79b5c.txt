@@ -1,0 +1,188 @@
+==============================================================================
+Breaking the Stigma - Reading   (lesson_id=4ec3ecb6dcaa4cc3a63de501d8e79b5c)
+主题: Social Issues / Mental Health Matters   状态: incomplete   发布日期: 14 Sep (Mon)   截止: 30 Jun (Wed)
+==============================================================================
+
+## Easy   (满分 85%)   There are 8 questions. You can get a max of 85%.
+### Introduction
+  [1] (fillin) Refer to Text 1. What don't men want to show? Use the correct words from the text to complete the following sentence.
+       • Men don't want to show their [[emotion/vulnerability]] or any [[vulnerability/emotion]].
+       💡 This is a reference question. Refer to Text 1 paragraph 2: 'Men are often reluctant to speak to mental health professionals because of cultural norms against displaying emotion and vulnerability, Khemlani said.'
+  [2] (smc) Refer to Text 1. What is one of the biggest factors that can influence depression in men?
+       1. stress at work
+       2. too much work
+       3. underemployment
+       4. unemployment
+       ✔ 答案: 4. unemployment
+       💡 This is a reference question. Refer to Text 1, paragraph 2: '... it's no surprise that unemployment becomes one of the biggest factors that influences depression in men...'
+  [3] (smc) Refer to Text 1. What does mental health cost the global economy each year?
+       1. 1 million dollars
+       2. 1 billion dollars
+       3. 1 trillion dollars
+       4. 10 billion dollars
+       ✔ 答案: 3. 1 trillion dollars
+       💡 This is a factual question. Refer to Text 1, paragraph 3: 'But organisations that ignore mental health and employee burnout do so at their own peril: according to the WHO, depression and anxiety results in US$1 trillion per year in lost productivity to the global economy.'
+  [4] (fillin) Refer to Text 1, paragraphs 4 and 5. Are the following statements True, False or Not Given?
+       • Most businesses provide yoga and counselling for staff[[NG]]
+       • More should be done to stop creating stress for employees[[T]]
+       • Counselling and yoga puts mental health responsibility onto staff[[T]]
+       • Middle managers are adequately trained to help with mental health[[F]]
+       💡 This is a true or false question. Refer to Text 1, paragraphs 4 and 5. We are not told if most businesses provide yoga and counselling for staff. Henderson says that companies should reconsider their workplace practices to help employees with stress, and that offerings such as yoga puts the responsibility on individuals, so this is true. In paragraph 5, the writer says, '... mental wellness initiatives are often symied at middle management level. They also may not have the skills, training or confidence to help subordinates with mental health issues', so this is not true.
+  [5] (smc) Refer to Text 1. Why does Henderson use the app FormScore?
+       1. to help with meditation
+       2. to journal his daily life
+       3. to maintain his balance and mental wellness
+       4. to look at yoga balancing strategies
+       ✔ 答案: 3. to maintain his balance and mental wellness
+       💡 This is an inference question. Refer to Text 1, paragraph 6: 'The panellists compared their favourite strategies for mental wellness. For example, Henderson maintains his balance through meditation, journaling, and recording his emotional states on an app called FormScore.' We are told that Henderson does all these activities as a strategy to maintain his balance and mental wellness.
+  [6] (smc) Refer to Text 1. Why do some of the panellists think that it is important to confide their mental health struggles to colleagues?
+       1. they are more approachable and able to help them
+       2. it will make them less reluctant to speak to mental health professionals because of cultural norms against displaying emotion and vulnerability
+       3. because they cannot trust the HR department to prioritise their needs
+       4. so they can seek out honest connections with other people
+       ✔ 答案: 4. so they can seek out honest connections with other people
+       💡 This is a reference question. Refer to Text 1, paragraph 7: 'Studies have shown that workers are more likely to confide mental health struggles to colleagues than to HR or managers, and more than one panellist mentioned the importance of seeking out honest connections with other people.'
+  [7] (fillin) Refer to Text 1. Use one word from the passage to complete the following sentence.
+       • Being a [[breadwinner]] is tied to the social constructs of manhood and masculinity, which makes it significantly more difficult for men to confide in mental health professionals.
+       💡 This is a reference question. Refer to Text 1 paragraph 2: 'Men are often reluctant to speak to mental health professionals because of cultural norms against displaying emotion and vulnerability, Khemlani said. This is especially true when workplace difficulties are involved. "It's really tied in with our identity [as breadwinners], so it's no surprise that unemployment becomes one of the biggest factors that influences depression in men, significantly more so than in women."' A breadwinner (traditionally male) is a term used to describe the sole and primary income provider for a family or household.
+  [8] (smc) Refer to Text 2. True, false or not given? Movember is just about men's mental health issues.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a true of false reference question. Refer to Text 2 paragraph 1: 'The start of November kicks off the beginning of 'Movember' – an annual campaign that raises awareness and funds for various men's health issues.' 'Various' suggests more than one. Therefore, the answer is false.
+  [9] (smc) Refer to Text 2. How often does Movember take place?
+       1. every two years
+       2. every 6 months
+       3. every year
+       4. every three years
+       ✔ 答案: 3. every year
+       💡 This is a factual question. Refer to Text 2 paragraph 1: 'The start of November kicks off the beginning of 'Movember' – an annual campaign that raises awareness and funds for various men's health issues.' The word 'annual' tells us that it occurs once every year.
+  [10] (smc) Refer to Text 2. How much of the world's population may be suffering from some type of mental illness?
+       1. 6 million people
+       2. 1 billion people
+       3. nearly half of the world's population
+       4. a quarter of the world's population
+       ✔ 答案: 3. nearly half of the world's population
+       💡 This is a factual question. Refer to Text 2 paragraph 5: 'The World Health Organization states that nearly half the world's population may be affected by some type of mental illness.'
+  [11] (smc) Refer to Text 2. What are the potential consequences of chronic, poor mental health?
+       1. It can shorten one's lifespan.
+       2. It can positively affect one's overall well-being.
+       3. It can destigmatise mental health.
+       4. It can cause a person to have a one-off day.
+       ✔ 答案: 1. It can shorten one's lifespan.
+       💡 This is a factual question. Refer to Text 2, paragraph 6: 'Chronic, poor mental health can negatively impact a person's overall well-being, to the point of even shortening one's lifespan by an estimated 10-25 years for those with severe mental disorders. Suicide is one of these causes of early death.'
+  [12] (smc) Refer to Text 2. True, false or not given? The purpose of Movember is to see who can grow the biggest moustache.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a critical thinking question. Refer to Text 2: This is false. The point of growing a moustache during Movember is to show a visible sign of support, and to raise awareness for various men's health issues, e.g. physical and mental health issues, which may be stigmatised, not prioritised or not well understood.
+  [13] (polling) (无题干)
+       （非题目）
+
+## Challenging   (满分 100%)   There are 12 questions. Answer all the questions correctly to get the best possible of 100%.
+### Introduction
+  [1] (fillin) Refer to Text 1. What don't men want to show? Use the correct words from the text to complete the following sentence.
+       • Men don't want to show their [[emotion/vulnerability]] or any [[vulnerability/emotion]].
+       💡 Explanation: This is a reference question. Refer to Text 1 paragraph 2: 'Men are often reluctant to speak to mental health professionals because of cultural norms against displaying emotion and vulnerability, Khemlani said.'
+  [2] (smc) Refer to Text 1. What is one of the biggest factors that can influence depression in men?
+       1. stress at work
+       2. too much work
+       3. underemployment
+       4. unemployment
+       ✔ 答案: 4. unemployment
+       💡 This is a reference question. Refer to Text 1, paragraph 2: '... it's no surprise that unemployment becomes one of the biggest factors that influences depression in men...'
+  [3] (smc) Refer to Text 1. What does mental health cost the global economy each year?
+       1. 1 million dollars
+       2. 1 billion dollars
+       3. 1 trillion dollars
+       4. 10 billion dollars
+       ✔ 答案: 3. 1 trillion dollars
+       💡 This is a factual question. Refer to Text 1, paragraph 3: 'But organisations that ignore mental health and employee burnout do so at their own peril: according to the WHO, depression and anxiety results in US$1 trillion per year in lost productivity to the global economy.'
+  [4] (fillin) Refer to Text 1, paragraphs 4 and 5. Are the following statements True, False or Not Given?
+       • Most businesses provide yoga and counselling for staff[[NG]]
+       • More should be done to stop creating stress for employees[[T]]
+       • Counselling and yoga puts mental health responsibility onto staff[[T]]
+       • Middle managers are adequately trained to help with mental health[[F]]
+       💡 This is a true or false question. Refer to Text 1, paragraphs 4 and 5. We are not told if most businesses provide yoga and counselling for staff. Henderson says that companies should reconsider their workplace practices to help employees with stress, and that offerings such as yoga puts the responsibility on individuals, so this is true. In paragraph 5, the writer says, '... mental wellness initiatives are often symied at middle management level. They also may not have the skills, training or confidence to help subordinates with mental health issues', so this is not true.
+  [5] (smc) Refer to Text 1. Why does Henderson use the app FormScore?
+       1. to help with meditation
+       2. to journal his daily life
+       3. to maintain his balance and mental wellness
+       4. to look at yoga balancing strategies
+       ✔ 答案: 3. to maintain his balance and mental wellness
+       💡 This is an inference question. Refer to Text 1, paragraph 6: 'The panellists compared their favourite strategies for mental wellness. For example, Henderson maintains his balance through meditation, journaling, and recording his emotional states on an app called FormScore.' We are told that Henderson does all these activities as a strategy to maintain his balance and mental wellness.
+  [6] (smc) Refer to Text 1. Why do some of the panellists think that it is important to confide their mental health struggles to colleagues?
+       1. they are more approachable and able to help them
+       2. it will make them less reluctant to speak to mental health professionals because of cultural norms against displaying emotion and vulnerability
+       3. because they cannot trust the HR department to prioritise their needs
+       4. so they can seek out honest connections with other people
+       ✔ 答案: 4. so they can seek out honest connections with other people
+       💡 This is a reference question. Refer to Text 1, paragraph 7: 'Studies have shown that workers are more likely to confide mental health struggles to colleagues than to HR or managers, and more than one panellist mentioned the importance of seeking out honest connections with other people.'
+  [7] (fillin) Refer to Text 1. What did Melwani say was one of the event's biggest takeaways for him? Use one word from the passage to complete the following sentence.
+       • People who were able to talk about their mental health issues and come out stronger showed considerable [[strength]] of character.
+       💡 This is a reference question. Refer to Text 1 paragraph 9: '"To see people who have a lot of years of experience in life under their belt openly share without fear...breaking those stigmas towards [not] talking about these things as men because it looks girly, it looks weak, it looks scary—I think it's a show of strength."'
+  [8] (smc) Refer to Text 2. True, false or not given? Movember is just about men's mental health issues.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a true of false reference question. Refer to Text 2 paragraph 1: 'The start of November kicks off the beginning of 'Movember' – an annual campaign that raises awareness and funds for various men's health issues.' 'Various' suggests more than one. Therefore, the answer is false.
+  [9] (smc) Refer to Text 2. How often does Movember take place?
+       1. every two years
+       2. every 6 months
+       3. every year
+       4. every three years
+       ✔ 答案: 3. every year
+       💡 This is a factual question. Refer to Text 2 paragraph 1: 'The start of November kicks off the beginning of 'Movember' – an annual campaign that raises awareness and funds for various men's health issues.' The word 'annual' tells us that it occurs once every year.
+  [10] (smc) Refer to Text 2. How much of the world's population may be suffering from some type of mental illness?
+       1. 6 million people
+       2. 1 billion people
+       3. nearly half of the world's population
+       4. a quarter of the world's population
+       ✔ 答案: 3. nearly half of the world's population
+       💡 This is a factual question. Refer to Text 2 paragraph 5: 'The World Health Organization states that nearly half the world's population may be affected by some type of mental illness.'
+  [11] (smc) Refer to Text 2. What are the potential consequences of chronic, poor mental health?
+       1. It can shorten one's lifespan.
+       2. It can positively affect one's overall well-being.
+       3. It can destigmatise mental health.
+       4. It can cause a person to have a one-off day.
+       ✔ 答案: 1. It can shorten one's lifespan.
+       💡 This is a factual question. Refer to Text 2, paragraph 6: 'Chronic, poor mental health can negatively impact a person's overall well-being, to the point of even shortening one's lifespan by an estimated 10-25 years for those with severe mental disorders. Suicide is one of these causes of early death.'
+  [12] (smc) Refer to Text 2. True, false or not given? The purpose of Movember is to see who can grow the biggest moustache.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a critical thinking question. Refer to Text 2: This is false. The point of growing a moustache during Movember is to show a visible sign of support, and to raise awareness for various men's health issues, e.g. physical and mental health issues, which may be stigmatised, not prioritised or not well understood.
+  [13] (smc) Refer to Text 1. What does Khemlani mean by 'a "literacy gap" between men and women'?
+       1. Women read more books.
+       2. Women have higher rates of literacy than men.
+       3. Women are more emotionally in tune with their mental health.
+       4. Women are more informed and able to recognise mental health problems.
+       ✔ 答案: 4. Women are more informed and able to recognise mental health problems.
+       💡 This is an inference question. Refer to Text 1, paragraph 1: 'Thanks to a "literacy gap" between men and women about mental health issues, Khemlani said, men often have trouble identifying when problems arise.' This statement by Khemlani suggests that women are often more informed (higher literacy) and therefore able to identify when mental health problems arise and how to handle them.
+  [14] (smc) Refer to Text 1. What is the style of this text?
+       1. informative
+       2. persuasive
+       3. entertaining
+       4. narrative
+       ✔ 答案: 1. informative
+       💡 This is a thematic question. Refer to the whole of Text 1. This is a serious topic of discussion and the writer is aiming for an informative style in hopes of educating people about mental health issues and the stigma that surrounds it. The writer also gathers authentic perspectives and observations from various industry leaders that chose to speak out on the problems faced at the workplace.
+  [15] (smc) Refer to Text 2. What is the serious message behind Movember?
+       1. Destigmatising mental health can save lives.
+       2. Destigmatising health is trendy.
+       3. Destigmatising mental health is a fun awareness idea.
+       4. Destigmatising mental health is important only for men.
+       ✔ 答案: 1. Destigmatising mental health can save lives.
+       💡 This is an inference and thematic question. Refer to Text 2. 'Suicide is one of these causes of early death. Destigmatising the topic of mental health within our social circles is more than making it a trendy topic for small talk with friends—it can actually save lives.'
+  [16] (smc) Refer to Text 2. Why are men less likely than women to eat healthily or go for routine check-ups?
+       1. Women are more in touch with their health.
+       2. Men feel pressure to 'man up' and pretend nothing is wrong.
+       3. Some men have poor hygiene standards.
+       4. Men are scared of the doctor.
+       ✔ 答案: 2. Men feel pressure to 'man up' and pretend nothing is wrong.
+       💡 This is an inference question. Refer to Text 2, particularly paragraph 4 and 5. Men, under the expectations cast on them from toxic masculinity, are often pressured to 'man up' or not show stress or 'weakness' in fear of judgment and cognitive dissonance that stems from detracting from society's gender stereotypes. As such, there is greater reluctance to admit something is wrong; men often don't emphasise their personal health issues.
+  [17] (polling) (无题干)
+       （非题目）

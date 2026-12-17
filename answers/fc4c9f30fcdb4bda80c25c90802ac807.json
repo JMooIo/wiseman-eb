@@ -1,0 +1,807 @@
+{
+ "meta": {
+  "lesson_id": "fc4c9f30fcdb4bda80c25c90802ac807",
+  "title": "Beyond Rescue - Reading",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 2: Behind the Call: Scams, Trafficking and Technology",
+  "release": "16 Nov (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Beyond Rescue",
+  "level": "Level 5",
+  "type": "reading",
+  "seed": 9,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "85",
+    "description": "There are 8 questions. You can get a max of 85%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does Ms Lau say about leaving a scam centre?",
+        "options": [
+         "leaving is only the first step",
+         "families always blame survivors",
+         "investigations are unnecessary",
+         "finding work is usually easy"
+        ],
+        "correct_raw": "y",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "leaving is only the first step"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 1: 'Leaving is a crucial first step, but it is rarely the last.' The interview explains that survivors need further help after leaving."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Why might returning home be emotionally difficult for survivors?",
+        "options": [
+         "They expect immediate employment.",
+         "They feel certain that everyone understands them.",
+         "They may fear blame or criminal treatment.",
+         "They refuse all medical treatment."
+        ],
+        "correct_raw": "w",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "They may fear blame or criminal treatment."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 2: 'Some worry that their families will blame them. Others fear being treated as criminals because they were forced to take part in scams.' These fears can make returning home difficult."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does 'manageable' mean in paragraph 4?",
+        "options": [
+         "impossible to change",
+         "easier to control",
+         "completely private",
+         "more expensive"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "easier to control"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to paragraph 4: 'Small, practical steps can make daily life feel manageable again.' The word means easier to deal with or control."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What principle does Ms Lau recommend for investigations?",
+        "options": [
+         "They should investigate only people who lost money.",
+         "They should treat every person in exactly the same way.",
+         "They should ignore people who organised scams.",
+         "They should consider whether a person acted under threats."
+        ],
+        "correct_raw": "_",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "They should consider whether a person acted under threats."
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 3: 'But investigators should examine the circumstances carefully.' The text says that threats can reduce a person's freedom and responsibility."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. True or false? Families should demand that survivors explain every detail of what happened.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 4: 'Listen without demanding every detail.' The text directly advises families not to demand that survivors tell them everything."
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• While it is important to understand the difficult circumstances of the forced workers, the innocent victims who were robbed of their money also have a right to [[justice]].",
+          "blanks": [
+           {
+            "answer": "justice",
+            "alternatives": [
+             "justice"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 3: ' People may have lost their savings because of these scams, and they deserve justice too'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Match each event (i-iv) with the paragraph where it happens (A-D). Choose the correct option letter (A-D) in the space provided.",
+        "sets": [
+         {
+          "template": "{{b:Events}}",
+          "blanks": []
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "Families can support practical daily tasks.",
+          "blanks": []
+         },
+         {
+          "template": "[[C]]",
+          "blanks": [
+           {
+            "answer": "C",
+            "alternatives": [
+             "C"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "Survivors may fear being treated as criminals.",
+          "blanks": []
+         },
+         {
+          "template": "[[B]]",
+          "blanks": [
+           {
+            "answer": "B",
+            "alternatives": [
+             "B"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "Survivors can receive independent legal advice.",
+          "blanks": []
+         },
+         {
+          "template": "[[D]]",
+          "blanks": [
+           {
+            "answer": "D",
+            "alternatives": [
+             "D"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "Survivors may need medical treatment.",
+          "blanks": []
+         },
+         {
+          "template": "[[A]]",
+          "blanks": [
+           {
+            "answer": "A",
+            "alternatives": [
+             "A"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "{{b:Paragraph}}",
+          "blanks": []
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "{{b:A. paragraph 1}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:B. paragraph 2}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:C. paragraph 4}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:D. paragraph 7}}",
+          "blanks": []
+         }
+        ],
+        "explanation": "This is a sequencing question. Refer to the whole interview: (iv) 'Some need medical treatment; others need help contacting their families.' (ii) 'Others fear being treated as criminals because they were forced to take part in scams.' (i) 'Small, practical steps can make daily life feel manageable again.' (iii) 'Access to independent legal advice and confidential support can help them understand their options.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What may governments overlook if they measure success only by rescues?",
+        "options": [
+         "the number of criminal organisers arrested",
+         "what happens after rescue",
+         "the number of photographs taken",
+         "how many borders a worker crosses"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "what happens after rescue"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 1: 'If governments measure success only by the number of people rescued, they risk overlooking what happens afterwards.' The article argues that rescue is not the end of recovery."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What risk do survivors face without support?",
+        "options": [
+         "They will automatically receive a new job.",
+         "They will be protected from all legal action.",
+         "They may remain vulnerable to further exploitation.",
+         "They will refuse to return home."
+        ],
+        "correct_raw": "w",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "They may remain vulnerable to further exploitation."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 2: 'Without support, a person who has escaped one form of exploitation may remain vulnerable to another.' Lack of support can place survivors at continued risk."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What does the writer identify as the first priority?",
+        "options": [
+         "a reliable route to assistance",
+         "immediate prosecution of every survivor",
+         "the closing of all support organisations",
+         "the measurement of border crossings only"
+        ],
+        "correct_raw": "y",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "a reliable route to assistance"
+         }
+        ],
+        "explanation": "This is an organisational question. Refer to paragraph 3: 'The first priority should be a reliable route to assistance.' The writer presents access to help as the first policy priority."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What should authorities assess before deciding how to respond to someone found in a scam centre?",
+        "options": [
+         "whether the person arrived by air",
+         "whether the person has a photograph",
+         "whether the person knows the organisers personally",
+         "whether the person was threatened or prevented from leaving"
+        ],
+        "correct_raw": "_",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "whether the person was threatened or prevented from leaving"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 4: 'Authorities should assess whether a person was threatened, deceived or prevented from leaving before deciding how to respond.' The person's circumstances should guide the response."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. True or false? One government can solve the cross-border problem without help from other governments.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 6: 'Finally, no government can solve a cross-border problem alone.' The statement contradicts the writer's point that international cooperation is necessary."
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 2. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Without the ability to secure reliable jobs or clear their financial obligations, victims face the threat of additional [[exploitation]].",
+          "blanks": [
+           {
+            "answer": "exploitation",
+            "alternatives": [
+             "exploitation"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 2: ' Without support, a person who has escaped one form of exploitation may remain vulnerable to another.'"
+       },
+       {
+        "type": "polling",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Challenging",
+    "score": "100",
+    "description": "There are 12 questions. Answer all the questions correctly to get the best possible of 100%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does Ms Lau say about leaving a scam centre?",
+        "options": [
+         "leaving is only the first step",
+         "families always blame survivors",
+         "investigations are unnecessary",
+         "finding work is usually easy"
+        ],
+        "correct_raw": "y",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "leaving is only the first step"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 1: 'Leaving is a crucial first step, but it is rarely the last.' The interview explains that survivors need further help after leaving."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Why might returning home be emotionally difficult for survivors?",
+        "options": [
+         "They expect immediate employment.",
+         "They feel certain that everyone understands them.",
+         "They may fear blame or criminal treatment.",
+         "They refuse all medical treatment."
+        ],
+        "correct_raw": "w",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "They may fear blame or criminal treatment."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 2: 'Some worry that their families will blame them. Others fear being treated as criminals because they were forced to take part in scams.' These fears can make returning home difficult."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does 'manageable' mean in paragraph 4?",
+        "options": [
+         "impossible to change",
+         "easier to control",
+         "completely private",
+         "more expensive"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "easier to control"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to paragraph 4: 'Small, practical steps can make daily life feel manageable again.' The word means easier to deal with or control."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What principle does Ms Lau recommend for investigations?",
+        "options": [
+         "They should investigate only people who lost money.",
+         "They should treat every person in exactly the same way.",
+         "They should ignore people who organised scams.",
+         "They should consider whether a person acted under threats."
+        ],
+        "correct_raw": "_",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "They should consider whether a person acted under threats."
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 3: 'But investigators should examine the circumstances carefully.' The text says that threats can reduce a person's freedom and responsibility."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. True or false? Families should demand that survivors explain every detail of what happened.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 4: 'Listen without demanding every detail.' The text directly advises families not to demand that survivors tell them everything."
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• While it is important to understand the difficult circumstances of the forced workers, the innocent victims who were robbed of their money also have a right to [[justice]].",
+          "blanks": [
+           {
+            "answer": "justice",
+            "alternatives": [
+             "justice"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 3: ' People may have lost their savings because of these scams, and they deserve justice too'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Match each event (i-iv) with the paragraph where it happens (A-D). Choose the correct option letter (A-D) in the space provided.",
+        "sets": [
+         {
+          "template": "{{b:Events}}",
+          "blanks": []
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "Families can support practical daily tasks.",
+          "blanks": []
+         },
+         {
+          "template": "[[C]]",
+          "blanks": [
+           {
+            "answer": "C",
+            "alternatives": [
+             "C"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "Survivors may fear being treated as criminals.",
+          "blanks": []
+         },
+         {
+          "template": "[[B]]",
+          "blanks": [
+           {
+            "answer": "B",
+            "alternatives": [
+             "B"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "Survivors can receive independent legal advice.",
+          "blanks": []
+         },
+         {
+          "template": "[[D]]",
+          "blanks": [
+           {
+            "answer": "D",
+            "alternatives": [
+             "D"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "Survivors may need medical treatment.",
+          "blanks": []
+         },
+         {
+          "template": "[[A]]",
+          "blanks": [
+           {
+            "answer": "A",
+            "alternatives": [
+             "A"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "{{b:Paragraph}}",
+          "blanks": []
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "{{b:A. paragraph 1}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:B. paragraph 2}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:C. paragraph 4}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:D. paragraph 7}}",
+          "blanks": []
+         }
+        ],
+        "explanation": "This is a sequencing question. Refer to the whole interview: (iv) 'Some need medical treatment; others need help contacting their families.' (ii) 'Others fear being treated as criminals because they were forced to take part in scams.' (i) 'Small, practical steps can make daily life feel manageable again.' (iii) 'Access to independent legal advice and confidential support can help them understand their options.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What may governments overlook if they measure success only by rescues?",
+        "options": [
+         "the number of criminal organisers arrested",
+         "what happens after rescue",
+         "the number of photographs taken",
+         "how many borders a worker crosses"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "what happens after rescue"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 1: 'If governments measure success only by the number of people rescued, they risk overlooking what happens afterwards.' The article argues that rescue is not the end of recovery."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What risk do survivors face without support?",
+        "options": [
+         "They will automatically receive a new job.",
+         "They will be protected from all legal action.",
+         "They may remain vulnerable to further exploitation.",
+         "They will refuse to return home."
+        ],
+        "correct_raw": "w",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "They may remain vulnerable to further exploitation."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 2: 'Without support, a person who has escaped one form of exploitation may remain vulnerable to another.' Lack of support can place survivors at continued risk."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What does the writer identify as the first priority?",
+        "options": [
+         "a reliable route to assistance",
+         "immediate prosecution of every survivor",
+         "the closing of all support organisations",
+         "the measurement of border crossings only"
+        ],
+        "correct_raw": "y",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "a reliable route to assistance"
+         }
+        ],
+        "explanation": "This is an organisational question. Refer to paragraph 3: 'The first priority should be a reliable route to assistance.' The writer presents access to help as the first policy priority."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What should authorities assess before deciding how to respond to someone found in a scam centre?",
+        "options": [
+         "whether the person arrived by air",
+         "whether the person has a photograph",
+         "whether the person knows the organisers personally",
+         "whether the person was threatened or prevented from leaving"
+        ],
+        "correct_raw": "_",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "whether the person was threatened or prevented from leaving"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 4: 'Authorities should assess whether a person was threatened, deceived or prevented from leaving before deciding how to respond.' The person's circumstances should guide the response."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. True or false? One government can solve the cross-border problem without help from other governments.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 6: 'Finally, no government can solve a cross-border problem alone.' The statement contradicts the writer's point that international cooperation is necessary."
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 2. Complete the sentence, using ONE word from the text:",
+        "sets": [
+         {
+          "template": "• Without the ability to secure reliable jobs or clear their financial obligations, victims face the threat of additional [[exploitation]].",
+          "blanks": [
+           {
+            "answer": "exploitation",
+            "alternatives": [
+             "exploitation"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a factual question. Refer to paragraph 2: ' Without support, a person who has escaped one form of exploitation may remain vulnerable to another.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What policy approach is most strongly implied by Ms Lau’s final answer?",
+        "options": [
+         "Investigators should create conditions in which survivors can contribute evidence without being treated automatically as offenders.",
+         "Investigators should postpone all investigations until every survivor has fully recovered.",
+         "Investigators should protect survivors by preventing them from giving evidence about the operation.",
+         "Investigators should hold every person connected with a scam centre equally responsible."
+        ],
+        "correct_raw": "y",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "Investigators should create conditions in which survivors can contribute evidence without being treated automatically as offenders."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to paragraph 7: 'Protection and accountability need not be opposites; handled carefully, they can strengthen one another.' The passage implies that fair protection can improve, rather than obstruct, investigative work."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What is the main structural effect of the interviewer’s question about changing public attitudes?",
+        "options": [
+         "It introduces a legal argument that contradicts the earlier advice about employment.",
+         "It changes the interview from practical recovery to a detailed account of how advertisements are designed.",
+         "It broadens the discussion from helping individual survivors to challenging the social conditions that enable exploitation.",
+         "It concludes that public attitudes are more important than medical, legal or financial assistance."
+        ],
+        "correct_raw": "w",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "It broadens the discussion from helping individual survivors to challenging the social conditions that enable exploitation."
+         }
+        ],
+        "explanation": "This is an organisation question. Refer to paragraph 6: 'Instead of asking only, ‘Why did you go?’, we should also ask, ‘Who created the trap, and how can we prevent it?’' The question redirects attention from personal blame towards prevention and responsibility."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Why does the writer include the critics’ argument about the expense of support in paragraph 5?",
+        "options": [
+         "It dismisses concerns about expense by claiming that survivor services are inexpensive.",
+         "It anticipates a financial objection and reframes support as both protection for survivors and a possible aid to investigations.",
+         "It abandons the argument for government assistance and transfers responsibility to employers.",
+         "It proves that survivors are legally required to provide information before receiving help."
+        ],
+        "correct_raw": "f",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "It anticipates a financial objection and reframes support as both protection for survivors and a possible aid to investigations."
+         }
+        ],
+        "explanation": "This is an organisation question. Refer to paragraph 5: 'Moreover, survivors who trust the system may be more willing to provide information that helps investigators understand how recruitment networks operate.' The paragraph answers the cost objection by presenting support as beneficial to wider law enforcement."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Which broader principle about cross-border policy is conveyed by the safeguards listed in the final paragraph?",
+        "options": [
+         "International cooperation is useful only when governments adopt identical laws and priorities.",
+         "Governments should avoid sharing information because cooperation inevitably threatens personal privacy.",
+         "Protecting survivors requires governments to prioritise individual cases over all forms of cross-border investigation.",
+         "Cooperation between governments must be limited by safeguards that prevent administrative efficiency from endangering survivors."
+        ],
+        "correct_raw": "_",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "Cooperation between governments must be limited by safeguards that prevent administrative efficiency from endangering survivors."
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to paragraph 8: 'Effective policy requires both coordination between states and accountability for the consequences of their decisions.' The writer presents international cooperation as necessary but insists that it must remain responsible and protective."
+       },
+       {
+        "type": "polling",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/behind_the_call_scams_trafficking_and_technology/eb05_beyond_rescue_reading/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "lesson_id": "2f3cf0e72ac643a3958fd061e2c2d591",
+  "title": "A Phenomenal Era – Taylor Swift - Speaking",
+  "theme": "Popular Culture",
+  "module": "Celebfluence",
+  "release": "2 Nov (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "A Phenomenal Era – Taylor Swift",
+  "level": "Level 5",
+  "type": "speaking",
+  "seed": 19,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• Taylor Swift will soon [[wrap up]] the first part of her incredibly successful world tour.",
+          "blanks": [
+           {
+            "answer": "wrap up",
+            "alternatives": [
+             "wrap up"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• The tour has attracted millions of fans, in what must feel like a [[surreal]] moment for them, being part of a stadium full of other screaming fans.",
+          "blanks": [
+           {
+            "answer": "surreal",
+            "alternatives": [
+             "surreal"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• Swift has been an incredible example of success, [[paving the way]] for women to believe in themselves and follow their own dreams.",
+          "blanks": [
+           {
+            "answer": "paving the way",
+            "alternatives": [
+             "paving the way"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• Many fans hang around the [[vicinity]] of the stadium where she will hold her concert, just enjoying being present near their idol.",
+          "blanks": [
+           {
+            "answer": "vicinity",
+            "alternatives": [
+             "vicinity"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• It is this devotion by [[die-hard]] fans that makes Taylor Swift such a phenomenal success.",
+          "blanks": [
+           {
+            "answer": "die-hard",
+            "alternatives": [
+             "die-hard"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• Coupled with a [[savvy]] head for business, she is also one of the richest women in pop.",
+          "blanks": [
+           {
+            "answer": "savvy",
+            "alternatives": [
+             "savvy"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word or phrase from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• Concertgoers caused so much [[seismic]] activity from jumping up and down inside the venue that passersby outside thought there was a mini-earthquake.",
+          "blanks": [
+           {
+            "answer": "seismic",
+            "alternatives": [
+             "seismic"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/celebfluence/eb05_a_phenomenal_era_taylor_swift_speaking/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

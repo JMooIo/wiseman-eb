@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "lesson_id": "130e89901af24e209e97fbf33500119b",
+  "title": "Breaking the Stigma - Speaking",
+  "theme": "Social Issues",
+  "module": "Mental Health Matters",
+  "release": "21 Sep (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Breaking the Stigma",
+  "level": "Level 5",
+  "type": "speaking",
+  "seed": 69,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• When Dad became severely ill, Matthew had to leave school and find a job to become the [[breadwinner]] of the family.",
+          "blanks": [
+           {
+            "answer": "breadwinner",
+            "alternatives": [
+             "breadwinner"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The lawyer provided [[pro bono]] legal advice to employees claiming inhumane and stressful work conditions.",
+          "blanks": [
+           {
+            "answer": "pro bono",
+            "alternatives": [
+             "pro bono"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• Office politics within the company have [[stymied]] any sort of progress made in pushing for mental health policy reform.",
+          "blanks": [
+           {
+            "answer": "stymied",
+            "alternatives": [
+             "stymied"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The [[stigma]] that revolves around addiction makes it difficult for addicts to seek help.",
+          "blanks": [
+           {
+            "answer": "stigma",
+            "alternatives": [
+             "stigma"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The [[onus]] is on the government to provide a safe, welcoming and positive environment for its people and economy to thrive.",
+          "blanks": [
+           {
+            "answer": "onus",
+            "alternatives": [
+             "onus"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• After the summer workshop, the students amassed more than just practical skills and experience [[under their belt]] – they also made great friends and connections along the way.",
+          "blanks": [
+           {
+            "answer": "under their belt",
+            "alternatives": [
+             "under their belt"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the sentences using the correct word from the options given. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• Jane shows remarkable [[resilience]] in her ability to always recover from misfortune.",
+          "blanks": [
+           {
+            "answer": "resilience",
+            "alternatives": [
+             "resilience"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/mental_health_matters/eb05_breaking_the_stigma_speaking/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

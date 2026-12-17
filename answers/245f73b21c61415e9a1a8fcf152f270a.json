@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "lesson_id": "245f73b21c61415e9a1a8fcf152f270a",
+  "title": "Can AI ‘Rot Your Brain’? - Writing",
+  "theme": "Technology",
+  "module": "Outsmarting AI Hallucinations",
+  "release": "14 Dec (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Can AI 'Rot Your Brain'?",
+  "level": "Level 5",
+  "type": "writing",
+  "seed": 43,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Complete the paragraph, using the correct word from the vocabulary list. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "Over-relying on AI can cause your (1) [[cognitive]] skills to (2) [[erode]]. Indeed, {{b:relying on AI too much}} can harm your skills. This problem can (3) [[manifest]] as a reduced ability to think critically, and many are {{b:worried about losing their creative edge}}. Instead of (4) [[offloading]] all your mental tasks to a machine, you should use AI (5) [[judiciously]] {{b:to find ideas}} and {{b:to}} (6) [[augment]] {{b:your own intelligence}}, not replace it. Therefore, {{b:we need to learn how to use AI responsibly.}}",
+          "blanks": [
+           {
+            "answer": "cognitive",
+            "alternatives": [
+             "cognitive"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "erode",
+            "alternatives": [
+             "erode"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "manifest",
+            "alternatives": [
+             "manifest"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "offloading",
+            "alternatives": [
+             "offloading"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "judiciously",
+            "alternatives": [
+             "judiciously"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "augment",
+            "alternatives": [
+             "augment"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/outsmarting_ai_hallucinations/eb05_can_ai_rot_your_brain_writing/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

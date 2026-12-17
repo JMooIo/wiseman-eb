@@ -1,0 +1,216 @@
+==============================================================================
+Can AI ‘Rot Your Brain’? - Listening   (lesson_id=45650d3bce4943a5b13bbc09a4817d62)
+主题: Technology / Outsmarting AI Hallucinations   状态: new   发布日期: 7 Dec (Mon)   截止: 30 Jun (Wed)
+==============================================================================
+
+## Easy   (满分 85%)   There are 8 questions. You can get a max of 85%.
+### Introduction
+  [1] (smc) What was the main goal for all participants in the study?
+       1. to watch a video
+       2. to write an essay
+       3. to use an EEG headset
+       4. to quote what they wrote
+       ✔ 答案: 2. to write an essay
+       💡 This is a factual question. Refer to the beginning of the video: '54 participants were divided into three groups with one goal: write an essay.'
+  [2] (smc) What machine was used to track the brain wave activity of the participants?
+       1. a computer
+       2. a search engine
+       3. an EEG headset
+       4. a smart TV
+       ✔ 答案: 3. an EEG headset
+       💡 This is a factual question. Refer to the beginning of the video. 'All participants were connected to EEG headsets that tracked brain wave activity.'
+  [3] (smc) Which group showed the MOST brain activity?
+       1. the group that used only ChatGPT
+       2. the group that used search engines
+       3. the group that used only their brain
+       4. All groups showed the same activity.
+       ✔ 答案: 3. the group that used only their brain
+       💡 This is a factual question. Refer to the middle of the video. 'The brain-only group lit up with wide neural connectivity, deep thinking, memory access, and creativity in overdrive.'
+  [4] (smc) Which group showed the LEAST brain activity?
+       1. the group that used only ChatGPT
+       2. the group that used search engines
+       3. the group that used only their brain
+       4. The search engine and brain-only groups
+       ✔ 答案: 1. the group that used only ChatGPT
+       💡 This is a factual question. Refer to the middle of the video. '... the brains of those using Chat GPT were quiet, showing minimal activity and low engagement.'
+  [5] (smc) How did the ChatGPT users feel about the essays they wrote?
+       1. They felt like they owned their words.
+       2. They felt like pilots who were in control.
+       3. They felt like passengers who were not in control.
+       4. They felt very proud of their work.
+       ✔ 答案: 3. They felt like passengers who were not in control.
+       💡 This is a factual question. Refer to the middle of the video. The ChatGPT users 'didn't feel like they owned their words, feeling like passengers rather than pilots.'
+  [6] (smc) According to the video, what is the main reason for being careful when using AI?
+       1. It is very expensive.
+       2. It is not very smart.
+       3. It can make your brain think less.
+       4. It should be banned completely.
+       ✔ 答案: 3. It can make your brain think less.
+       💡 This is a thematic question. Refer to the end of the video. The main idea of the conclusion is about 'the cost of convenience': 'Every time you ask Chat GPT to think for you, your brain thinks a little bit less.'
+  [7] (smc) True or false? The study found that using a search engine was more mentally active than using only your brain.
+       1. true
+       2. false
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to the middle of the video. The search engine group was a 'middle path' with 'moderate brain activity', which is less than the 'brain-only group' that 'lit up'.
+  [8] (smc) True or false? Most of the ChatGPT users were able to correctly quote their essays.
+       1. true
+       2. false
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to the middle of the video. '... most Chat GPT users couldn't even remember what they wrote, with not a single correct quote.'
+  [9] (smc) True or false? The author of the transcript believes that AI should be banned.
+       1. true
+       2. false
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to the end of the video. 'This isn't about banning AI; it's about understanding the cost of convenience.'
+  [10] (fillin) Complete the following sentence, using ONE word from the video:
+       • The study is about understanding the cost of [[convenience]].
+       💡 This is a vocabulary question. Refer to the end of the video. 'This isn't about banning AI; it's about understanding the cost of convenience.' This key word summarises the main theme.
+  [11] (fillin) Complete the following sentence, using ONE word from the video:
+       • When the brain-only group used ChatGPT, they used it as a [[tool]], not a crutch.
+       💡 This is a vocabulary question. Refer to the end of the video. '... when the brain-only group used Chat GPT for the first time, their brain activity surged. They used AI as a tool, not a crutch.' The video uses this word to describe the positive way the brain-only group interacted with AI.
+  [12] (fillin) Match the writing group with the description of their brain activity.
+       {{b:Brain Activity Description}}
+       
+       {{b:A. lit up with wide connectivity and creativity}}
+       {{b:B. surged with activity when using AI as a tool}}
+       {{b:C. quiet, with minimal activity and low engagement}}
+       {{b:D. a middle path with moderate activity}}
+       
+       {{b:Group}}
+       
+       Group 1 (ChatGPT only)
+       [[C]]
+       Group 2 (search engine)
+       [[D]]
+       Group 3 (brain only)
+       [[A]]
+       Group 3 (subsequently using AI)
+       [[B]]
+       💡 This is a factual question. Refer to the middle and end of the video. The answers directly correspond to the descriptions of each group's brain activity as reported in the study.
+
+## Challenging   (满分 100%)   There are 12 questions. Answer all the questions correctly to get the best possible of 100%.
+### Introduction
+  [1] (smc) What was the main goal for all participants in the study?
+       1. to watch a video
+       2. to write an essay
+       3. to use an EEG headset
+       4. to quote what they wrote
+       ✔ 答案: 2. to write an essay
+       💡 This is a factual question. Refer to the beginning of the video: '54 participants were divided into three groups with one goal: write an essay.'
+  [2] (smc) What machine was used to track the brain wave activity of the participants?
+       1. a computer
+       2. a search engine
+       3. an EEG headset
+       4. a smart TV
+       ✔ 答案: 3. an EEG headset
+       💡 This is a factual question. Refer to the beginning of the video. 'All participants were connected to EEG headsets that tracked brain wave activity.'
+  [3] (smc) Which group showed the MOST brain activity?
+       1. the group that used only ChatGPT
+       2. the group that used search engines
+       3. the group that used only their brain
+       4. All groups showed the same activity.
+       ✔ 答案: 3. the group that used only their brain
+       💡 This is a factual question. Refer to the middle of the video. 'The brain-only group lit up with wide neural connectivity, deep thinking, memory access, and creativity in overdrive.'
+  [4] (smc) Which group showed the LEAST brain activity?
+       1. the group that used only ChatGPT
+       2. the group that used search engines
+       3. the group that used only their brain
+       4. The search engine and brain-only groups
+       ✔ 答案: 1. the group that used only ChatGPT
+       💡 This is a factual question. Refer to the middle of the video. '... the brains of those using Chat GPT were quiet, showing minimal activity and low engagement.'
+  [5] (smc) How did the ChatGPT users feel about the essays they wrote?
+       1. They felt like they owned their words.
+       2. They felt like pilots who were in control.
+       3. They felt like passengers who were not in control.
+       4. They felt very proud of their work.
+       ✔ 答案: 3. They felt like passengers who were not in control.
+       💡 This is a factual question. Refer to the middle of the video. The ChatGPT users 'didn't feel like they owned their words, feeling like passengers rather than pilots.'
+  [6] (smc) According to the video, what is the main reason for being careful when using AI?
+       1. It is very expensive.
+       2. It is not very smart.
+       3. It can make your brain think less.
+       4. It should be banned completely.
+       ✔ 答案: 3. It can make your brain think less.
+       💡 This is a thematic question. Refer to the end of the video. The main idea of the conclusion is about 'the cost of convenience': 'Every time you ask Chat GPT to think for you, your brain thinks a little bit less.'
+  [7] (smc) True or false? The study found that using a search engine was more mentally active than using only your brain.
+       1. true
+       2. false
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to the middle of the video. The search engine group was a 'middle path' with 'moderate brain activity', which is less than the 'brain-only group' that 'lit up'.
+  [8] (smc) True or false? Most of the ChatGPT users were able to correctly quote their essays.
+       1. true
+       2. false
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to the middle of the video. '... most Chat GPT users couldn't even remember what they wrote, with not a single correct quote.'
+  [9] (smc) True or false? The author of the transcript believes that AI should be banned.
+       1. true
+       2. false
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to the end of the video. 'This isn't about banning AI; it's about understanding the cost of convenience.'
+  [10] (fillin) Complete the following sentence, using ONE word from the video:
+       • The study is about understanding the cost of [[convenience]].
+       💡 This is a vocabulary question. Refer to the end of the video. 'This isn't about banning AI; it's about understanding the cost of convenience.' This key word summarises the main theme.
+  [11] (fillin) Complete the following sentence, using ONE word from the video:
+       • When the brain-only group used ChatGPT, they used it as a [[tool]], not a crutch.
+       💡 This is a vocabulary question. Refer to the end of the video. '... when the brain-only group used Chat GPT for the first time, their brain activity surged. They used AI as a tool, not a crutch.' The video uses this word to describe the positive way the brain-only group interacted with AI.
+  [12] (fillin) Match the writing group with the description of their brain activity.
+       {{b:Brain Activity Description}}
+       
+       {{b:A. lit up with wide connectivity and creativity}}
+       {{b:B. surged with activity when using AI as a tool}}
+       {{b:C. quiet, with minimal activity and low engagement}}
+       {{b:D. a middle path with moderate activity}}
+       
+       {{b:Group}}
+       
+       Group 1 (ChatGPT only)
+       [[C]]
+       Group 2 (search engine)
+       [[D]]
+       Group 3 (brain only)
+       [[A]]
+       Group 3 (subsequently using AI)
+       [[B]]
+       💡 This is a factual question. Refer to the middle and end of the video. The answers directly correspond to the descriptions of each group's brain activity as reported in the study.
+  [13] (smc) At the beginning of the video, what does the phrase 'rewiring your brain to do less' suggest about AI?
+       1. It is a type of brain surgery.
+       2. Using AI is like exercise for your brain.
+       3. Using AI might change your brain's habits, making it less active over time.
+       4. When using AI, our brain's electrical signals are being stopped.
+       ✔ 答案: 3. Using AI might change your brain's habits, making it less active over time.
+       💡 This is an inference question. Refer to the beginning of the video. The phrase is a metaphor. In the context of the whole video, it suggests that by letting AI do the thinking, you are training your brain to be lazy or less engaged.
+  [14] (smc) What happened in the 'final session' of the experiment?
+       1. The participants were all told to use search engines.
+       2. The groups were given a new task to test how their brains adapted to a different condition.
+       3. The participants were asked to remember their essays one last time.
+       4. The experiment ended and the results were published.
+       ✔ 答案: 2. The groups were given a new task to test how their brains adapted to a different condition.
+       💡 This is a sequencing question. Refer to the middle of the video. The speaker describes the first part of the study and then says 'Then came the twist. In the final session ...' before describing how the ChatGPT group had to write without AI and the brain-only group had to use AI. This indicates a new phase of the experiment.
+  [15] (smc) True or false? The study suggests that using a search engine is just as harmful to your brain as using ChatGPT.
+       1. true
+       2. false
+       ✔ 答案: 2. false
+       💡 This is an inference question. Refer to the middle of the video. The video describes the search engine group as a 'middle path with moderate brain activity', which was more active than the ChatGPT group's 'minimal activity'. So, it was not 'just as harmful.'
+  [16] (fillin) Complete the following sentence, using ONE word from the video:
+       • When the regular ChatGPT users had to write without AI, their brains struggled as if they had 'forgotten how to take the [[wheel]]'.
+       💡 This is a vocabulary question. Refer to the end of the video. 'To take the wheel' means to take control, so the sentence means their brains forgot how to lead the thinking process.
+  [17] (fillin) Match the metaphors with their meanings in the context of the video.
+       {{b:Metaphor}}
+       
+       a tool
+       [[B]]
+       a crutch
+       [[C]]
+       a passenger
+       [[D]]
+       a pilot
+       [[A]]
+       
+       {{b:Meaning}}
+       
+       {{b:A. a person who is in control of the process}}
+       {{b:B. something that helps you to actively and effectively carry out a task}}
+       {{b:C. something you depend on because of a weakness, which makes you passive}}
+       {{b:D. a person who is not in control and is just being carried along}}
+       
+       💡 This is a vocabulary question. Refer to the middle and the end of the video. (i) The brain-only group used AI as a tool (actively helping them). (ii) The opposite of a tool is a crutch (something you rely on passively). (iii) The ChatGPT users felt like passengers (not in control). (iv) The opposite of a passenger is a pilot (in control).

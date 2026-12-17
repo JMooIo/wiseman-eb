@@ -1,0 +1,263 @@
+[
+ {
+  "lesson_id": "12bee7e67f554f0b9a94e4d07ced8bcd",
+  "title": "Breaking the Stigma - Listening",
+  "theme": "Social Issues",
+  "module": "Mental Health Matters",
+  "questions": 28
+ },
+ {
+  "lesson_id": "4ec3ecb6dcaa4cc3a63de501d8e79b5c",
+  "title": "Breaking the Stigma - Reading",
+  "theme": "Social Issues",
+  "module": "Mental Health Matters",
+  "questions": 30
+ },
+ {
+  "lesson_id": "130e89901af24e209e97fbf33500119b",
+  "title": "Breaking the Stigma - Speaking",
+  "theme": "Social Issues",
+  "module": "Mental Health Matters",
+  "questions": 7
+ },
+ {
+  "lesson_id": "5ff344d4bfac464e9ea639fa8815eae9",
+  "title": "Breaking the Stigma - Writing",
+  "theme": "Social Issues",
+  "module": "Mental Health Matters",
+  "questions": 7
+ },
+ {
+  "lesson_id": "70aaeb9dd5a24b40be1bc322a855732e",
+  "title": "The Perfection Paradox - Listening",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 1: Recharge in the 852: Movement, Mindset, and Screen Time",
+  "questions": 29
+ },
+ {
+  "lesson_id": "e957548a172b403ab4d1704ac76cd6e4",
+  "title": "The Perfection Paradox - Reading",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 1: Recharge in the 852: Movement, Mindset, and Screen Time",
+  "questions": 35
+ },
+ {
+  "lesson_id": "a39c926356ed4ee3aef7074592c1072c",
+  "title": "The Perfection Paradox - Speaking",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 1: Recharge in the 852: Movement, Mindset, and Screen Time",
+  "questions": 1
+ },
+ {
+  "lesson_id": "4d5b83ddb66f4024bbd6b7be6f48d41e",
+  "title": "The Perfection Paradox - Writing",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 1: Recharge in the 852: Movement, Mindset, and Screen Time",
+  "questions": 1
+ },
+ {
+  "lesson_id": "36f52451eb804c759acd740e2fcd162a",
+  "title": "The Pursuit of Happiness - Listening",
+  "theme": "The Individual and Society",
+  "module": "The Art and Science of Happiness",
+  "questions": 30
+ },
+ {
+  "lesson_id": "7621ab63889f4c5b90c1f2f5d183e974",
+  "title": "The Pursuit of Happiness - Reading",
+  "theme": "The Individual and Society",
+  "module": "The Art and Science of Happiness",
+  "questions": 30
+ },
+ {
+  "lesson_id": "13fa8432e74e4bc08c411635bdc52ded",
+  "title": "The Pursuit of Happiness - Speaking",
+  "theme": "The Individual and Society",
+  "module": "The Art and Science of Happiness",
+  "questions": 7
+ },
+ {
+  "lesson_id": "d5b96ad7fce5479e8efb6656bff6df28",
+  "title": "The Pursuit of Happiness - Writing",
+  "theme": "The Individual and Society",
+  "module": "The Art and Science of Happiness",
+  "questions": 7
+ },
+ {
+  "lesson_id": "16349bf4ecb74bcbbef4fa6c6f0ddc81",
+  "title": "A Phenomenal Era – Taylor Swift - Listening",
+  "theme": "Popular Culture",
+  "module": "Celebfluence",
+  "questions": 28
+ },
+ {
+  "lesson_id": "f41f936b8fa94a4ab06a9731484fcd6c",
+  "title": "A Phenomenal Era – Taylor Swift - Reading",
+  "theme": "Popular Culture",
+  "module": "Celebfluence",
+  "questions": 28
+ },
+ {
+  "lesson_id": "2f3cf0e72ac643a3958fd061e2c2d591",
+  "title": "A Phenomenal Era – Taylor Swift - Speaking",
+  "theme": "Popular Culture",
+  "module": "Celebfluence",
+  "questions": 7
+ },
+ {
+  "lesson_id": "281c737042424c3696d6ef35c7a4ebeb",
+  "title": "A Phenomenal Era – Taylor Swift - Writing",
+  "theme": "Popular Culture",
+  "module": "Celebfluence",
+  "questions": 7
+ },
+ {
+  "lesson_id": "075d14946a40468abf55d3851aa8a33d",
+  "title": "Love vs. Attraction - Listening",
+  "theme": "The Individual and Society",
+  "module": "Navigating Respectful Relationships",
+  "questions": 28
+ },
+ {
+  "lesson_id": "81a7d38fe83a423ea6b80e02bbb28e77",
+  "title": "Love vs. Attraction - Reading",
+  "theme": "The Individual and Society",
+  "module": "Navigating Respectful Relationships",
+  "questions": 30
+ },
+ {
+  "lesson_id": "da27275d45ff4f7f801d166f2b169e75",
+  "title": "Beyond Rescue - Listening",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 2: Behind the Call: Scams, Trafficking and Technology",
+  "questions": 30
+ },
+ {
+  "lesson_id": "fc4c9f30fcdb4bda80c25c90802ac807",
+  "title": "Beyond Rescue - Reading",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 2: Behind the Call: Scams, Trafficking and Technology",
+  "questions": 32
+ },
+ {
+  "lesson_id": "97ad127c32a6443ca9328bf37fbb4c2a",
+  "title": "Beyond Rescue - Speaking",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 2: Behind the Call: Scams, Trafficking and Technology",
+  "questions": 1
+ },
+ {
+  "lesson_id": "5591f35f75ce4762ab1ef70a53c351c7",
+  "title": "Beyond Rescue - Writing",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 2: Behind the Call: Scams, Trafficking and Technology",
+  "questions": 1
+ },
+ {
+  "lesson_id": "6160fc17c4e54fc490a28a9aabbe1da5",
+  "title": "Love vs. Attraction - Speaking",
+  "theme": "The Individual and Society",
+  "module": "Navigating Respectful Relationships",
+  "questions": 8
+ },
+ {
+  "lesson_id": "9fd3b0ced277475691509726734c0ff0",
+  "title": "Love vs. Attraction - Writing",
+  "theme": "The Individual and Society",
+  "module": "Navigating Respectful Relationships",
+  "questions": 8
+ },
+ {
+  "lesson_id": "45650d3bce4943a5b13bbc09a4817d62",
+  "title": "Can AI ‘Rot Your Brain’? - Listening",
+  "theme": "Technology",
+  "module": "Outsmarting AI Hallucinations",
+  "questions": 29
+ },
+ {
+  "lesson_id": "4e3f42933bad46b394f6f8918dc39a36",
+  "title": "Can AI ‘Rot Your Brain’? - Reading",
+  "theme": "Technology",
+  "module": "Outsmarting AI Hallucinations",
+  "questions": 55
+ },
+ {
+  "lesson_id": "636ae240801240faa49b3cda741161c8",
+  "title": "Can AI ‘Rot Your Brain’? - Speaking",
+  "theme": "Technology",
+  "module": "Outsmarting AI Hallucinations",
+  "questions": 8
+ },
+ {
+  "lesson_id": "245f73b21c61415e9a1a8fcf152f270a",
+  "title": "Can AI ‘Rot Your Brain’? - Writing",
+  "theme": "Technology",
+  "module": "Outsmarting AI Hallucinations",
+  "questions": 1
+ },
+ {
+  "lesson_id": "ff808181a1e5bb2301a1e8bdc1b92055",
+  "title": "The Perfection Paradox",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff808181a20eedfb01a211b54ad712bb",
+  "title": "Beyond Rescue",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff80818193b9a01c0193ba3744180d3a",
+  "title": "Can Space Tourism be Eco-Friendly?",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff80818194d1a1e80194d98795190dd5",
+  "title": "Guardians of the Bamboo Forest",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff80818196d7c60901973f9fe8b66fc9",
+  "title": "Legends Reimagined: Game vs Movie",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff8081819b665509019b690739e31954",
+  "title": "Keeping Up with the Trend: Labubu and the Culture of Hype",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff80818196d7c60901973f5327236ab0",
+  "title": "My Father Was Scammed",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff8081819db16a03019db36fd6a1097b",
+  "title": "When Adventure Turns Tragic: The Real Cost of Extreme Sports",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff8081819a5a8a58019a5d74cda42c98",
+  "title": "Can AI ‘Rot Your Brain’?",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff8081819e1342d3019e15d74ffb2012",
+  "title": "The Wabi-Sabi of Humanity: The Beauty of Flaws",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff808181924e20e50192e566ec553dda",
+  "title": "Love vs. Attraction",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff8081819d9cd098019d9e86f8500110",
+  "title": "The Bystander Effect: From Inaction to Compassionate Action",
+  "error": "syntax error: line 1, column 0"
+ },
+ {
+  "lesson_id": "ff808181a1e094c101a1e3413b4722e5",
+  "title": "EB Hot Issue 2 - Deadline: 13 December (Sun) 23:59",
+  "error": "syntax error: line 1, column 0"
+ }
+]

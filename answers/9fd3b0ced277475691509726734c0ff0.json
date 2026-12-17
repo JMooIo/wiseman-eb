@@ -1,0 +1,189 @@
+{
+ "meta": {
+  "lesson_id": "9fd3b0ced277475691509726734c0ff0",
+  "title": "Love vs. Attraction - Writing",
+  "theme": "The Individual and Society",
+  "module": "Navigating Respectful Relationships",
+  "release": "30 Nov (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Love vs. Attraction",
+  "level": "Level 5",
+  "type": "writing",
+  "seed": 7,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Type the correct word or phrase into each sentence, using one of the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• [[Despite]] the long hours and challenging projects, Sarah believes that her new job at the design firm will help her grow both professionally and personally.",
+          "blanks": [
+           {
+            "answer": "Despite",
+            "alternatives": [
+             "Despite"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word or phrase into each sentence, using one of the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• However, she soon realises that if she doesn't take time to rest and recharge, her creativity will start to [[wilt]], just like a neglected plant.",
+          "blanks": [
+           {
+            "answer": "wilt",
+            "alternatives": [
+             "wilt"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word or phrase into each sentence, using one of the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• To avoid burnout, Sarah makes a point of taking regular breaks and engaging in activities where her mind is [[nourished]], like reading and hiking.",
+          "blanks": [
+           {
+            "answer": "nourished",
+            "alternatives": [
+             "nourished"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word or phrase into each sentence, using one of the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• At first, she thinks her career goals are [[doomed]] because the pressure is overwhelming, but slowly she learns how to manage her responsibilities.",
+          "blanks": [
+           {
+            "answer": "doomed",
+            "alternatives": [
+             "doomed"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word or phrase into each sentence, using one of the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• Sarah's [[obsession]] with perfection clouds her ability to see the progress she is making, and it takes a conversation with her mentor to help her regain perspective.",
+          "blanks": [
+           {
+            "answer": "obsession",
+            "alternatives": [
+             "obsession"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word or phrase into each sentence, using one of the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• Her mentor explains that Sarah sometimes [[projects]] unrealistic expectations onto herself, believing that success means never making mistakes.",
+          "blanks": [
+           {
+            "answer": "projects",
+            "alternatives": [
+             "projects"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word or phrase into each sentence, using one of the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• This [[infatuation]] with being the perfect employee distracts her from the fact that growth often comes from learning through failure.",
+          "blanks": [
+           {
+            "answer": "infatuation",
+            "alternatives": [
+             "infatuation"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type the correct word or phrase into each sentence, using one of the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "• Over time, Sarah realises that her career, just like life, will have its [[ups and downs]], and embracing those challenges will make her stronger in the long run.",
+          "blanks": [
+           {
+            "answer": "ups and downs",
+            "alternatives": [
+             "ups and downs"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/navigating_respectful_relationships/eb05_love_vs_attraction_writing/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "meta": {
+  "lesson_id": "075d14946a40468abf55d3851aa8a33d",
+  "title": "Love vs. Attraction - Listening",
+  "theme": "The Individual and Society",
+  "module": "Navigating Respectful Relationships",
+  "release": "9 Nov (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Love vs. Attraction",
+  "level": "Level 5",
+  "type": "listening",
+  "seed": 59,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "85",
+    "description": "There are 8 questions. You can get a max of 85%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "True or false? A crush typically begins with deep conversations or a strong sense of trust.",
+        "options": [
+         "true",
+         "false"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'A crush forms from basic information like that. Maybe the two of you have the same favourite colour, or you can quote an entire movie together.' It does not typically begin with deep conversations or a strong sense of trust, which are more characteristic of deeper, long-term relationships."
+       },
+       {
+        "type": "smc",
+        "text": "What does love require that a crush does not?",
+        "options": [
+         "understanding and hard work",
+         "huge romantic gestures",
+         "profound attraction",
+         "immediate excitement"
+        ],
+        "correct_raw": "G",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "understanding and hard work"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the beginning of the video: 'Love ... takes time to grow. It demands patience, understanding, and hard work.'"
+       },
+       {
+        "type": "smc",
+        "text": "What does the narrator mean by the word 'reckless' at the end of the video?",
+        "options": [
+         "strong",
+         "careless",
+         "calm",
+         "confusing"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "careless"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the end of the video: 'Crushes can be confusing, reckless, and inconsistent.' A 'reckless' crush is one that is careless or impulsive."
+       },
+       {
+        "type": "smc",
+        "text": "Why does love feel familiar over time?",
+        "options": [
+         "It is built on shared interests.",
+         "It feels like a friendship.",
+         "It grows from insecurity.",
+         "It creates excitement."
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "It feels like a friendship."
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the middle of the video: 'It's like being with your best friend, someone who knows you inside and out ...'"
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the following sentence, using a word from the video:",
+        "sets": [
+         {
+          "template": "• Being in love is an experience that teaches you how to be [[vulnerable]] with your partner.",
+          "blanks": [
+           {
+            "answer": "vulnerable",
+            "alternatives": [
+             "vulnerable"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the end of the video: 'You'll learn how to be vulnerable, how to compromise, and how to grow with someone.'"
+       },
+       {
+        "type": "smc",
+        "text": "True or false? A crush is described as peaceful and calming, lasting for a long time.",
+        "options": [
+         "true",
+         "false"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the beginning of the text: 'It's a lot like dancing with a flame, but it doesn't last forever.' A crush is described as exciting but short-lived, not peaceful or calming."
+       },
+       {
+        "type": "smc",
+        "text": "If something 'lingers', it ... .",
+        "options": [
+         "disappears quickly",
+         "stays longer than expected",
+         "happens suddenly",
+         "fades immediately"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "stays longer than expected"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the middle of the video: '... crushing on someone allows them to linger.' Something that 'lingers' stays or remains for a longer time than expected."
+       },
+       {
+        "type": "smc",
+        "text": "What is the main difference between a crush and love in terms of emotional security?",
+        "options": [
+         "A crush feels calm.",
+         "Love is based on trust.",
+         "A crush helps you grow.",
+         "Love makes you insecure."
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "Love is based on trust."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: '... love is built on the foundation of trust. When you love someone, you feel at ease with them ...'"
+       },
+       {
+        "type": "smc",
+        "text": "What is the main theme of this video?",
+        "options": [
+         "differences between crushes and love",
+         "how to develop a crush",
+         "tips for avoiding heartbreak",
+         "ways to build trust in a relationship"
+        ],
+        "correct_raw": "G",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "differences between crushes and love"
+         }
+        ],
+        "explanation": "This is a thematic question. The entire video explores various differences between having a crush and falling in love, explaining how each develops and feels over time."
+       },
+       {
+        "type": "smc",
+        "text": "If something 'thrives', it ... .",
+        "options": [
+         "struggles to grow",
+         "grows and prospers",
+         "declines over time",
+         "stays the same"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "grows and prospers"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the middle of the video: '... love thrives from deep connections.' 'Thrive' means to grow or prosper in a healthy way."
+       },
+       {
+        "type": "smc",
+        "text": "What can we infer about how love develops when it is said to 'sneak up on us'?",
+        "options": [
+         "Love appears suddenly with clear warning signs.",
+         "Love is always planned and intentionally pursued.",
+         "Love develops gradually, often without us realising it.",
+         "Love is predictable and easy to recognise from the start."
+        ],
+        "correct_raw": "E",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "Love develops gradually, often without us realising it."
+         }
+        ],
+        "explanation": "This is an inference and vocabulary question. Refer to the beginning of the video: 'Love, however, allows us to find inner peace within ourselves. It's a lot quieter, subtle even, and can sneak up on us when we least expect it.' The phrase 'sneak up on us' suggests that love may develop quietly and gradually, often without us being fully aware of it at first."
+       },
+       {
+        "type": "smc",
+        "text": "What is the narrator's tone towards love in the final part of the video?",
+        "options": [
+         "neutral",
+         "optimistic",
+         "uncertain",
+         "critical"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "optimistic"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the end of the video. The writer encourages readers to participate in self-reflection and offers positive advice: 'With your help, we can reach more people and provide our support,' indicating optimism."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Challenging",
+    "score": "100",
+    "description": "There are 12 questions. Answer all the questions correctly to get the best possible of 100%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "True or false? A crush typically begins with deep conversations or a strong sense of trust.",
+        "options": [
+         "true",
+         "false"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'A crush forms from basic information like that. Maybe the two of you have the same favourite colour, or you can quote an entire movie together.' It does not typically begin with deep conversations or a strong sense of trust, which are more characteristic of deeper, long-term relationships."
+       },
+       {
+        "type": "smc",
+        "text": "What does love require that a crush does not?",
+        "options": [
+         "understanding and hard work",
+         "huge romantic gestures",
+         "profound attraction",
+         "immediate excitement"
+        ],
+        "correct_raw": "G",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "understanding and hard work"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the beginning of the video: 'Love ... takes time to grow. It demands patience, understanding, and hard work.'"
+       },
+       {
+        "type": "smc",
+        "text": "What does the narrator mean by the word 'reckless' at the end of the video?",
+        "options": [
+         "strong",
+         "careless",
+         "calm",
+         "confusing"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "careless"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the end of the video: 'Crushes can be confusing, reckless, and inconsistent.' A 'reckless' crush is one that is careless or impulsive."
+       },
+       {
+        "type": "smc",
+        "text": "Why does love feel familiar over time?",
+        "options": [
+         "It is built on shared interests.",
+         "It feels like a friendship.",
+         "It grows from insecurity.",
+         "It creates excitement."
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "It feels like a friendship."
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the middle of the video: 'It's like being with your best friend, someone who knows you inside and out ...'"
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the following sentence, using a word from the video:",
+        "sets": [
+         {
+          "template": "• Being in love is an experience that teaches you how to be [[vulnerable]] with your partner.",
+          "blanks": [
+           {
+            "answer": "vulnerable",
+            "alternatives": [
+             "vulnerable"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to the end of the video: 'You'll learn how to be vulnerable, how to compromise, and how to grow with someone.'"
+       },
+       {
+        "type": "smc",
+        "text": "True or false? A crush is described as peaceful and calming, lasting for a long time.",
+        "options": [
+         "true",
+         "false"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the beginning of the text: 'It's a lot like dancing with a flame, but it doesn't last forever.' A crush is described as exciting but short-lived, not peaceful or calming."
+       },
+       {
+        "type": "smc",
+        "text": "If something 'lingers', it ... .",
+        "options": [
+         "disappears quickly",
+         "stays longer than expected",
+         "happens suddenly",
+         "fades immediately"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "stays longer than expected"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the middle of the video: '... crushing on someone allows them to linger.' Something that 'lingers' stays or remains for a longer time than expected."
+       },
+       {
+        "type": "smc",
+        "text": "What is the main difference between a crush and love in terms of emotional security?",
+        "options": [
+         "A crush feels calm.",
+         "Love is based on trust.",
+         "A crush helps you grow.",
+         "Love makes you insecure."
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "Love is based on trust."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: '... love is built on the foundation of trust. When you love someone, you feel at ease with them ...'"
+       },
+       {
+        "type": "smc",
+        "text": "What is the main theme of this video?",
+        "options": [
+         "differences between crushes and love",
+         "how to develop a crush",
+         "tips for avoiding heartbreak",
+         "ways to build trust in a relationship"
+        ],
+        "correct_raw": "G",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "differences between crushes and love"
+         }
+        ],
+        "explanation": "This is a thematic question. The entire video explores various differences between having a crush and falling in love, explaining how each develops and feels over time."
+       },
+       {
+        "type": "smc",
+        "text": "If something 'thrives', it ... .",
+        "options": [
+         "struggles to grow",
+         "grows and prospers",
+         "declines over time",
+         "stays the same"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "grows and prospers"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the middle of the video: '... love thrives from deep connections.' 'Thrive' means to grow or prosper in a healthy way."
+       },
+       {
+        "type": "smc",
+        "text": "What can we infer about how love develops when it is said to 'sneak up on us'?",
+        "options": [
+         "Love appears suddenly with clear warning signs.",
+         "Love is always planned and intentionally pursued.",
+         "Love develops gradually, often without us realising it.",
+         "Love is predictable and easy to recognise from the start."
+        ],
+        "correct_raw": "E",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "Love develops gradually, often without us realising it."
+         }
+        ],
+        "explanation": "This is an inference and vocabulary question. Refer to the beginning of the video: 'Love, however, allows us to find inner peace within ourselves. It's a lot quieter, subtle even, and can sneak up on us when we least expect it.' The phrase 'sneak up on us' suggests that love may develop quietly and gradually, often without us being fully aware of it at first."
+       },
+       {
+        "type": "smc",
+        "text": "What is the narrator's tone towards love in the final part of the video?",
+        "options": [
+         "neutral",
+         "optimistic",
+         "uncertain",
+         "critical"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "optimistic"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the end of the video. The writer encourages readers to participate in self-reflection and offers positive advice: 'With your help, we can reach more people and provide our support,' indicating optimism."
+       },
+       {
+        "type": "smc",
+        "text": "If you 'dive in the deep', you ... .",
+        "options": [
+         "examine a subject in detail",
+         "stay in shallow water",
+         "avoid difficult situations",
+         "remain on the surface"
+        ],
+        "correct_raw": "G",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "examine a subject in detail"
+         }
+        ],
+        "explanation": "This is an inference and vocabulary question. Refer to the middle of the video: 'Love isn't afraid to dive in the deep.' 'Dive in the deep' is an idiom that means to examine a subject in a lot of detail."
+       },
+       {
+        "type": "smc",
+        "text": "Why might someone in love be more willing to confront difficult situations compared to someone with a crush?",
+        "options": [
+         "Love requires maturity and emotional vulnerability, which fosters a willingness to face challenges.",
+         "People in love are more likely to avoid conflict to keep their relationship harmonious.",
+         "People with a crush have more life experience and are better equipped to handle difficult situations.",
+         "A crush gives people the confidence to deal with challenges, while love makes people anxious."
+        ],
+        "correct_raw": "G",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "Love requires maturity and emotional vulnerability, which fosters a willingness to face challenges."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the middle of the video: 'Love isn't afraid to dive in the deep. It asks us to be vulnerable ... and sometimes it means confronting the past and mending together.' The text implies that love fosters emotional maturity and the willingness to face challenging situations."
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the summary below, using one word from the passage in each blank.",
+        "sets": [
+         {
+          "template": "• A crush typically arises fast and is formed from basic connections, such as common activities or preferences. On the other hand, love grows more slowly and demands (i) [[patience]], mutual trust, and the ability to be (ii) [[vulnerable]] with each other. While a crush can create feelings of doubt or insecurity, love offers a stronger emotional foundation, providing a sense of calmness and allowing you to feel at (iii) [[ease]] with the other person.",
+          "blanks": [
+           {
+            "answer": "patience",
+            "alternatives": [
+             "patience"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "vulnerable",
+            "alternatives": [
+             "vulnerable"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "ease",
+            "alternatives": [
+             "ease"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the beginning and middle of the video: ‘A crush develops fast … Love, on the other hand, takes time to grow. It demands patience … Love … asks us to be vulnerable … When you love someone, you feel at ease with them …’"
+       },
+       {
+        "type": "smc",
+        "text": "Which of the following could be an alternative title for the text?",
+        "options": [
+         "The Science of Love",
+         "The Journey from Crush to Love",
+         "How to Make Your Crush Last Forever",
+         "The Dark Side of Love and Crushes"
+        ],
+        "correct_raw": ".",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "The Journey from Crush to Love"
+         }
+        ],
+        "explanation": "This is a thematic question. The video describes the differences between crushes and love, focusing on how crushes are fleeting and love requires time, patience, and emotional growth. The alternative title should reflect this journey of emotional evolution."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/navigating_respectful_relationships/eb05_love_vs_attraction_listening/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

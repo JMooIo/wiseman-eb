@@ -1,0 +1,799 @@
+{
+ "meta": {
+  "lesson_id": "da27275d45ff4f7f801d166f2b169e75",
+  "title": "Beyond Rescue - Listening",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 2: Behind the Call: Scams, Trafficking and Technology",
+  "release": "16 Nov (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Beyond Rescue",
+  "level": "Level 5",
+  "type": "listening",
+  "seed": 51,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "85",
+    "description": "There are 8 questions. You can get a max of 85%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "Why has Amir received none of his wages?",
+        "options": [
+         "His wages are sent to his family.",
+         "His wages are used to pay recruitment fees and living costs.",
+         "His wages are being saved for a future promotion.",
+         "His wages are used to buy factory equipment."
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "His wages are used to pay recruitment fees and living costs."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the beginning of the video: 'His boss claims they're being used to pay off his recruitment fees and living costs.' This explains why Amir has not received his wages."
+       },
+       {
+        "type": "smc",
+        "text": "What product will use the component Amir makes?",
+        "options": [
+         "laptop batteries",
+         "farming machines",
+         "cameras",
+         "electronic toys"
+        ],
+        "correct_raw": "M",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "cameras"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the beginning of the video: 'The component Amir makes will be used in cameras across the world.' This identifies the product connected to Amir's work."
+       },
+       {
+        "type": "smc",
+        "text": "Why is Gabrielle especially dependent on her employer?",
+        "options": [
+         "Her visa is tied to her employer.",
+         "Her visa allows her to work for any farm.",
+         "Her visa has already expired.",
+         "Her visa was issued by the electronics factory."
+        ],
+        "correct_raw": "O",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "Her visa is tied to her employer."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the beginning of the video: 'Her visa is tied to her employer, who has refused to give back her passport and warned her that if she complains about her treatment, he'll have her fired and deported.' This describes a condition that makes Gabrielle vulnerable."
+       },
+       {
+        "type": "smc",
+        "text": "What will the cobalt mined by Joseph be used to produce?",
+        "options": [
+         "cameras",
+         "clothing",
+         "farm equipment",
+         "laptop batteries"
+        ],
+        "correct_raw": "/",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "laptop batteries"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'The cobalt Joseph mines will be used to produce laptop batteries.' This connects Joseph's mining work to a consumer product."
+       },
+       {
+        "type": "smc",
+        "text": "According to the video, what happens to people who are victims of modern slavery?",
+        "options": [
+         "They receive lower-quality products.",
+         "They lose their freedom.",
+         "They move to different countries.",
+         "They become responsible for businesses."
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "They lose their freedom."
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the middle of the video: 'Whether tricked, coerced, or forced, they lose their freedom.' This states the central feature of modern slavery."
+       },
+       {
+        "type": "smc",
+        "text": "What does the term 'supply chain' represent?",
+        "options": [
+         "a list of products sold in one shop",
+         "a company's advertising strategy",
+         "a journey from raw materials to the final purchased form",
+         "a system for transporting workers home"
+        ],
+        "correct_raw": "M",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "a journey from raw materials to the final purchased form"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the middle of the video: 'Every product we buy undergoes a journey from raw materials to its final purchased form.' This explains what the term supply chain represents."
+       },
+       {
+        "type": "smc",
+        "text": "What difficulty can increasingly large supply chains create?",
+        "options": [
+         "They can make it harder to know about workers' conditions.",
+         "They guarantee that every worker is protected.",
+         "They reduce the number of suppliers worldwide.",
+         "They prevent companies from using global materials."
+        ],
+        "correct_raw": "O",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "They can make it harder to know about workers' conditions."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the middle of the video: 'However, it's now more challenging than ever to know about the conditions of workers at each stage of a supply chain.' This shows a negative consequence of increasingly large supply chains."
+       },
+       {
+        "type": "smc",
+        "text": "Why can the location of a work site increase the risk of exploitation?",
+        "options": [
+         "Remote work sites always have better housing.",
+         "Remote work sites employ only local people.",
+         "Remote work sites use fewer raw materials.",
+         "Remote work sites may receive too few labour inspections."
+        ],
+        "correct_raw": "/",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "Remote work sites may receive too few labour inspections."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'If the work site is remote, labour inspections can be too few, putting workers at greater risk of exploitation.' This identifies the location-related risk."
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the following sentence, using TWO words from the video:",
+        "sets": [
+         {
+          "template": "• According to the speaker, roughly 50 million individuals globally are currently trapped in [[modern slavery]].",
+          "blanks": [
+           {
+            "answer": "modern slavery",
+            "alternatives": [
+             "modern slavery"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'Sadly, like Joseph, Gabrielle, and Amir, 50 million people across the world are estimated to be living in modern slavery.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the following sentence, using ONE word from the video:",
+        "sets": [
+         {
+          "template": "• According to the speaker, it is essential for supply networks to be both transparent and [[traceable]].",
+          "blanks": [
+           {
+            "answer": "traceable",
+            "alternatives": [
+             "traceable"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the middle of the video: 'Supply chains must become transparent and traceable.' 'Traceable' means able to be followed through each stage of a supply chain."
+       },
+       {
+        "type": "smc",
+        "text": "True or false? Over half of all modern slavery victims are women.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "O",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "true"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'Over half of all victims are women, and a quarter are children.'"
+       },
+       {
+        "type": "smc",
+        "text": "True or false? Amir is 25 years old.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "M",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "not given"
+         }
+        ],
+        "explanation": "This is a factual question. Although the video provides details about Amir's work and living conditions, it does not mention his age."
+       },
+       {
+        "type": "fillin",
+        "text": "Match the events from the video (i–iv) with their position in the sequence (A–D). Choose the correct option letter for each event.",
+        "sets": [
+         {
+          "template": "{{b:Events from the video}}",
+          "blanks": []
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "The speaker gives a global estimate of people living in modern slavery.",
+          "blanks": []
+         },
+         {
+          "template": "[[B]]",
+          "blanks": [
+           {
+            "answer": "B",
+            "alternatives": [
+             "B"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "The speaker explains how a product’s supply chain works.",
+          "blanks": []
+         },
+         {
+          "template": "[[C]]",
+          "blanks": [
+           {
+            "answer": "C",
+            "alternatives": [
+             "C"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "The speaker introduces factors that increase exploitation risks.",
+          "blanks": []
+         },
+         {
+          "template": "[[D]]",
+          "blanks": [
+           {
+            "answer": "D",
+            "alternatives": [
+             "D"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "The speaker calls on parliamentarians to take action.",
+          "blanks": []
+         },
+         {
+          "template": "[[A]]",
+          "blanks": [
+           {
+            "answer": "A",
+            "alternatives": [
+             "A"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "{{b:Position in the sequence}}",
+          "blanks": []
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "{{b:A. the closing appeal to parliamentarians}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:B. the estimate following the personal examples}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:C. the explanation of a product’s journey}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:D. the discussion of factors increasing risk}}",
+          "blanks": []
+         }
+        ],
+        "explanation": "This is a sequencing question. Refer to the whole of the video: (i) 'Sadly, like Joseph, Gabrielle, and Amir, 50 million people across the world are estimated to be living in modern slavery.' (ii) 'Every product we buy undergoes a journey from raw materials to its final purchased form.' (iii) 'So what makes the risk of exploitation greater?' (iv) 'While combating this issue is the responsibility of all, you as parliamentarians have a unique opportunity to take action.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Challenging",
+    "score": "100",
+    "description": "There are 12 questions. Answer all the questions correctly to get the best possible of 100%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "Why has Amir received none of his wages?",
+        "options": [
+         "His wages are sent to his family.",
+         "His wages are used to pay recruitment fees and living costs.",
+         "His wages are being saved for a future promotion.",
+         "His wages are used to buy factory equipment."
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "His wages are used to pay recruitment fees and living costs."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the beginning of the video: 'His boss claims they're being used to pay off his recruitment fees and living costs.' This explains why Amir has not received his wages."
+       },
+       {
+        "type": "smc",
+        "text": "What product will use the component Amir makes?",
+        "options": [
+         "laptop batteries",
+         "farming machines",
+         "cameras",
+         "electronic toys"
+        ],
+        "correct_raw": "M",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "cameras"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the beginning of the video: 'The component Amir makes will be used in cameras across the world.' This identifies the product connected to Amir's work."
+       },
+       {
+        "type": "smc",
+        "text": "Why is Gabrielle especially dependent on her employer?",
+        "options": [
+         "Her visa is tied to her employer.",
+         "Her visa allows her to work for any farm.",
+         "Her visa has already expired.",
+         "Her visa was issued by the electronics factory."
+        ],
+        "correct_raw": "O",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "Her visa is tied to her employer."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the beginning of the video: 'Her visa is tied to her employer, who has refused to give back her passport and warned her that if she complains about her treatment, he'll have her fired and deported.' This describes a condition that makes Gabrielle vulnerable."
+       },
+       {
+        "type": "smc",
+        "text": "What will the cobalt mined by Joseph be used to produce?",
+        "options": [
+         "cameras",
+         "clothing",
+         "farm equipment",
+         "laptop batteries"
+        ],
+        "correct_raw": "/",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "laptop batteries"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'The cobalt Joseph mines will be used to produce laptop batteries.' This connects Joseph's mining work to a consumer product."
+       },
+       {
+        "type": "smc",
+        "text": "According to the video, what happens to people who are victims of modern slavery?",
+        "options": [
+         "They receive lower-quality products.",
+         "They lose their freedom.",
+         "They move to different countries.",
+         "They become responsible for businesses."
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "They lose their freedom."
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the middle of the video: 'Whether tricked, coerced, or forced, they lose their freedom.' This states the central feature of modern slavery."
+       },
+       {
+        "type": "smc",
+        "text": "What does the term 'supply chain' represent?",
+        "options": [
+         "a list of products sold in one shop",
+         "a company's advertising strategy",
+         "a journey from raw materials to the final purchased form",
+         "a system for transporting workers home"
+        ],
+        "correct_raw": "M",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "a journey from raw materials to the final purchased form"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the middle of the video: 'Every product we buy undergoes a journey from raw materials to its final purchased form.' This explains what the term supply chain represents."
+       },
+       {
+        "type": "smc",
+        "text": "What difficulty can increasingly large supply chains create?",
+        "options": [
+         "They can make it harder to know about workers' conditions.",
+         "They guarantee that every worker is protected.",
+         "They reduce the number of suppliers worldwide.",
+         "They prevent companies from using global materials."
+        ],
+        "correct_raw": "O",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "They can make it harder to know about workers' conditions."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to the middle of the video: 'However, it's now more challenging than ever to know about the conditions of workers at each stage of a supply chain.' This shows a negative consequence of increasingly large supply chains."
+       },
+       {
+        "type": "smc",
+        "text": "Why can the location of a work site increase the risk of exploitation?",
+        "options": [
+         "Remote work sites always have better housing.",
+         "Remote work sites employ only local people.",
+         "Remote work sites use fewer raw materials.",
+         "Remote work sites may receive too few labour inspections."
+        ],
+        "correct_raw": "/",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "Remote work sites may receive too few labour inspections."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'If the work site is remote, labour inspections can be too few, putting workers at greater risk of exploitation.' This identifies the location-related risk."
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the following sentence, using TWO words from the video:",
+        "sets": [
+         {
+          "template": "• According to the speaker, roughly 50 million individuals globally are currently trapped in [[modern slavery]].",
+          "blanks": [
+           {
+            "answer": "modern slavery",
+            "alternatives": [
+             "modern slavery"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'Sadly, like Joseph, Gabrielle, and Amir, 50 million people across the world are estimated to be living in modern slavery.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Complete the following sentence, using ONE word from the video:",
+        "sets": [
+         {
+          "template": "• According to the speaker, it is essential for supply networks to be both transparent and [[traceable]].",
+          "blanks": [
+           {
+            "answer": "traceable",
+            "alternatives": [
+             "traceable"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the middle of the video: 'Supply chains must become transparent and traceable.' 'Traceable' means able to be followed through each stage of a supply chain."
+       },
+       {
+        "type": "smc",
+        "text": "True or false? Over half of all modern slavery victims are women.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "O",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "true"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to the middle of the video: 'Over half of all victims are women, and a quarter are children.'"
+       },
+       {
+        "type": "smc",
+        "text": "True or false? Amir is 25 years old.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "M",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "not given"
+         }
+        ],
+        "explanation": "This is a factual question. Although the video provides details about Amir's work and living conditions, it does not mention his age."
+       },
+       {
+        "type": "fillin",
+        "text": "Match the events from the video (i–iv) with their position in the sequence (A–D). Write the correct option letter for each event.",
+        "sets": [
+         {
+          "template": "{{b:Events from the video}}",
+          "blanks": []
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "The speaker gives a global estimate of people living in modern slavery.",
+          "blanks": []
+         },
+         {
+          "template": "[[B]]",
+          "blanks": [
+           {
+            "answer": "B",
+            "alternatives": [
+             "B"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "The speaker explains how a product’s supply chain works.",
+          "blanks": []
+         },
+         {
+          "template": "[[C]]",
+          "blanks": [
+           {
+            "answer": "C",
+            "alternatives": [
+             "C"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "The speaker introduces factors that increase exploitation risks.",
+          "blanks": []
+         },
+         {
+          "template": "[[D]]",
+          "blanks": [
+           {
+            "answer": "D",
+            "alternatives": [
+             "D"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "The speaker calls on parliamentarians to take action.",
+          "blanks": []
+         },
+         {
+          "template": "[[A]]",
+          "blanks": [
+           {
+            "answer": "A",
+            "alternatives": [
+             "A"
+            ],
+            "selection": "A/B/C/D"
+           }
+          ]
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "{{b:Position in the sequence}}",
+          "blanks": []
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "{{b:A. the closing appeal to parliamentarians}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:B. the estimate following the personal examples}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:C. the explanation of a product’s journey}}",
+          "blanks": []
+         },
+         {
+          "template": "{{b:D. the discussion of factors increasing risk}}",
+          "blanks": []
+         }
+        ],
+        "explanation": "This is a sequencing question. Refer to the whole of the video: (i) 'Sadly, like Joseph, Gabrielle, and Amir, 50 million people across the world are estimated to be living in modern slavery.' (ii) 'Every product we buy undergoes a journey from raw materials to its final purchased form.' (iii) 'So what makes the risk of exploitation greater?' (iv) 'While combating this issue is the responsibility of all, you as parliamentarians have a unique opportunity to take action.'"
+       },
+       {
+        "type": "smc",
+        "text": "At the beginning of the video, why does the speaker present Amir’s, Gabrielle’s, and Joseph’s experiences separately before defining modern slavery?",
+        "options": [
+         "They illustrate different forms of control that restrict workers’ freedom for someone else’s benefit.",
+         "They show that modern slavery occurs only when workers cross international borders.",
+         "They demonstrate that poor housing is the defining feature of every forced-labour case.",
+         "They prove that consumer products are always made entirely by enslaved workers."
+        ],
+        "correct_raw": "O",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "They illustrate different forms of control that restrict workers’ freedom for someone else’s benefit."
+         }
+        ],
+        "explanation": "This is a inference question. Refer to the middle of the video: 'Modern slavery occurs when an individual is exploited by others for personal or commercial gain.' The three cases use different coercive methods but share the same exploitative purpose."
+       },
+       {
+        "type": "smc",
+        "text": "In the middle of the video, what is the main structural purpose of introducing the idea of a product’s journey immediately after the three personal accounts?",
+        "options": [
+         "to suggest that personal stories are less reliable than numerical estimates",
+         "to argue that products made in Asia are more dangerous than products made elsewhere",
+         "to connect individual cases of exploitation with the wider commercial systems that make those cases possible",
+         "to explain why consumers should stop buying all internationally produced goods"
+        ],
+        "correct_raw": "M",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "to connect individual cases of exploitation with the wider commercial systems that make those cases possible"
+         }
+        ],
+        "explanation": "This is a organisation question. Refer to the middle of the video: 'A supply chain represents this journey.' The speaker shifts from personal examples to the broader system linking workers, businesses, and products."
+       },
+       {
+        "type": "smc",
+        "text": "At the end of the video, what does the verb 'remediate' most nearly mean in the phrase about identifying, preventing, and remediating risks?",
+        "options": [
+         "hide evidence of exploitation from external investigators",
+         "identify effective ways to repair or address exploitation that has already been found",
+         "transfer responsibility for worker protection to consumers",
+         "expand production into locations with fewer labour inspections"
+        ],
+        "correct_raw": "6",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "identify effective ways to repair or address exploitation that has already been found"
+         }
+        ],
+        "explanation": "This is a vocabulary question. Refer to the end of the video: 'Maintaining a transparent supply chain requires businesses to develop good relationships with their suppliers, working together to identify, prevent, and remediate risks.' In this context, 'remediate' means taking action to correct or repair existing problems."
+       },
+       {
+        "type": "smc",
+        "text": "In the closing section, why does the speaker distinguish parliamentarians as having a 'unique opportunity' even while saying that combating modern slavery is everyone’s responsibility?",
+        "options": [
+         "They can personally inspect every workplace in every international supply chain.",
+         "They can guarantee that no migrant worker will ever face coercion.",
+         "They can replace businesses as the direct employers of workers abroad.",
+         "They can influence both the legal framework and public response surrounding worker exploitation."
+        ],
+        "correct_raw": "/",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "They can influence both the legal framework and public response surrounding worker exploitation."
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the end of the video: 'While combating this issue is the responsibility of all, you as parliamentarians have a unique opportunity to take action.' The suggested actions give parliamentarians power over laws, scrutiny, and public awareness."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/behind_the_call_scams_trafficking_and_technology/eb05_beyond_rescue_listening/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

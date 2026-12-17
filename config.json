@@ -1,0 +1,10 @@
+{
+  "translator": "eb2018",
+  "languages": ["en"],
+  "skin": "skin-eb2023",
+  "courseXml": "course/course_pc.exml",
+  "allowMoveSplit": true,
+  "showDictionary": true,
+  "showUploadRecord": true,
+  "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+}

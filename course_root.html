@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8"/>
+		<title>Wiseman Education</title>
+		<base href="./"/>
+		<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+		<link href="assets/fonts/fonts.css" rel="stylesheet"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1"/>
+		<link rel="icon" type="image/x-icon" href="favicon.ico"/>
+		<style id="root">
+			:root {
+				--logo: url(assets/images/logo.svg);
+				--lgbg: #e2e2e2;
+				--lgbd: #6c757d;
+			}
+		</style>
+	<link rel="stylesheet" href="src/styles-INC4QVHW.css"></head>
+
+	<body>
+		<app-root app-version="3.1.2">
+			<style>
+				#ld {
+					position: absolute;
+					width: 100%;
+					height: 100%;
+					display: flex;
+					flex-direction: column;
+					align-items: center;
+					justify-content: center;
+					text-align: center;
+					background-color: var(--lgbg);
+				}
+				#ld-l,
+				#ld-lc {
+					background-image: var(--logo);
+					background-size: auto 120px;
+					background-repeat: no-repeat;
+					background-position: center top;
+					height: 120px;
+					width: 100%;
+				}
+				#ld-lc {
+					height: 100%;
+					will-change: height;
+					filter: grayscale(1) brightness(2);
+				}
+				#ld-sp {
+					margin-top: 24px;
+					width: 48px;
+					height: 48px;
+					border-radius: 50%;
+					border: 6px solid transparent;
+					border-top-color: var(--lgbd);
+					animation: load 1s infinite linear;
+				}
+				@keyframes load {
+					0% {
+						transform: rotate(0);
+					}
+					100% {
+						transform: rotate(360deg);
+					}
+				}
+			</style>
+			<div id="ld">
+				<div id="ld-l"><div id="ld-lc"></div></div>
+				<div id="ld-sp"></div>
+				<!--[if IE
+					]><br /><br />This Application does not support <b>Internet Explorer</b>.<br />
+					Please switch to a <b>Modern Browsers</b>.
+				<![endif]-->
+			</div>
+		</app-root>
+			<script>
+			!(function (e) {
+				var n = document.getElementById('ld-lc').style,
+					o = 0,
+					r = 0;
+				(e.setProgress = function (e, t) {
+					if ((cancelAnimationFrame(r), 0 === t)) return (o = e), void (n.height = 100 - o + '%');
+					var i = performance.now(),
+						a = (e - o) / t,
+						m = function () {
+							if (o < e) {
+								requestAnimationFrame(m);
+								var r = performance.now();
+								(o = Math.min(o + 2 * a * (r - i), e)), (i = r), (n.height = 100 - o + '%');
+							}
+						};
+					r = requestAnimationFrame(m);
+				}),
+					e.setProgress(39, 2e3);
+			})(window);
+		</script>
+	<script src="src/polyfills-U76MRH5I.js" type="module"></script><script src="src/main-6TGQQVS6.js" type="module"></script></body>
+</html>

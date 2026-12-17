@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "lesson_id": "d5b96ad7fce5479e8efb6656bff6df28",
+  "title": "The Pursuit of Happiness - Writing",
+  "theme": "The Individual and Society",
+  "module": "The Art and Science of Happiness",
+  "release": "19 Oct (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "The Pursuit of Happiness",
+  "level": "Level 5",
+  "type": "writing",
+  "seed": 65,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Type in the appropriate word to match its meaning. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• the indulgence or satisfaction of one's own desires[[self-gratification]]",
+          "blanks": [
+           {
+            "answer": "self-gratification",
+            "alternatives": [
+             "self-gratification"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type in the appropriate word to match its meaning. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• a more equal and fairer distribution of resources[[equitable]]",
+          "blanks": [
+           {
+            "answer": "equitable",
+            "alternatives": [
+             "equitable"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type in the appropriate word to match its meaning. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• to wipe something out or get rid of it completely[[eradicate]]",
+          "blanks": [
+           {
+            "answer": "eradicate",
+            "alternatives": [
+             "eradicate"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type in the appropriate word to match its meaning. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• the state or quality of being worthy of honour and respect[[dignity]]",
+          "blanks": [
+           {
+            "answer": "dignity",
+            "alternatives": [
+             "dignity"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type in the appropriate word to match its meaning. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• a belief that the pursuit of pleasure is the sole or chief good in life [[hedonistic]]",
+          "blanks": [
+           {
+            "answer": "hedonistic",
+            "alternatives": [
+             "hedonistic"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type in the appropriate word to match its meaning. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• the action of going after something or someone[[pursuit]]",
+          "blanks": [
+           {
+            "answer": "pursuit",
+            "alternatives": [
+             "pursuit"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Type in the appropriate word to match its meaning. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• an idea or right that is preserved in a form that will be protected and respected[[enshrined]]",
+          "blanks": [
+           {
+            "answer": "enshrined",
+            "alternatives": [
+             "enshrined"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/the_art_and_science_of_happiness/eb05_the_pursuit_of_happiness_writing/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

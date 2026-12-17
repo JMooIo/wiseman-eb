@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "lesson_id": "a39c926356ed4ee3aef7074592c1072c",
+  "title": "The Perfection Paradox - Speaking",
+  "theme": "Hot Issues",
+  "module": "Hot Issue 1: Recharge in the 852: Movement, Mindset, and Screen Time",
+  "release": "5 Oct (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "The Perfection Paradox",
+  "level": "Level 5",
+  "type": "speaking",
+  "seed": 77,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Complete the sentences, using the correct word from the options given. Each word or phrase can be used only once.",
+        "sets": [
+         {
+          "template": "1. When people spend a lot of time on social media, it can be hard to [[differentiate]] real-life appearances from carefully edited images, creating a [[slippery slope]] of comparison.",
+          "blanks": [
+           {
+            "answer": "differentiate",
+            "alternatives": [
+             "differentiate"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "slippery slope",
+            "alternatives": [
+             "slippery slope"
+            ],
+            "selection": null
+           }
+          ]
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "2. A picture may be [[retouched/filtered]] or [[filtered/retouched]] before it is posted, even if the changes are not immediately obvious.",
+          "blanks": [
+           {
+            "answer": "retouched/filtered",
+            "alternatives": [
+             "retouched",
+             "filtered"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "filtered/retouched",
+            "alternatives": [
+             "filtered",
+             "retouched"
+            ],
+            "selection": null
+           }
+          ]
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "3. During periods of [[isolation]], some teenagers may spend more time online and feel greater pressure about how they present themselves.",
+          "blanks": [
+           {
+            "answer": "isolation",
+            "alternatives": [
+             "isolation"
+            ],
+            "selection": null
+           }
+          ]
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "4. In the students' project, heart rates [[spiked]] more when participants posted on Instagram than when they took a walk.",
+          "blanks": [
+           {
+            "answer": "spiked",
+            "alternatives": [
+             "spiked"
+            ],
+            "selection": null
+           }
+          ]
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "5. Heart rate and sleep are [[physiological]] signs that can offer clues about how the body responds to stress.",
+          "blanks": [
+           {
+            "answer": "physiological",
+            "alternatives": [
+             "physiological"
+            ],
+            "selection": null
+           }
+          ]
+         },
+         {
+          "template": "",
+          "blanks": []
+         },
+         {
+          "template": "6. The project raises interesting questions, but readers should consider its [[validity]] before applying its findings to all teenagers.",
+          "blanks": [
+           {
+            "answer": "validity",
+            "alternatives": [
+             "validity"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/recharge_in_the_852_movement_mindset_and_screen_time/eb05_the_perfection_paradox_speaking/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

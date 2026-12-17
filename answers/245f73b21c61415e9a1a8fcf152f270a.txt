@@ -1,0 +1,9 @@
+==============================================================================
+Can AI ‘Rot Your Brain’? - Writing   (lesson_id=245f73b21c61415e9a1a8fcf152f270a)
+主题: Technology / Outsmarting AI Hallucinations   状态: new   发布日期: 14 Dec (Mon)   截止: 30 Jun (Wed)
+==============================================================================
+
+## Easy   (满分 100%)   
+### Introduction
+  [1] (fillin) Complete the paragraph, using the correct word from the vocabulary list. Each word can be used only once.
+       Over-relying on AI can cause your (1) [[cognitive]] skills to (2) [[erode]]. Indeed, {{b:relying on AI too much}} can harm your skills. This problem can (3) [[manifest]] as a reduced ability to think critically, and many are {{b:worried about losing their creative edge}}. Instead of (4) [[offloading]] all your mental tasks to a machine, you should use AI (5) [[judiciously]] {{b:to find ideas}} and {{b:to}} (6) [[augment]] {{b:your own intelligence}}, not replace it. Therefore, {{b:we need to learn how to use AI responsibly.}}

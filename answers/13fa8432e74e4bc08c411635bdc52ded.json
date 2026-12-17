@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "lesson_id": "13fa8432e74e4bc08c411635bdc52ded",
+  "title": "The Pursuit of Happiness - Speaking",
+  "theme": "The Individual and Society",
+  "module": "The Art and Science of Happiness",
+  "release": "19 Oct (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "The Pursuit of Happiness",
+  "level": "Level 5",
+  "type": "speaking",
+  "seed": 26,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "100",
+    "description": "",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Now use these words to complete the following sentences. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• Our[[inalienable]]rights cannot be taken away from us.",
+          "blanks": [
+           {
+            "answer": "inalienable",
+            "alternatives": [
+             "inalienable"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Now use these words to complete the following sentences. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• Children's Day in Hong Kong is held[[annually]]on 4 April.",
+          "blanks": [
+           {
+            "answer": "annually",
+            "alternatives": [
+             "annually"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Now use these words to complete the following sentences. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• Many people believe in the[[entitlement]]of the elderly to receive medical benefits and a state pension.",
+          "blanks": [
+           {
+            "answer": "entitlement",
+            "alternatives": [
+             "entitlement"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Now use these words to complete the following sentences. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The United Nations[[unanimously]]voted to include the pursuit of happiness as a human right.",
+          "blanks": [
+           {
+            "answer": "unanimously",
+            "alternatives": [
+             "unanimously"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Now use these words to complete the following sentences. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• In order to raise money and awareness, the event was[[crowdsourced]]online.",
+          "blanks": [
+           {
+            "answer": "crowdsourced",
+            "alternatives": [
+             "crowdsourced"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Now use these words to complete the following sentences. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• Many people and organisations around the world are now[[proclaiming]]that happiness is a human right.",
+          "blanks": [
+           {
+            "answer": "proclaiming",
+            "alternatives": [
+             "proclaiming"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "fillin",
+        "text": "Now use these words to complete the following sentences. Each word can be used only once.",
+        "sets": [
+         {
+          "template": "• The world needs a more[[inclusive]]approach to progress if we are to achieve greater levels of happiness and well-being for everyone.",
+          "blanks": [
+           {
+            "answer": "inclusive",
+            "alternatives": [
+             "inclusive"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/the_art_and_science_of_happiness/eb05_the_pursuit_of_happiness_speaking/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

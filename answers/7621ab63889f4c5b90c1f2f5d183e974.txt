@@ -1,0 +1,216 @@
+==============================================================================
+The Pursuit of Happiness - Reading   (lesson_id=7621ab63889f4c5b90c1f2f5d183e974)
+主题: The Individual and Society / The Art and Science of Happiness   状态: new   发布日期: 12 Oct (Mon)   截止: 30 Jun (Wed)
+==============================================================================
+
+## Easy   (满分 85%)   There are 8 questions. You can get a max of 85%.
+### Introduction
+  [1] (smc) People now consider that the concept of progress must include the increase of human happiness and well-being.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 1. true
+       💡 This is a reference question. Refer to paragraph 1: 'People are now recognising that true 'progress' is about increasing human happiness and well-being…'
+  [2] (smc) How many member states voted to adopt the United Nations Resolution about happiness?
+       1. 2012
+       2. 193
+       3. 66
+       4. 281
+       ✔ 答案: 2. 193
+       💡 This is a factual question. Refer to paragraphs 2 and 3: '…all 193 member states of the United Nations (UN) General Assembly unanimously voted to adopt UN Resolution 66/281. This resolution declares that &quot;the pursuit of happiness is a fundamental human right and goal&quot;.'
+  [3] (smc) What does UN Resolution 66/281 declare?
+       1. that we need to celebrate being happy
+       2. that the UN needs to enforce more human rights
+       3. that people need more money and a higher income
+       4. that the pursuit of happiness is a human right
+       ✔ 答案: 4. that the pursuit of happiness is a human right
+       💡 This is a reference question. Refer to paragraph 3: 'This resolution declares that &quot;the pursuit of happiness is a fundamental human right and goal&quot;.'
+  [4] (smc) When was the International Day of Happiness first held?
+       1. 20 March 2013
+       2. 20 March 2014
+       3. 28 June 2012
+       4. 28 June 2013
+       ✔ 答案: 1. 20 March 2013
+       💡 This is an inference question. Refer to paragraph 4: 'An &quot;International Day of Happiness&quot; was established, to be held annually on 20 March, with the first … launched in 2013…' If an event is held annually (meaning 'every year'), and we are given the day on which this is to be held, then we can infer that the first Happiness Day was 20 March 2013.
+  [5] (smc) Who hosted the 24-hour music video show at the second World Happiness Day on 20 March 2014?
+       1. Ban Ki-moon
+       2. Hélène Franchineau
+       3. Pharrell Williams
+       4. Red from Angry Birds
+       ✔ 答案: 3. Pharrell Williams
+       💡 This is a reference question. Refer to paragraph 5: '…on 20 March 2014, American singer Pharrell Williams hosted the world's first 24-hour music video show.'
+  [6] (smc) What word does Pharrell Williams use to describe happiness as a right that should apply to everyone?
+       1. right
+       2. enshrined
+       3. happiness
+       4. birthright
+       ✔ 答案: 4. birthright
+       💡 This is a vocabulary and reference question. Refer to paragraph 6: 'Pharrell Williams… spoke to the UN… proclaiming that &quot;Happiness is your birthright&quot;.'
+  [7] (smc) Who drew up the United States Declaration of Independence of 1776?
+       1. the alien rights
+       2. the Founding Fathers
+       3. the Creator
+       4. the government
+       ✔ 答案: 2. the Founding Fathers
+       💡 This is an inference question. Refer to paragraph 8: 'The Founding Fathers who drew up the Declaration…' The 'Declaration' here means the Declaration of Independence of 1776 mentioned in paragraph 7.
+  [8] (smc) Happiness in the past was purely connected with self-gratification and the pursuit of pleasure.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is an inference question. Refer to paragraph 10: 'In the context of the Declaration of Independence, happiness was about an individual's contribution to society, rather than being about the pursuit of self-gratification.'
+  [9] (smc) What words are used in the passage to explain that the current definition of happiness now represents many more areas of life?
+       1. vastly expanded
+       2. different pursuits
+       3. sustainable development
+       4. decrease misery
+       ✔ 答案: 1. vastly expanded
+       💡 This is a vocabulary question. Refer to paragraph 11: '…the definition of happiness has been vastly expanded to cover a wide range of different pursuits...'
+  [10] (smc) Which of the following is NOT stated as being one of the new happiness goals?
+       1. no more poverty
+       2. zero hunger
+       3. having fun
+       4. clean water
+       ✔ 答案: 3. having fun
+       💡 This is a reference question. Refer to paragraph 12: 'The new happiness goals include: no poverty, zero hunger… clean water and sanitation.'
+  [11] (smc) What is suggested by the link made by the United Nations between our environment and our happiness?
+       1. that we should all be happy to recycle our technological gadgets to save our environment
+       2. that we all need to play Angry Birds to be happy
+       3. that we should all be very worried about our planet
+       4. that we need a sustainable environment to ensure true human happiness
+       ✔ 答案: 4. that we need a sustainable environment to ensure true human happiness
+       💡 This is an inference question. Refer to paragraphs 11 and 12: In paragraph 11, we are told that the new definition of happiness comes from the UN's 2015 Goals for Sustainable Development. Then in paragraph 12 the new goals are listed, ending with: 'The latest UN definition of human happiness also emphasises a number of climate change goals and environmental initiatives.' Climate change goals and environmental initiatives will both lead to a more sustainable world.
+  [12] (smc) As a newly appointed UN envoy, what is the leader of the Angry Birds representing?
+       1. action to increase the well-being of people and the planet
+       2. mobile game fun
+       3. action to make birds less angry
+       4. economic development
+       ✔ 答案: 1. action to increase the well-being of people and the planet
+       💡 This is an inference question. Refer to paragraphs 13 and 14: '… the UN appointed Red…as an envoy to inspire climate action toward a sustainable and happier future for us all,' and 'Red's appointment … is part of a campaign that makes a direct link between tackling climate change and people's happiness and well-being.' Climate change and sustainability are related to the well-being of our planet.
+  [13] (smc) Ban Ki-moon suggests Red's role will:
+       1. raise awareness about climate change
+       2. help the birds
+       3. make Red change colour
+       4. reduce inequalities
+       ✔ 答案: 1. raise awareness about climate change
+       💡 This is a reference question. Refer to paragraph 15: 'Red… our animated ambassador [will] raise awareness about the importance of addressing climate change.'
+  [14] (smc) What is the main purpose of this passage?
+       1. to explain how unhappy we are today
+       2. to show how attitudes to happiness have changed
+       3. to describe how we were happier in the past
+       4. to explain the role of the UN in making us happy
+       ✔ 答案: 2. to show how attitudes to happiness have changed
+       💡 This is a thematic question. Refer to the whole of the passage.
+  [15] (smc) What is the writing style of the passage?
+       1. humorous
+       2. informative
+       3. persuasive
+       4. descriptive
+       ✔ 答案: 2. informative
+       💡 This is a thematic question. Refer to the whole of the passage.
+
+## Challenging   (满分 100%)   There are 12 questions. Answer all the questions correctly to get the best possible of 100%.
+### Introduction
+  [1] (smc) True or false? People now consider that the concept of progress must include the increase of human happiness and well-being.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 1. true
+       💡 This is a reference question. Refer to paragraph 1: 'People are now recognising that true 'progress' is about increasing human happiness and well-being…'
+  [2] (smc) How many member states voted to adopt the United Nations Resolution about happiness?
+       1. 2012
+       2. 193
+       3. 66
+       4. 281
+       ✔ 答案: 2. 193
+       💡 This is a factual question. Refer to paragraphs 2 and 3: '…all 193 member states of the United Nations (UN) General Assembly unanimously voted to adopt UN Resolution 66/281. This resolution declares that &quot;the pursuit of happiness is a fundamental human right and goal&quot;.'
+  [3] (smc) What does UN Resolution 66/281 declare?
+       1. that we need to celebrate being happy
+       2. that the UN needs to enforce more human rights
+       3. that people need more money and a higher income
+       4. that the pursuit of happiness is a human right
+       ✔ 答案: 4. that the pursuit of happiness is a human right
+       💡 This is a reference question. Refer to paragraph 3: 'This resolution declares that &quot;the pursuit of happiness is a fundamental human right and goal&quot;.'
+  [4] (smc) When was the International Day of Happiness first held?
+       1. 20 March 2013
+       2. 20 March 2014
+       3. 28 June 2012
+       4. 28 June 2013
+       ✔ 答案: 1. 20 March 2013
+       💡 This is an inference question. Refer to paragraph 4: 'An &quot;International Day of Happiness&quot; was established, to be held annually on 20 March, with the first … launched in 2013…' If an event is held annually (meaning 'every year'), and we are given the day on which this is to be held, then we can infer that the first Happiness Day was 20 March 2013.
+  [5] (smc) Who hosted the 24-hour music video show at the second World Happiness Day on 20 March 2014?
+       1. Ban Ki-moon
+       2. Hélène Franchineau
+       3. Pharrell Williams
+       4. Red from Angry Birds
+       ✔ 答案: 3. Pharrell Williams
+       💡 This is a reference question. Refer to paragraph 5: '…on 20 March 2014, American singer Pharrell Williams hosted the world's first 24-hour music video show.'
+  [6] (smc) What word does Pharrell Williams use to describe happiness as a right that should apply to everyone?
+       1. right
+       2. enshrined
+       3. happiness
+       4. birthright
+       ✔ 答案: 4. birthright
+       💡 This is a vocabulary and reference question. Refer to paragraph 6: 'Pharrell Williams… spoke to the UN… proclaiming that &quot;Happiness is your birthright&quot;.'
+  [7] (smc) Who drew up the United States Declaration of Independence of 1776?
+       1. the alien rights
+       2. the Founding Fathers
+       3. the Creator
+       4. the government
+       ✔ 答案: 2. the Founding Fathers
+       💡 This is an inference question. Refer to paragraph 8: 'The Founding Fathers who drew up the Declaration…' The 'Declaration' here means the Declaration of Independence of 1776 mentioned in paragraph 7.
+  [8] (smc) True or false? Happiness in the past was purely connected with self-gratification and the pursuit of pleasure.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is an inference question. Refer to paragraph 10: 'In the context of the Declaration of Independence, happiness was about an individual's contribution to society, rather than being about the pursuit of self-gratification.'
+  [9] (smc) What words are used in the passage to explain that the current definition of happiness now represents many more areas of life?
+       1. vastly expanded
+       2. different pursuits
+       3. sustainable development
+       4. decrease misery
+       ✔ 答案: 1. vastly expanded
+       💡 This is a vocabulary question. Refer to paragraph 11: '…the definition of happiness has been vastly expanded to cover a wide range of different pursuits...'
+  [10] (smc) Which of the following is NOT stated as being one of the new happiness goals?
+       1. no more poverty
+       2. zero hunger
+       3. having fun
+       4. clean water
+       ✔ 答案: 3. having fun
+       💡 This is a reference question. Refer to paragraph 12: 'The new happiness goals include: no poverty, zero hunger… clean water and sanitation.'
+  [11] (smc) What is suggested by the link made by the United Nations between our environment and our happiness?
+       1. that we should all be happy to recycle our technological gadgets to save our environment
+       2. that we all need to play Angry Birds to be happy
+       3. that we should all be very worried about our planet
+       4. that we need a sustainable environment to ensure true human happiness
+       ✔ 答案: 4. that we need a sustainable environment to ensure true human happiness
+       💡 This is an inference question. Refer to paragraphs 11 and 12: In paragraph 11, we are told that the new definition of happiness comes from the UN's 2015 Goals for Sustainable Development. Then in paragraph 12 the new goals are listed, ending with: 'The latest UN definition of human happiness also emphasises a number of climate change goals and environmental initiatives.' Climate change goals and environmental initiatives will both lead to a more sustainable world.
+  [12] (smc) As a newly appointed UN envoy, what is the leader of the Angry Birds representing?
+       1. action to increase the well-being of people and the planet
+       2. mobile game fun
+       3. action to make birds less angry
+       4. economic development
+       ✔ 答案: 1. action to increase the well-being of people and the planet
+       💡 This is an inference question. Refer to paragraphs 13 and 14: '… the UN appointed Red…as an envoy to inspire climate action toward a sustainable and happier future for us all,' and 'Red's appointment … is part of a campaign that makes a direct link between tackling climate change and people's happiness and well-being.' Climate change and sustainability are related to the well-being of our planet.
+  [13] (smc) Ban Ki-moon suggests Red's role will:
+       1. raise awareness about climate change
+       2. help the birds
+       3. make Red change colour
+       4. reduce inequalities
+       ✔ 答案: 1. raise awareness about climate change
+       💡 This is a reference question. Refer to paragraph 15: 'Red… our animated ambassador [will] raise awareness about the importance of addressing climate change.'
+  [14] (smc) What is the main purpose of this passage?
+       1. to explain how unhappy we are today
+       2. to show how attitudes to happiness have changed
+       3. to describe how we were happier in the past
+       4. to explain the role of the UN in making us happy
+       ✔ 答案: 2. to show how attitudes to happiness have changed
+       💡 This is a thematic question. Refer to the whole of the passage.
+  [15] (smc) What is the writing style of the passage?
+       1. humorous
+       2. informative
+       3. persuasive
+       4. descriptive
+       ✔ 答案: 2. informative
+       💡 This is a thematic question. Refer to the whole of the passage.

@@ -1,0 +1,228 @@
+==============================================================================
+Beyond Rescue - Reading   (lesson_id=fc4c9f30fcdb4bda80c25c90802ac807)
+主题: Hot Issues / Hot Issue 2: Behind the Call: Scams, Trafficking and Technology   状态: new   发布日期: 16 Nov (Mon)   截止: 30 Jun (Wed)
+==============================================================================
+
+## Easy   (满分 85%)   There are 8 questions. You can get a max of 85%.
+### Introduction
+  [1] (smc) Refer to Text 1. What does Ms Lau say about leaving a scam centre?
+       1. leaving is only the first step
+       2. families always blame survivors
+       3. investigations are unnecessary
+       4. finding work is usually easy
+       ✔ 答案: 1. leaving is only the first step
+       💡 This is a factual question. Refer to paragraph 1: 'Leaving is a crucial first step, but it is rarely the last.' The interview explains that survivors need further help after leaving.
+  [2] (smc) Refer to Text 1. Why might returning home be emotionally difficult for survivors?
+       1. They expect immediate employment.
+       2. They feel certain that everyone understands them.
+       3. They may fear blame or criminal treatment.
+       4. They refuse all medical treatment.
+       ✔ 答案: 3. They may fear blame or criminal treatment.
+       💡 This is an inference question. Refer to paragraph 2: 'Some worry that their families will blame them. Others fear being treated as criminals because they were forced to take part in scams.' These fears can make returning home difficult.
+  [3] (smc) Refer to Text 1. What does 'manageable' mean in paragraph 4?
+       1. impossible to change
+       2. easier to control
+       3. completely private
+       4. more expensive
+       ✔ 答案: 2. easier to control
+       💡 This is a vocabulary question. Refer to paragraph 4: 'Small, practical steps can make daily life feel manageable again.' The word means easier to deal with or control.
+  [4] (smc) Refer to Text 1. What principle does Ms Lau recommend for investigations?
+       1. They should investigate only people who lost money.
+       2. They should treat every person in exactly the same way.
+       3. They should ignore people who organised scams.
+       4. They should consider whether a person acted under threats.
+       ✔ 答案: 4. They should consider whether a person acted under threats.
+       💡 This is a thematic question. Refer to paragraph 3: 'But investigators should examine the circumstances carefully.' The text says that threats can reduce a person's freedom and responsibility.
+  [5] (smc) Refer to Text 1. True or false? Families should demand that survivors explain every detail of what happened.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to paragraph 4: 'Listen without demanding every detail.' The text directly advises families not to demand that survivors tell them everything.
+  [6] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • While it is important to understand the difficult circumstances of the forced workers, the innocent victims who were robbed of their money also have a right to [[justice]].
+       💡 This is a factual question. Refer to paragraph 3: ' People may have lost their savings because of these scams, and they deserve justice too'
+  [7] (fillin) Refer to Text 1. Match each event (i-iv) with the paragraph where it happens (A-D). Choose the correct option letter (A-D) in the space provided.
+       {{b:Events}}
+       
+       Families can support practical daily tasks.
+       [[C]]
+       Survivors may fear being treated as criminals.
+       [[B]]
+       Survivors can receive independent legal advice.
+       [[D]]
+       Survivors may need medical treatment.
+       [[A]]
+       
+       {{b:Paragraph}}
+       
+       {{b:A. paragraph 1}}
+       {{b:B. paragraph 2}}
+       {{b:C. paragraph 4}}
+       {{b:D. paragraph 7}}
+       💡 This is a sequencing question. Refer to the whole interview: (iv) 'Some need medical treatment; others need help contacting their families.' (ii) 'Others fear being treated as criminals because they were forced to take part in scams.' (i) 'Small, practical steps can make daily life feel manageable again.' (iii) 'Access to independent legal advice and confidential support can help them understand their options.'
+  [8] (smc) Refer to Text 2. What may governments overlook if they measure success only by rescues?
+       1. the number of criminal organisers arrested
+       2. what happens after rescue
+       3. the number of photographs taken
+       4. how many borders a worker crosses
+       ✔ 答案: 2. what happens after rescue
+       💡 This is a thematic question. Refer to paragraph 1: 'If governments measure success only by the number of people rescued, they risk overlooking what happens afterwards.' The article argues that rescue is not the end of recovery.
+  [9] (smc) Refer to Text 2. What risk do survivors face without support?
+       1. They will automatically receive a new job.
+       2. They will be protected from all legal action.
+       3. They may remain vulnerable to further exploitation.
+       4. They will refuse to return home.
+       ✔ 答案: 3. They may remain vulnerable to further exploitation.
+       💡 This is an inference question. Refer to paragraph 2: 'Without support, a person who has escaped one form of exploitation may remain vulnerable to another.' Lack of support can place survivors at continued risk.
+  [10] (smc) Refer to Text 2. What does the writer identify as the first priority?
+       1. a reliable route to assistance
+       2. immediate prosecution of every survivor
+       3. the closing of all support organisations
+       4. the measurement of border crossings only
+       ✔ 答案: 1. a reliable route to assistance
+       💡 This is an organisational question. Refer to paragraph 3: 'The first priority should be a reliable route to assistance.' The writer presents access to help as the first policy priority.
+  [11] (smc) Refer to Text 2. What should authorities assess before deciding how to respond to someone found in a scam centre?
+       1. whether the person arrived by air
+       2. whether the person has a photograph
+       3. whether the person knows the organisers personally
+       4. whether the person was threatened or prevented from leaving
+       ✔ 答案: 4. whether the person was threatened or prevented from leaving
+       💡 This is a factual question. Refer to paragraph 4: 'Authorities should assess whether a person was threatened, deceived or prevented from leaving before deciding how to respond.' The person's circumstances should guide the response.
+  [12] (smc) Refer to Text 2. True or false? One government can solve the cross-border problem without help from other governments.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to paragraph 6: 'Finally, no government can solve a cross-border problem alone.' The statement contradicts the writer's point that international cooperation is necessary.
+  [13] (fillin) Refer to Text 2. Complete the sentence, using ONE word from the text:
+       • Without the ability to secure reliable jobs or clear their financial obligations, victims face the threat of additional [[exploitation]].
+       💡 This is a factual question. Refer to paragraph 2: ' Without support, a person who has escaped one form of exploitation may remain vulnerable to another.'
+  [14] (polling) (无题干)
+       （非题目）
+
+## Challenging   (满分 100%)   There are 12 questions. Answer all the questions correctly to get the best possible of 100%.
+### Introduction
+  [1] (smc) Refer to Text 1. What does Ms Lau say about leaving a scam centre?
+       1. leaving is only the first step
+       2. families always blame survivors
+       3. investigations are unnecessary
+       4. finding work is usually easy
+       ✔ 答案: 1. leaving is only the first step
+       💡 This is a factual question. Refer to paragraph 1: 'Leaving is a crucial first step, but it is rarely the last.' The interview explains that survivors need further help after leaving.
+  [2] (smc) Refer to Text 1. Why might returning home be emotionally difficult for survivors?
+       1. They expect immediate employment.
+       2. They feel certain that everyone understands them.
+       3. They may fear blame or criminal treatment.
+       4. They refuse all medical treatment.
+       ✔ 答案: 3. They may fear blame or criminal treatment.
+       💡 This is an inference question. Refer to paragraph 2: 'Some worry that their families will blame them. Others fear being treated as criminals because they were forced to take part in scams.' These fears can make returning home difficult.
+  [3] (smc) Refer to Text 1. What does 'manageable' mean in paragraph 4?
+       1. impossible to change
+       2. easier to control
+       3. completely private
+       4. more expensive
+       ✔ 答案: 2. easier to control
+       💡 This is a vocabulary question. Refer to paragraph 4: 'Small, practical steps can make daily life feel manageable again.' The word means easier to deal with or control.
+  [4] (smc) Refer to Text 1. What principle does Ms Lau recommend for investigations?
+       1. They should investigate only people who lost money.
+       2. They should treat every person in exactly the same way.
+       3. They should ignore people who organised scams.
+       4. They should consider whether a person acted under threats.
+       ✔ 答案: 4. They should consider whether a person acted under threats.
+       💡 This is a thematic question. Refer to paragraph 3: 'But investigators should examine the circumstances carefully.' The text says that threats can reduce a person's freedom and responsibility.
+  [5] (smc) Refer to Text 1. True or false? Families should demand that survivors explain every detail of what happened.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to paragraph 4: 'Listen without demanding every detail.' The text directly advises families not to demand that survivors tell them everything.
+  [6] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • While it is important to understand the difficult circumstances of the forced workers, the innocent victims who were robbed of their money also have a right to [[justice]].
+       💡 This is a factual question. Refer to paragraph 3: ' People may have lost their savings because of these scams, and they deserve justice too'
+  [7] (fillin) Refer to Text 1. Match each event (i-iv) with the paragraph where it happens (A-D). Choose the correct option letter (A-D) in the space provided.
+       {{b:Events}}
+       
+       Families can support practical daily tasks.
+       [[C]]
+       Survivors may fear being treated as criminals.
+       [[B]]
+       Survivors can receive independent legal advice.
+       [[D]]
+       Survivors may need medical treatment.
+       [[A]]
+       
+       {{b:Paragraph}}
+       
+       {{b:A. paragraph 1}}
+       {{b:B. paragraph 2}}
+       {{b:C. paragraph 4}}
+       {{b:D. paragraph 7}}
+       💡 This is a sequencing question. Refer to the whole interview: (iv) 'Some need medical treatment; others need help contacting their families.' (ii) 'Others fear being treated as criminals because they were forced to take part in scams.' (i) 'Small, practical steps can make daily life feel manageable again.' (iii) 'Access to independent legal advice and confidential support can help them understand their options.'
+  [8] (smc) Refer to Text 2. What may governments overlook if they measure success only by rescues?
+       1. the number of criminal organisers arrested
+       2. what happens after rescue
+       3. the number of photographs taken
+       4. how many borders a worker crosses
+       ✔ 答案: 2. what happens after rescue
+       💡 This is a thematic question. Refer to paragraph 1: 'If governments measure success only by the number of people rescued, they risk overlooking what happens afterwards.' The article argues that rescue is not the end of recovery.
+  [9] (smc) Refer to Text 2. What risk do survivors face without support?
+       1. They will automatically receive a new job.
+       2. They will be protected from all legal action.
+       3. They may remain vulnerable to further exploitation.
+       4. They will refuse to return home.
+       ✔ 答案: 3. They may remain vulnerable to further exploitation.
+       💡 This is an inference question. Refer to paragraph 2: 'Without support, a person who has escaped one form of exploitation may remain vulnerable to another.' Lack of support can place survivors at continued risk.
+  [10] (smc) Refer to Text 2. What does the writer identify as the first priority?
+       1. a reliable route to assistance
+       2. immediate prosecution of every survivor
+       3. the closing of all support organisations
+       4. the measurement of border crossings only
+       ✔ 答案: 1. a reliable route to assistance
+       💡 This is an organisational question. Refer to paragraph 3: 'The first priority should be a reliable route to assistance.' The writer presents access to help as the first policy priority.
+  [11] (smc) Refer to Text 2. What should authorities assess before deciding how to respond to someone found in a scam centre?
+       1. whether the person arrived by air
+       2. whether the person has a photograph
+       3. whether the person knows the organisers personally
+       4. whether the person was threatened or prevented from leaving
+       ✔ 答案: 4. whether the person was threatened or prevented from leaving
+       💡 This is a factual question. Refer to paragraph 4: 'Authorities should assess whether a person was threatened, deceived or prevented from leaving before deciding how to respond.' The person's circumstances should guide the response.
+  [12] (smc) Refer to Text 2. True or false? One government can solve the cross-border problem without help from other governments.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a factual question. Refer to paragraph 6: 'Finally, no government can solve a cross-border problem alone.' The statement contradicts the writer's point that international cooperation is necessary.
+  [13] (fillin) Refer to Text 2. Complete the sentence, using ONE word from the text:
+       • Without the ability to secure reliable jobs or clear their financial obligations, victims face the threat of additional [[exploitation]].
+       💡 This is a factual question. Refer to paragraph 2: ' Without support, a person who has escaped one form of exploitation may remain vulnerable to another.'
+  [14] (smc) Refer to Text 1. What policy approach is most strongly implied by Ms Lau’s final answer?
+       1. Investigators should create conditions in which survivors can contribute evidence without being treated automatically as offenders.
+       2. Investigators should postpone all investigations until every survivor has fully recovered.
+       3. Investigators should protect survivors by preventing them from giving evidence about the operation.
+       4. Investigators should hold every person connected with a scam centre equally responsible.
+       ✔ 答案: 1. Investigators should create conditions in which survivors can contribute evidence without being treated automatically as offenders.
+       💡 This is an inference question. Refer to paragraph 7: 'Protection and accountability need not be opposites; handled carefully, they can strengthen one another.' The passage implies that fair protection can improve, rather than obstruct, investigative work.
+  [15] (smc) Refer to Text 1. What is the main structural effect of the interviewer’s question about changing public attitudes?
+       1. It introduces a legal argument that contradicts the earlier advice about employment.
+       2. It changes the interview from practical recovery to a detailed account of how advertisements are designed.
+       3. It broadens the discussion from helping individual survivors to challenging the social conditions that enable exploitation.
+       4. It concludes that public attitudes are more important than medical, legal or financial assistance.
+       ✔ 答案: 3. It broadens the discussion from helping individual survivors to challenging the social conditions that enable exploitation.
+       💡 This is an organisation question. Refer to paragraph 6: 'Instead of asking only, ‘Why did you go?’, we should also ask, ‘Who created the trap, and how can we prevent it?’' The question redirects attention from personal blame towards prevention and responsibility.
+  [16] (smc) Refer to Text 2. Why does the writer include the critics’ argument about the expense of support in paragraph 5?
+       1. It dismisses concerns about expense by claiming that survivor services are inexpensive.
+       2. It anticipates a financial objection and reframes support as both protection for survivors and a possible aid to investigations.
+       3. It abandons the argument for government assistance and transfers responsibility to employers.
+       4. It proves that survivors are legally required to provide information before receiving help.
+       ✔ 答案: 2. It anticipates a financial objection and reframes support as both protection for survivors and a possible aid to investigations.
+       💡 This is an organisation question. Refer to paragraph 5: 'Moreover, survivors who trust the system may be more willing to provide information that helps investigators understand how recruitment networks operate.' The paragraph answers the cost objection by presenting support as beneficial to wider law enforcement.
+  [17] (smc) Refer to Text 2. Which broader principle about cross-border policy is conveyed by the safeguards listed in the final paragraph?
+       1. International cooperation is useful only when governments adopt identical laws and priorities.
+       2. Governments should avoid sharing information because cooperation inevitably threatens personal privacy.
+       3. Protecting survivors requires governments to prioritise individual cases over all forms of cross-border investigation.
+       4. Cooperation between governments must be limited by safeguards that prevent administrative efficiency from endangering survivors.
+       ✔ 答案: 4. Cooperation between governments must be limited by safeguards that prevent administrative efficiency from endangering survivors.
+       💡 This is a thematic question. Refer to paragraph 8: 'Effective policy requires both coordination between states and accountability for the consequences of their decisions.' The writer presents international cooperation as necessary but insists that it must remain responsible and protective.
+  [18] (polling) (无题干)
+       （非题目）

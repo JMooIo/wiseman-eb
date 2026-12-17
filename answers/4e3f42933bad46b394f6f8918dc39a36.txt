@@ -1,0 +1,333 @@
+==============================================================================
+Can AI ‘Rot Your Brain’? - Reading   (lesson_id=4e3f42933bad46b394f6f8918dc39a36)
+主题: Technology / Outsmarting AI Hallucinations   状态: new   发布日期: 7 Dec (Mon)   截止: 30 Jun (Wed)
+==============================================================================
+
+## Easy   (满分 85%)   There are 8 questions. You can get a max of 85%.
+### Introduction
+  [1] (smc) Refer to Text 1. What does the term 'cognitive debt' mean in paragraph 1?
+       1. immediate brain damage
+       2. delayed productivity benefits
+       3. accumulated costs from reduced mental practice
+       4. permanent loss of memory capacity
+       ✔ 答案: 3. accumulated costs from reduced mental practice
+       💡 This is an inference question. Refer to paragraph 1: '... "cognitive debt": when frequent outsourcing of planning and drafting reduces the practice that strengthens core skills.'
+  [2] (smc) Refer to Text 1. Which trade-off is highlighted when participants start with AI?
+       1. They write more slowly but think more deeply.
+       2. They produce cleaner-looking drafts but invest less mental effort.
+       3. They generate more original content with stronger analysis.
+       4. They remember more details but struggle with structure.
+       ✔ 答案: 2. They produce cleaner-looking drafts but invest less mental effort.
+       💡 This is an inference question. Refer to paragraph 2: '... worked faster and produced prose that was tidier ... engaged less actively with ideas.'
+  [3] (smc) Refer to Text 1. What evidence suggests 'shallow processing' among AI-first users?
+       1. difficulty recalling specifics from their own recent writing
+       2. higher satisfaction scores
+       3. faster completion times
+       4. improved critical thinking
+       ✔ 答案: 1. difficulty recalling specifics from their own recent writing
+       💡 This is a factual question. Refer to paragraph 3: 'showed poor recall of details from the essays they had just produced, suggesting shallow processing.'
+  [4] (smc) Refer to Text 1. In paragraph 2, 'cognitive offloading' means ________________.
+       1. delegating mental steps to external tools
+       2. removing irrelevant information from memory
+       3. prioritising creative tasks over analytic ones
+       4. improving memory through repetition
+       ✔ 答案: 1. delegating mental steps to external tools
+       💡 This is a vocabulary-in-context question. Refer to paragraph 2: '... "cognitive offloading", in which external tools handle steps the mind would otherwise perform.'
+  [5] (smc) Refer to Text 1. Why does the author criticise the headlines mentioned?
+       1. They deny AI has any productivity benefits.
+       2. They focus only on younger learners.
+       3. They discourage the use of AI for any purpose.
+       4. They misrepresent nuanced research as literal harm.
+       ✔ 答案: 4. They misrepresent nuanced research as literal harm.
+       💡 This is a thematic-evaluation question. Refer to paragraph 1: '... headlines ... oversimplify the evidence ... Rather than literal damage, scholars discuss "cognitive debt".'
+  [6] (smc) Refer to Text 1. Which reasoning best explains why AI-first users struggled when writing unaided later?
+       1. Their vocabulary became too advanced for independent work.
+       2. The AI erased previous drafts.
+       3. Initial reliance prevented practice of analytical steps needed later.
+       4. They became overconfident and ignored instructions.
+       ✔ 答案: 3. Initial reliance prevented practice of analytical steps needed later.
+       💡 This is a thematic question. Refer to paragraph 2: '... external tools handle steps the mind would otherwise perform' and paragraph 3: 'struggled more when later asked to write without it.'
+  [7] (smc) Refer to Text 1. What is the recommended approach to balance AI use with learning?
+       1. Avoid AI entirely to protect thinking skills.
+       2. Use AI first to save time, then think later.
+       3. Begin with personal effort, then turn to AI strategically.
+       4. Let AI make all planning decisions for consistency.
+       ✔ 答案: 3. Begin with personal effort, then turn to AI strategically.
+       💡 This is a thematic-synthesis question. Refer to paragraph 4: 'Begin with your own cognitive effort before turning to AI' and paragraph 5: 'AI offers short-term convenience ... if used as a first resort.'
+  [8] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • Frequent outsourcing of planning and drafting can incur long-term cognitive [[debt]].
+       💡 This is a vocabulary question. Refer to paragraph 1: ' ... "cognitive debt": when frequent outsourcing of planning and drafting reduces the practice that strengthens core skills.'
+  [9] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • With AI support, writers tended to produce work whose organisation appeared noticeably [[tidier]].
+       💡 This is a vocabulary question. Refer to paragraph 2: '... produced prose that was tidier in structure.'
+  [10] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • Students barely remembering what they have just written points to [[shallow]] levels of mental processing.
+       💡 This is an inference question. Refer to paragraph 3: '... showed poor recall ... suggesting shallow processing.'
+  [11] (smc) Refer to Text 1. True or false? The passage argues that AI never provides educational benefits.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a thematic question. Refer to paragraph 5: 'AI offers short-term convenience' indicates some benefits, though risks exist. The text acknowledges benefits while warning of risks.
+  [12] (smc) Refer to Text 1. True or false? The studies included detailed comparisons between different AI models beyond ChatGPT.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 3. not given
+       💡 This is an inference question. The text mentions 'ChatGPT' and 'AI assistant' but provides no details about comparisons between different models. No specific model-to-model comparisons are described.
+  [13] (smc) Refer to Text 2. What central tension does paragraph 1 introduce?
+       1. universal rejection of AI by educators
+       2. replacement of all human jobs by AI
+       3. efficiency gains versus possible weakening of core skills
+       4. complete elimination of memory tasks
+       ✔ 答案: 3. efficiency gains versus possible weakening of core skills
+       💡 This is a thematic question. Refer to paragraph 1: 'While these technologies offer unprecedented efficiency ... acting as a cognitive crutch ... weakening the very skills they are designed to support.'
+  [14] (smc) Refer to Text 2. Which potential outcome is NOT explicitly mentioned as a risk of over-reliance on AI?
+       1. decline in problem-solving skills
+       2. reduced analytical depth
+       3. creativity being stifled
+       4. poorer time management skills
+       ✔ 答案: 4. poorer time management skills
+       💡 This is a factual question. Refer to paragraph 3: '... decline in problem-solving ... reduced capacity for deep, analytical thought ... stifling of creativity.' Time management is not mentioned.
+  [15] (smc) Refer to Text 2. What is the main function of the calculator comparison?
+       1. to argue that tools can extend, not erase, human ability
+       2. to show that AI will replace teachers
+       3. to prove AI is superior to human intelligence
+       4. to discourage the use of automation
+       ✔ 答案: 1. to argue that tools can extend, not erase, human ability
+       💡 This is an inference question. Refer to paragraph 4: 'Just as calculators did not eliminate our mathematical understanding ... AI can act as a partner.'
+  [16] (smc) Refer to Text 2. What does the metaphor 'double-edged sword' convey about AI?
+       1. It is mostly harmful in education.
+       2. It has no measurable effects.
+       3. It carries both benefits and risks.
+       4. It guarantees creativity.
+       ✔ 答案: 3. It carries both benefits and risks.
+       💡 This is a vocabulary question. Refer to paragraph 5: '... presents a double-edged sword ... does not inherently "rot the brain" ... potential to foster intellectual laziness.'
+  [17] (smc) Refer to Text 2. Why might neural engagement be weaker with heavy AI use?
+       1. AI causes biological brain damage.
+       2. AI encrypts information, making it less memorable.
+       3. Users skip effortful processes by outsourcing tasks.
+       4. Users are forced to multitask excessively.
+       ✔ 答案: 3. Users skip effortful processes by outsourcing tasks.
+       💡 This is an inference question. Refer to paragraph 2: '... delegate critical thinking and memory tasks ... weaker neural engagement and poorer information recall.'
+  [18] (smc) Refer to Text 2. Which statement best reconciles the opposing views presented?
+       1. AI should replace human thought in routine and complex tasks.
+       2. Only experts should be allowed to use AI.
+       3. AI inevitably causes cognitive decline.
+       4. AI is neutral; outcomes depend on how we integrate it into thinking.
+       ✔ 答案: 4. AI is neutral; outcomes depend on how we integrate it into thinking.
+       💡 This is a reference question. Refer to paragraphs 4–5: '... many argue that AI is not a threat but a powerful tool that augments human intelligence ... The danger lies not in the existence of AI, but in our uncritical and passive consumption of it.'
+  [19] (fillin) Refer to Text 2. Complete the sentence, using ONE word from the text:
+       • Used well, AI can free us from routine chores and support [[complex]] problem-solving.
+       💡 This is a vocabulary-in-context question. Refer to paragraph 4: 'freeing up ... for higher-order thinking ... complex problem-solving.'
+  [20] (smc) Refer to Text 2. True or false? The text provides quantitative statistics comparing AI users and non-users.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a scope question. The passage references research and an MIT study but gives no numerical data. No statistics are provided.
+  [21] (polling) (无题干)
+       （非题目）
+
+## Challenging   (满分 100%)   There are 12 questions. Answer all the questions correctly to get the best possible of 100%.
+### Introduction
+  [1] (smc) Refer to Text 1. What does the term 'cognitive debt' mean in paragraph 1?
+       1. immediate brain damage
+       2. delayed productivity benefits
+       3. accumulated costs from reduced mental practice
+       4. permanent loss of memory capacity
+       ✔ 答案: 3. accumulated costs from reduced mental practice
+       💡 This is an inference question. Refer to paragraph 1: '... "cognitive debt": when frequent outsourcing of planning and drafting reduces the practice that strengthens core skills.'
+  [2] (smc) Refer to Text 1. Which trade-off is highlighted when participants start with AI?
+       1. They write more slowly but think more deeply.
+       2. They produce cleaner-looking drafts but invest less mental effort.
+       3. They generate more original content with stronger analysis.
+       4. They remember more details but struggle with structure.
+       ✔ 答案: 2. They produce cleaner-looking drafts but invest less mental effort.
+       💡 This is an inference question. Refer to paragraph 2: '... worked faster and produced prose that was tidier ... engaged less actively with ideas.'
+  [3] (smc) Refer to Text 1. What evidence suggests 'shallow processing' among AI-first users?
+       1. difficulty recalling specifics from their own recent writing
+       2. higher satisfaction scores
+       3. faster completion times
+       4. improved critical thinking
+       ✔ 答案: 1. difficulty recalling specifics from their own recent writing
+       💡 This is a factual question. Refer to paragraph 3: 'showed poor recall of details from the essays they had just produced, suggesting shallow processing.'
+  [4] (smc) Refer to Text 1. In paragraph 2, 'cognitive offloading' means ________________.
+       1. delegating mental steps to external tools
+       2. removing irrelevant information from memory
+       3. prioritising creative tasks over analytic ones
+       4. improving memory through repetition
+       ✔ 答案: 1. delegating mental steps to external tools
+       💡 This is a vocabulary-in-context question. Refer to paragraph 2: '... "cognitive offloading", in which external tools handle steps the mind would otherwise perform.'
+  [5] (smc) Refer to Text 1. What characterises the writing of AI assisted groups?
+       1. distinctive voice and varied phrasing
+       2. increasingly complex sentence structures
+       3. more formulaic and less authentic output
+       4. more accurate self-quotation
+       ✔ 答案: 3. more formulaic and less authentic output
+       💡 This is a factual question. Refer to paragraph 5: 'less original, often generic, and reliant on similar phrasing.'
+  [6] (smc) Refer to Text 1. Which sequence led to stronger engagement and recall?
+       1. starting with AI and finishing without it
+       2. alternating between AI and no AI in each paragraph
+       3. starting independently, then bringing in AI later
+       4. using AI at the end to correct grammar only
+       ✔ 答案: 3. starting independently, then bringing in AI later
+       💡 This is a factual-inference question. Refer to paragraph 7: '... those who started independently and only later used ChatGPT were more strategic ... demonstrated better recall.'
+  [7] (smc) Refer to Text 1. Why does the author criticise the headlines mentioned?
+       1. They deny that AI has any productivity benefits.
+       2. They focus only on younger learners.
+       3. They discourage the use of AI for any purpose.
+       4. They misrepresent nuanced research as literal harm.
+       ✔ 答案: 4. They misrepresent nuanced research as literal harm.
+       💡 This is a thematic-evaluation question. Refer to paragraph 1: 'headlines ... oversimplify the evidence ... Rather than literal damage, scholars discuss "cognitive debt".'
+  [8] (smc) Refer to Text 1. What learning outcome is directly linked to a lack of deep learning?
+       1. improved creativity
+       2. poor recall of one's own writing
+       3. a higher sense of authorship
+       4. faster drafting speeds
+       ✔ 答案: 2. poor recall of one's own writing
+       💡 This is a factual question. Refer to paragraph 4: 'AI users rarely remembered or quoted accurately ..., suggesting little deep learning.'
+  [9] (smc) Refer to Text 1. What is meant by 'reduced ownership' among AI-reliant participants?
+       1. They plagiarised from peers.
+       2. They claimed stronger authorship than peers.
+       3. They refused to submit assignments.
+       4. They felt less responsible for the work produced.
+       ✔ 答案: 4. They felt less responsible for the work produced.
+       💡 This is a reference question. Refer to paragraph 6: '... reported the lowest sense of authorship, since the system generated much of the work.'
+  [10] (smc) Refer to Text 1. Which reasoning best explains why AI-first users struggled when writing unaided later?
+       1. Their vocabulary became too advanced for independent work.
+       2. The AI erased previous drafts.
+       3. Initial reliance prevented practice of analytical steps needed later.
+       4. They became overconfident and ignored instructions.
+       ✔ 答案: 3. Initial reliance prevented practice of analytical steps needed later.
+       💡 This is a thematic question. Refer to paragraph 2: '... external tools handle steps the mind would otherwise perform' and paragraph 3: '... struggled more when later asked to write without it.'
+  [11] (smc) Refer to Text 1. What is the recommended approach to balance AI use with learning?
+       1. Avoid AI entirely to protect thinking skills.
+       2. Use AI first to save time, then think later.
+       3. Begin with personal effort, then turn to AI strategically.
+       4. Let AI make all planning decisions for consistency.
+       ✔ 答案: 3. Begin with personal effort, then turn to AI strategically.
+       💡 This is a thematic-synthesis question. Refer to paragraph 8: 'Begin with your own cognitive effort before turning to AI' and paragraph 9: 'AI offers short-term convenience ... if used as a first resort.'
+  [12] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • Frequent outsourcing of planning and drafting can incur long-term cognitive [[debt]].
+       💡 This is a vocabulary question. Refer to paragraph 1: '... "cognitive debt": when frequent outsourcing of planning and drafting reduces the practice that strengthens core skills.'
+  [13] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • With AI support, writers tended to produce work whose organisation appeared noticeably [[tidier]].
+       💡 This is a vocabulary question. Refer to paragraph 2: 'produced prose that was tidier in structure.'
+  [14] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • Students barely remembering what they have just written points to [[shallow]] levels of mental processing.
+       💡 This is an inference question. Refer to paragraph 3: 'showed poor recall ... suggesting shallow processing.'
+  [15] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • Outputs assisted by AI frequently sounded [[generic]], lacking distinctive voice.
+       💡 This is a reference question. Refer to paragraph 5: '... less original, often generic.'
+  [16] (fillin) Refer to Text 1. Complete the sentence, using ONE word from the text:
+       • Learners who drafted first on their own, then brought in ChatGPT, were notably more [[strategic]] in how they used the tool.
+       💡 This is a reference question. Refer to paragraph 7: '... were more strategic.'
+  [17] (smc) Refer to Text 1. True or false? Students who started independently maintained higher engagement than those who started with ChatGPT.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 1. true
+       💡 This is a factual question. Refer to paragraph 7: '... were more strategic, sustained higher engagement.'
+  [18] (smc) Refer to Text 1. True or false? The passage argues that AI never provides educational benefits.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a thematic question. Refer to paragraph 9: 'AI offers short-term convenience' indicates some benefits, though risks exist. The text acknowledges benefits while warning of risks.
+  [19] (smc) Refer to Text 1. True or false? The studies included detailed comparisons between different AI models beyond ChatGPT.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 3. not given
+       💡 This is an inference question. The text mentions 'ChatGPT' and 'AI assistant' but provides no detail about comparisons between different models. No specific model-to-model comparisons are described.
+  [20] (smc) Refer to Text 2. What central tension does paragraph 1 introduce?
+       1. universal rejection of AI by educators
+       2. replacement of all human jobs by AI
+       3. efficiency gains versus possible weakening of core skills
+       4. complete elimination of memory tasks
+       ✔ 答案: 3. efficiency gains versus possible weakening of core skills
+       💡 This is a thematic question. Refer to paragraph 1: 'While these technologies offer unprecedented efficiency ... acting as a cognitive crutch ... weakening the very skills they are designed to support.'
+  [21] (smc) Refer to Text 2. Which potential outcome is NOT explicitly mentioned as a risk of over-reliance on AI?
+       1. decline in problem-solving skills
+       2. reduced analytical depth
+       3. creativity being stifled
+       4. poorer time management skills
+       ✔ 答案: 4. poorer time management skills
+       💡 This is a factual question. Refer to paragraph 3: '... decline in problem-solving ... reduced capacity for deep, analytical thought ... stifling of creativity.' Time management is not mentioned.
+  [22] (smc) Refer to Text 2. What is the main function of the calculator comparison?
+       1. to argue that tools can extend, not erase, human ability
+       2. to show that AI will replace teachers
+       3. to prove AI is superior to human intelligence
+       4. to discourage the use of automation
+       ✔ 答案: 1. to argue that tools can extend, not erase, human ability
+       💡 This is an inference question. Refer to paragraph 4: 'Just as calculators did not eliminate our mathematical understanding ... AI can act as a partner.'
+  [23] (smc) Refer to Text 2. What does the metaphor 'double-edged sword' convey about AI?
+       1. It is mostly harmful in education.
+       2. It has no measurable effects.
+       3. It carries both benefits and risks.
+       4. It guarantees creativity.
+       ✔ 答案: 3. It carries both benefits and risks.
+       💡 This is a vocabulary question. Refer to paragraph 5: '... presents a double-edged sword ... does not inherently "rot the brain" ... potential to foster intellectual laziness.'
+  [24] (smc) Refer to Text 2. Why might neural engagement be weaker with heavy AI use?
+       1. AI causes biological brain damage.
+       2. AI encrypts information, making it less memorable.
+       3. Users skip effortful processes by outsourcing tasks.
+       4. Users are forced to multitask excessively.
+       ✔ 答案: 3. Users skip effortful processes by outsourcing tasks.
+       💡 This is an inference question. Refer to paragraph 2: '... delegate critical thinking and memory tasks ... weaker neural engagement and poorer information recall.'
+  [25] (smc) Refer to Text 2. Which statement best reconciles the opposing views presented?
+       1. AI should replace human thought in routine and complex tasks.
+       2. Only experts should be allowed to use AI.
+       3. AI inevitably causes cognitive decline.
+       4. AI is neutral; outcomes depend on how we integrate it into thinking.
+       ✔ 答案: 4. AI is neutral; outcomes depend on how we integrate it into thinking.
+       💡 This is a reference question. Refer to paragraphs 4–5: '... many argue that AI is not a threat but a powerful tool that augments human intelligence ... The danger lies not in the existence of AI, but in our uncritical and passive consumption of it.'
+  [26] (fillin) Refer to Text 2. Complete the sentence, using ONE word from the text:
+       • Used well, AI can free us from routine chores and support [[complex]] problem-solving.
+       💡 This is a vocabulary-in-context question. Refer to paragraph 4: 'freeing up ... for higher-order thinking ... complex problem-solving.'
+  [27] (smc) Refer to Text 2. True or false? The text provides quantitative statistics comparing AI users and non-users.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 2. false
+       💡 This is a scope question. The passage references research and an MIT study but gives no numerical data. No statistics are provided.
+  [28] (smc) Refer to Text 2. The phrase 'path of least mental resistance' implies that over-reliance on AI may:
+       1. sharpen memory through constant practice.
+       2. make users avoid effortful thinking.
+       3. increase motivation to solve problems unaided.
+       4. force deeper analytical engagement.
+       ✔ 答案: 2. make users avoid effortful thinking.
+       💡 This is an inference question. Refer to paragraph 2: '... consistently choosing the path of least mental resistance ... atrophying our cognitive "muscles".'
+  [29] (smc) Refer to Text 2. Which role is NOT attributed to AI in the supportive view?
+       1. tireless research assistant
+       2. brainstorming partner
+       3. personalised tutor
+       4. autonomous moral decision-maker
+       ✔ 答案: 4. autonomous moral decision-maker
+       💡 This is a factual recognition question. Refer to paragraph 4: 'tireless research assistant ... brainstorming partner ... tutor ... personalised learning experiences.' Autonomous moral decision-maker is not mentioned.
+  [30] (smc) Refer to Text 2. According to paragraph 4, what is the key determinant of AI's impact on thinking?
+       1. the brand of AI tool selected
+       2. the speed of internet connection
+       3. how strategically the user employs it
+       4. the number of features it offers
+       ✔ 答案: 3. how strategically the user employs it
+       💡 This is a thematic question. Refer to paragraph 4: 'The key... is not the tool itself, but the manner in which it is used ... A strategic approach ... can enhance productivity and creativity.'
+  [31] (smc) Refer to Text 2. Which action does the author most strongly recommend to reduce risks?
+       1. banning AI in schools
+       2. promoting mindful, literate and judicious use
+       3. limiting AI to entertainment only
+       4. relying solely on human tutors
+       ✔ 答案: 2. promoting mindful, literate and judicious use
+       💡 This is an inference question. Refer to paragraph 5: '... cultivate a culture of mindful engagement ... promoting digital literacy ... wield these powerful tools judiciously.'
+  [32] (fillin) Refer to Text 2. Complete the sentence, using ONE word from the text:
+       • Some fear that AI can become a mental [[crutch]], weakening the very skills it is meant to assist.
+       💡 This is a vocabulary-in-context question. Refer to paragraph 1: 'acting as a cognitive crutch ... weakening the very skills.'
+  [33] (smc) Refer to Text 2. True or false? The passage claims AI can help users focus on innovation by taking over repetitive tasks.
+       1. true
+       2. false
+       3. not given
+       ✔ 答案: 1. true
+       💡 This is a factual question. Refer to paragraph 4: 'liberate us from mundane and repetitive tasks, freeing up ... for higher-order thinking, such as innovation.' The text links AI's support to freeing capacity for innovation.
+  [34] (polling) (无题干)
+       （非题目）

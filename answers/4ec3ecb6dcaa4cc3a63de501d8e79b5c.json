@@ -1,0 +1,683 @@
+{
+ "meta": {
+  "lesson_id": "4ec3ecb6dcaa4cc3a63de501d8e79b5c",
+  "title": "Breaking the Stigma - Reading",
+  "theme": "Social Issues",
+  "module": "Mental Health Matters",
+  "release": "14 Sep (Mon)",
+  "status": "incomplete",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "Breaking the Stigma",
+  "level": "Level 5",
+  "type": "reading",
+  "seed": 77,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "85",
+    "description": "There are 8 questions. You can get a max of 85%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. What don't men want to show? Use the correct words from the text to complete the following sentence.",
+        "sets": [
+         {
+          "template": "• Men don't want to show their [[emotion/vulnerability]] or any [[vulnerability/emotion]].",
+          "blanks": [
+           {
+            "answer": "emotion/vulnerability",
+            "alternatives": [
+             "emotion",
+             "vulnerability"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "vulnerability/emotion",
+            "alternatives": [
+             "vulnerability",
+             "emotion"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1 paragraph 2: 'Men are often reluctant to speak to mental health professionals because of cultural norms against displaying emotion and vulnerability, Khemlani said.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What is one of the biggest factors that can influence depression in men?",
+        "options": [
+         "stress at work",
+         "too much work",
+         "underemployment",
+         "unemployment"
+        ],
+        "correct_raw": "k",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "unemployment"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1, paragraph 2: '... it's no surprise that unemployment becomes one of the biggest factors that influences depression in men...'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does mental health cost the global economy each year?",
+        "options": [
+         "1 million dollars",
+         "1 billion dollars",
+         "1 trillion dollars",
+         "10 billion dollars"
+        ],
+        "correct_raw": "-",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "1 trillion dollars"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 1, paragraph 3: 'But organisations that ignore mental health and employee burnout do so at their own peril: according to the WHO, depression and anxiety results in US$1 trillion per year in lost productivity to the global economy.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1, paragraphs 4 and 5. Are the following statements True, False or Not Given?",
+        "sets": [
+         {
+          "template": "• Most businesses provide yoga and counselling for staff[[NG]]",
+          "blanks": [
+           {
+            "answer": "NG",
+            "alternatives": [
+             "NG"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "• More should be done to stop creating stress for employees[[T]]",
+          "blanks": [
+           {
+            "answer": "T",
+            "alternatives": [
+             "T"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "• Counselling and yoga puts mental health responsibility onto staff[[T]]",
+          "blanks": [
+           {
+            "answer": "T",
+            "alternatives": [
+             "T"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "• Middle managers are adequately trained to help with mental health[[F]]",
+          "blanks": [
+           {
+            "answer": "F",
+            "alternatives": [
+             "F"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a true or false question. Refer to Text 1, paragraphs 4 and 5. We are not told if most businesses provide yoga and counselling for staff. Henderson says that companies should reconsider their workplace practices to help employees with stress, and that offerings such as yoga puts the responsibility on individuals, so this is true. In paragraph 5, the writer says, '... mental wellness initiatives are often symied at middle management level. They also may not have the skills, training or confidence to help subordinates with mental health issues', so this is not true."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Why does Henderson use the app FormScore?",
+        "options": [
+         "to help with meditation",
+         "to journal his daily life",
+         "to maintain his balance and mental wellness",
+         "to look at yoga balancing strategies"
+        ],
+        "correct_raw": "-",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "to maintain his balance and mental wellness"
+         }
+        ],
+        "explanation": "This is an inference question. Refer to Text 1, paragraph 6: 'The panellists compared their favourite strategies for mental wellness. For example, Henderson maintains his balance through meditation, journaling, and recording his emotional states on an app called FormScore.' We are told that Henderson does all these activities as a strategy to maintain his balance and mental wellness."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Why do some of the panellists think that it is important to confide their mental health struggles to colleagues?",
+        "options": [
+         "they are more approachable and able to help them",
+         "it will make them less reluctant to speak to mental health professionals because of cultural norms against displaying emotion and vulnerability",
+         "because they cannot trust the HR department to prioritise their needs",
+         "so they can seek out honest connections with other people"
+        ],
+        "correct_raw": "k",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "so they can seek out honest connections with other people"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1, paragraph 7: 'Studies have shown that workers are more likely to confide mental health struggles to colleagues than to HR or managers, and more than one panellist mentioned the importance of seeking out honest connections with other people.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Use one word from the passage to complete the following sentence.",
+        "sets": [
+         {
+          "template": "• Being a [[breadwinner]] is tied to the social constructs of manhood and masculinity, which makes it significantly more difficult for men to confide in mental health professionals.",
+          "blanks": [
+           {
+            "answer": "breadwinner",
+            "alternatives": [
+             "breadwinner"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1 paragraph 2: 'Men are often reluctant to speak to mental health professionals because of cultural norms against displaying emotion and vulnerability, Khemlani said. This is especially true when workplace difficulties are involved. \"It's really tied in with our identity [as breadwinners], so it's no surprise that unemployment becomes one of the biggest factors that influences depression in men, significantly more so than in women.\"' A breadwinner (traditionally male) is a term used to describe the sole and primary income provider for a family or household."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. True, false or not given? Movember is just about men's mental health issues.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "r",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a true of false reference question. Refer to Text 2 paragraph 1: 'The start of November kicks off the beginning of 'Movember' – an annual campaign that raises awareness and funds for various men's health issues.' 'Various' suggests more than one. Therefore, the answer is false."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. How often does Movember take place?",
+        "options": [
+         "every two years",
+         "every 6 months",
+         "every year",
+         "every three years"
+        ],
+        "correct_raw": "-",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "every year"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 2 paragraph 1: 'The start of November kicks off the beginning of 'Movember' – an annual campaign that raises awareness and funds for various men's health issues.' The word 'annual' tells us that it occurs once every year."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. How much of the world's population may be suffering from some type of mental illness?",
+        "options": [
+         "6 million people",
+         "1 billion people",
+         "nearly half of the world's population",
+         "a quarter of the world's population"
+        ],
+        "correct_raw": "-",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "nearly half of the world's population"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 2 paragraph 5: 'The World Health Organization states that nearly half the world's population may be affected by some type of mental illness.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What are the potential consequences of chronic, poor mental health?",
+        "options": [
+         "It can shorten one's lifespan.",
+         "It can positively affect one's overall well-being.",
+         "It can destigmatise mental health.",
+         "It can cause a person to have a one-off day."
+        ],
+        "correct_raw": "/",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "It can shorten one's lifespan."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 2, paragraph 6: 'Chronic, poor mental health can negatively impact a person's overall well-being, to the point of even shortening one's lifespan by an estimated 10-25 years for those with severe mental disorders. Suicide is one of these causes of early death.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. True, false or not given? The purpose of Movember is to see who can grow the biggest moustache.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "r",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a critical thinking question. Refer to Text 2: This is false. The point of growing a moustache during Movember is to show a visible sign of support, and to raise awareness for various men's health issues, e.g. physical and mental health issues, which may be stigmatised, not prioritised or not well understood."
+       },
+       {
+        "type": "polling",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Challenging",
+    "score": "100",
+    "description": "There are 12 questions. Answer all the questions correctly to get the best possible of 100%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. What don't men want to show? Use the correct words from the text to complete the following sentence.",
+        "sets": [
+         {
+          "template": "• Men don't want to show their [[emotion/vulnerability]] or any [[vulnerability/emotion]].",
+          "blanks": [
+           {
+            "answer": "emotion/vulnerability",
+            "alternatives": [
+             "emotion",
+             "vulnerability"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "vulnerability/emotion",
+            "alternatives": [
+             "vulnerability",
+             "emotion"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "Explanation: This is a reference question. Refer to Text 1 paragraph 2: 'Men are often reluctant to speak to mental health professionals because of cultural norms against displaying emotion and vulnerability, Khemlani said.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What is one of the biggest factors that can influence depression in men?",
+        "options": [
+         "stress at work",
+         "too much work",
+         "underemployment",
+         "unemployment"
+        ],
+        "correct_raw": "k",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "unemployment"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1, paragraph 2: '... it's no surprise that unemployment becomes one of the biggest factors that influences depression in men...'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does mental health cost the global economy each year?",
+        "options": [
+         "1 million dollars",
+         "1 billion dollars",
+         "1 trillion dollars",
+         "10 billion dollars"
+        ],
+        "correct_raw": "-",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "1 trillion dollars"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 1, paragraph 3: 'But organisations that ignore mental health and employee burnout do so at their own peril: according to the WHO, depression and anxiety results in US$1 trillion per year in lost productivity to the global economy.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1, paragraphs 4 and 5. Are the following statements True, False or Not Given?",
+        "sets": [
+         {
+          "template": "• Most businesses provide yoga and counselling for staff[[NG]]",
+          "blanks": [
+           {
+            "answer": "NG",
+            "alternatives": [
+             "NG"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "• More should be done to stop creating stress for employees[[T]]",
+          "blanks": [
+           {
+            "answer": "T",
+            "alternatives": [
+             "T"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "• Counselling and yoga puts mental health responsibility onto staff[[T]]",
+          "blanks": [
+           {
+            "answer": "T",
+            "alternatives": [
+             "T"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "• Middle managers are adequately trained to help with mental health[[F]]",
+          "blanks": [
+           {
+            "answer": "F",
+            "alternatives": [
+             "F"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a true or false question. Refer to Text 1, paragraphs 4 and 5. We are not told if most businesses provide yoga and counselling for staff. Henderson says that companies should reconsider their workplace practices to help employees with stress, and that offerings such as yoga puts the responsibility on individuals, so this is true. In paragraph 5, the writer says, '... mental wellness initiatives are often symied at middle management level. They also may not have the skills, training or confidence to help subordinates with mental health issues', so this is not true."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Why does Henderson use the app FormScore?",
+        "options": [
+         "to help with meditation",
+         "to journal his daily life",
+         "to maintain his balance and mental wellness",
+         "to look at yoga balancing strategies"
+        ],
+        "correct_raw": "-",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "to maintain his balance and mental wellness"
+         }
+        ],
+        "explanation": "This is an inference question. Refer to Text 1, paragraph 6: 'The panellists compared their favourite strategies for mental wellness. For example, Henderson maintains his balance through meditation, journaling, and recording his emotional states on an app called FormScore.' We are told that Henderson does all these activities as a strategy to maintain his balance and mental wellness."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. Why do some of the panellists think that it is important to confide their mental health struggles to colleagues?",
+        "options": [
+         "they are more approachable and able to help them",
+         "it will make them less reluctant to speak to mental health professionals because of cultural norms against displaying emotion and vulnerability",
+         "because they cannot trust the HR department to prioritise their needs",
+         "so they can seek out honest connections with other people"
+        ],
+        "correct_raw": "k",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "so they can seek out honest connections with other people"
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1, paragraph 7: 'Studies have shown that workers are more likely to confide mental health struggles to colleagues than to HR or managers, and more than one panellist mentioned the importance of seeking out honest connections with other people.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. What did Melwani say was one of the event's biggest takeaways for him? Use one word from the passage to complete the following sentence.",
+        "sets": [
+         {
+          "template": "• People who were able to talk about their mental health issues and come out stronger showed considerable [[strength]] of character.",
+          "blanks": [
+           {
+            "answer": "strength",
+            "alternatives": [
+             "strength"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1 paragraph 9: '\"To see people who have a lot of years of experience in life under their belt openly share without fear...breaking those stigmas towards [not] talking about these things as men because it looks girly, it looks weak, it looks scary—I think it's a show of strength.\"'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. True, false or not given? Movember is just about men's mental health issues.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "r",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a true of false reference question. Refer to Text 2 paragraph 1: 'The start of November kicks off the beginning of 'Movember' – an annual campaign that raises awareness and funds for various men's health issues.' 'Various' suggests more than one. Therefore, the answer is false."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. How often does Movember take place?",
+        "options": [
+         "every two years",
+         "every 6 months",
+         "every year",
+         "every three years"
+        ],
+        "correct_raw": "-",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "every year"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 2 paragraph 1: 'The start of November kicks off the beginning of 'Movember' – an annual campaign that raises awareness and funds for various men's health issues.' The word 'annual' tells us that it occurs once every year."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. How much of the world's population may be suffering from some type of mental illness?",
+        "options": [
+         "6 million people",
+         "1 billion people",
+         "nearly half of the world's population",
+         "a quarter of the world's population"
+        ],
+        "correct_raw": "-",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "nearly half of the world's population"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 2 paragraph 5: 'The World Health Organization states that nearly half the world's population may be affected by some type of mental illness.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What are the potential consequences of chronic, poor mental health?",
+        "options": [
+         "It can shorten one's lifespan.",
+         "It can positively affect one's overall well-being.",
+         "It can destigmatise mental health.",
+         "It can cause a person to have a one-off day."
+        ],
+        "correct_raw": "/",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "It can shorten one's lifespan."
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 2, paragraph 6: 'Chronic, poor mental health can negatively impact a person's overall well-being, to the point of even shortening one's lifespan by an estimated 10-25 years for those with severe mental disorders. Suicide is one of these causes of early death.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. True, false or not given? The purpose of Movember is to see who can grow the biggest moustache.",
+        "options": [
+         "true",
+         "false",
+         "not given"
+        ],
+        "correct_raw": "r",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "false"
+         }
+        ],
+        "explanation": "This is a critical thinking question. Refer to Text 2: This is false. The point of growing a moustache during Movember is to show a visible sign of support, and to raise awareness for various men's health issues, e.g. physical and mental health issues, which may be stigmatised, not prioritised or not well understood."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does Khemlani mean by 'a \"literacy gap\" between men and women'?",
+        "options": [
+         "Women read more books.",
+         "Women have higher rates of literacy than men.",
+         "Women are more emotionally in tune with their mental health.",
+         "Women are more informed and able to recognise mental health problems."
+        ],
+        "correct_raw": "k",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "Women are more informed and able to recognise mental health problems."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to Text 1, paragraph 1: 'Thanks to a \"literacy gap\" between men and women about mental health issues, Khemlani said, men often have trouble identifying when problems arise.' This statement by Khemlani suggests that women are often more informed (higher literacy) and therefore able to identify when mental health problems arise and how to handle them."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What is the style of this text?",
+        "options": [
+         "informative",
+         "persuasive",
+         "entertaining",
+         "narrative"
+        ],
+        "correct_raw": "/",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "informative"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to the whole of Text 1. This is a serious topic of discussion and the writer is aiming for an informative style in hopes of educating people about mental health issues and the stigma that surrounds it. The writer also gathers authentic perspectives and observations from various industry leaders that chose to speak out on the problems faced at the workplace."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What is the serious message behind Movember?",
+        "options": [
+         "Destigmatising mental health can save lives.",
+         "Destigmatising health is trendy.",
+         "Destigmatising mental health is a fun awareness idea.",
+         "Destigmatising mental health is important only for men."
+        ],
+        "correct_raw": "/",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "Destigmatising mental health can save lives."
+         }
+        ],
+        "explanation": "This is an inference and thematic question. Refer to Text 2. 'Suicide is one of these causes of early death. Destigmatising the topic of mental health within our social circles is more than making it a trendy topic for small talk with friends—it can actually save lives.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. Why are men less likely than women to eat healthily or go for routine check-ups?",
+        "options": [
+         "Women are more in touch with their health.",
+         "Men feel pressure to 'man up' and pretend nothing is wrong.",
+         "Some men have poor hygiene standards.",
+         "Men are scared of the doctor."
+        ],
+        "correct_raw": "r",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "Men feel pressure to 'man up' and pretend nothing is wrong."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to Text 2, particularly paragraph 4 and 5. Men, under the expectations cast on them from toxic masculinity, are often pressured to 'man up' or not show stress or 'weakness' in fear of judgment and cognitive dissonance that stems from detracting from society's gender stereotypes. As such, there is greater reluctance to admit something is wrong; men often don't emphasise their personal health issues."
+       },
+       {
+        "type": "polling",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/mental_health_matters/eb05_breaking_the_stigma_reading/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}

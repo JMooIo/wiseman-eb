@@ -1,0 +1,645 @@
+{
+ "meta": {
+  "lesson_id": "f41f936b8fa94a4ab06a9731484fcd6c",
+  "title": "A Phenomenal Era – Taylor Swift - Reading",
+  "theme": "Popular Culture",
+  "module": "Celebfluence",
+  "release": "26 Oct (Mon)",
+  "status": "new",
+  "score": "-",
+  "expiry": "30 Jun (Wed)"
+ },
+ "data": {
+  "title": "A Phenomenal Era – Taylor Swift",
+  "level": "Level 5",
+  "type": "reading",
+  "seed": 31,
+  "groups": [
+   {
+    "name": "Easy",
+    "score": "85",
+    "description": "There are 8 questions. You can get a max of 85%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. How long was Swift's debut song able to stay on the Billboard 200?",
+        "options": [
+         "200 weeks",
+         "20 weeks",
+         "27 weeks",
+         "275 weeks"
+        ],
+        "correct_raw": "I",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "275 weeks"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 1, paragraph 2: '... her debut record was an immediate hit, remaining on the Billboard 200 for 275 weeks.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does the term 'free fall' suggest about the music industry?",
+        "options": [
+         "It was declining sharply and was less profitable.",
+         "It was becoming more open and easier to get a hit.",
+         "People didn't want to buy albums anymore.",
+         "There was a big change to people's buying habits."
+        ],
+        "correct_raw": "c",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "It was declining sharply and was less profitable."
+         }
+        ],
+        "explanation": "This is an inference and vocabulary question. Refer to Text 1, paragraph 1: 'When Taylor Swift released her debut record in 2006, the music industry was in free fall. Record labels mourned \"the death of the album\" ...' 'Free fall' is a slang term that means to decline sharply."
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using a word from the text.",
+        "sets": [
+         {
+          "template": "• Young people were writing about their broken hearts and [[vulnerabilities]] in their blogs.",
+          "blanks": [
+           {
+            "answer": "vulnerabilities",
+            "alternatives": [
+             "vulnerabilities"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1, paragraph 2: 'This was a time when young people wore their broken hearts on their sleeves and wrote long blog entries about their own vulnerabilities.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What artist had an album that sold as much as Taylor Swift's 'Midnights' in its first week of release?",
+        "options": [
+         "Beyonce",
+         "Madonna",
+         "Taylor Swift",
+         "Shakira"
+        ],
+        "correct_raw": "a",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "Taylor Swift"
+         }
+        ],
+        "explanation": "This is a critical thinking question. Refer to Text 1, paragraph 3: 'When she released Midnights in 2022, the record sold 1.5 million copies in its first week, a feat that's so unprecedented during the digital age that the only other album to accomplish it is ... another Swift album: 1989 (Taylor's Version).' The answer is Taylor Swift. Her album 1989 was the only other album to hit the same number of sales in its first week."
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using a word from the text.",
+        "sets": [
+         {
+          "template": "• Taylor Swift was not afraid to [[cast]] the widest net and try multiple styles and genres.",
+          "blanks": [
+           {
+            "answer": "cast",
+            "alternatives": [
+             "cast"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1, paragraph 4: 'Swift was unafraid to cast the widest net possible and happily jumped from one style to the next.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. According to paragraph 6, decide whether the following statements are True (T), False (F) or Not Given (NG).",
+        "sets": [
+         {
+          "template": "(i) Scooter Braun sued Taylor Swift for rerecording the 1989 album. [[NG]]",
+          "blanks": [
+           {
+            "answer": "NG",
+            "alternatives": [
+             "NG"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "(ii) It was difficult for Swift to rerecord all her old records. [[NG]]",
+          "blanks": [
+           {
+            "answer": "NG",
+            "alternatives": [
+             "NG"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "(iii) The rerecorded albums all became No. 1 hits. [[T]]",
+          "blanks": [
+           {
+            "answer": "T",
+            "alternatives": [
+             "T"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "(iv) Taylor's Version of 1989 wasn't as successful as the original. [[F]]",
+          "blanks": [
+           {
+            "answer": "F",
+            "alternatives": [
+             "F"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a true or false reference question. Refer to Text 1, paragraph 6: We are not told if Scooter Braun sued Taylor Swift for rerecording the 1989 album or how difficult it was for Swift to rerecord all her albums. The text says it 'sounded' like a painstaking process, but it doesn't specifically tell us if it was or not, so the answer to the first two questions is 'Not Given.' It's true that the rerecorded albums all became No. 1 hits, but it's not true that the new 1989 version was less successful – it actually outsold the original in its first week of release."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What is the meaning of the idiom 'pumping the brakes'?",
+        "options": [
+         "change direction and do something different",
+         "stop a car from moving too fast",
+         "slow down or stop something from happening",
+         "try to make something happen"
+        ],
+        "correct_raw": "a",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "slow down or stop something from happening"
+         }
+        ],
+        "explanation": "This is a vocabulary and inference question. Refer to Text 1, paragraph 7: '... it was only after 1989 (Taylor's Version) went platinum in one week that label execs began frantically pumping the brakes.' To 'pump the brakes' means to slow down or stop something from happening."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. When were all of Taylor Swift's albums last on Spotify?",
+        "options": [
+         "2006",
+         "2014",
+         "2015",
+         "2020"
+        ],
+        "correct_raw": "P",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "2014"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 2, paragraph 1: 'Taylor Swift's entire catalogue is back on Spotify. Her first four albums haven't been available since November 2014.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 2. Complete the sentence, using a word from the text.",
+        "sets": [
+         {
+          "template": "• The situation with Taylor Swift and streaming platforms has been the biggest [[controversy]] of the paid streaming era.",
+          "blanks": [
+           {
+            "answer": "controversy",
+            "alternatives": [
+             "controversy"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 2, paragraph 1: 'It's the end of the biggest controversy of the paid streaming era.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What does the writer imply about Taylor Swift's past reasons for using only certain streaming platforms?",
+        "options": [
+         "She doesn't like the new start-ups.",
+         "She will only stream if she gets paid.",
+         "She is willing to stream to get musical exposure.",
+         "She uses the platforms most popular with her fans."
+        ],
+        "correct_raw": "P",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "She will only stream if she gets paid."
+         }
+        ],
+        "explanation": "This is an inference and thematic question. Refer to Text 2. The writer implies that Swift will only use streaming platforms if they pay her, stating that Apple 'agreed to pay royalties to everyone during its free trial' due to her demands. The following week, she announced via Twitter that 1989 would stream for the first time on Apple Music (alongside her back catalogue).'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 2. Complete the sentence, using words from the text.",
+        "sets": [
+         {
+          "template": "• Swift found it [[ironic]] that Apple responded to her criticism with [[humility]], whereas Spotify reacted like a corporate machine.",
+          "blanks": [
+           {
+            "answer": "ironic",
+            "alternatives": [
+             "ironic"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "humility",
+            "alternatives": [
+             "humility"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 2, paragraph 8: 'Apple treated me like I was a voice of a creative community that they actually cared about. And I found it really ironic that the multi-billion-dollar company reacted to criticism with humility, and the start-up with no cash flow reacted to criticism like a corporate machine.'"
+       },
+       {
+        "type": "polling",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Challenging",
+    "score": "100",
+    "description": "There are 12 questions. Answer all the questions correctly to get the best possible of 100%.",
+    "parts": [
+     {
+      "name": "Introduction",
+      "questions": [
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. How long was Swift's debut song able to stay on the Billboard 200?",
+        "options": [
+         "200 weeks",
+         "20 weeks",
+         "27 weeks",
+         "275 weeks"
+        ],
+        "correct_raw": "I",
+        "correct_decoded": "4",
+        "answers": [
+         {
+          "index": 4,
+          "text": "275 weeks"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 1, paragraph 2: '... her debut record was an immediate hit, remaining on the Billboard 200 for 275 weeks.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What does the term 'free fall' suggest about the music industry?",
+        "options": [
+         "It was declining sharply and was less profitable.",
+         "It was becoming more open and easier to get a hit.",
+         "People didn't want to buy albums anymore.",
+         "There was a big change to people's buying habits."
+        ],
+        "correct_raw": "c",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "It was declining sharply and was less profitable."
+         }
+        ],
+        "explanation": "This is an inference and vocabulary question. Refer to Text 1, paragraph 1: 'When Taylor Swift released her debut record in 2006, the music industry was in free fall. Record labels mourned \"the death of the album\" as downloads of individual songs outpaced CD sales for the first time.' 'Free fall' is a slang term that means to decline sharply."
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using a word from the text.",
+        "sets": [
+         {
+          "template": "• Young people were writing about their broken hearts and [[vulnerabilities]] in their blogs.",
+          "blanks": [
+           {
+            "answer": "vulnerabilities",
+            "alternatives": [
+             "vulnerabilities"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1, paragraph 2: 'This was the era of MySpace, Tumblr, and LiveJournal—a time when young people wore their broken hearts on their sleeves and wrote long blog entries about their own vulnerabilities.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What artist had an album that sold as much as Taylor Swift's 'Midnights' in its first week of release?",
+        "options": [
+         "Beyonce",
+         "Madonna",
+         "Taylor Swift",
+         "Shakira"
+        ],
+        "correct_raw": "a",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "Taylor Swift"
+         }
+        ],
+        "explanation": "This is a critical thinking question. Refer to Text 1, paragraph 3: 'When she released Midnights in 2022, the record sold 1.5 million copies in its first week, a feat that's so unprecedented during the digital age that the only other album to accomplish it is ... another Swift album: 1989 (Taylor's Version).' The answer is Taylor Swift. Her album 1989 was the only other album to hit the same number of sales in its first week."
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. Complete the sentence, using a word from the text.",
+        "sets": [
+         {
+          "template": "• Taylor Swift was not afraid to [[cast]] the widest net and try multiple styles and genres.",
+          "blanks": [
+           {
+            "answer": "cast",
+            "alternatives": [
+             "cast"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 1, paragraph 4: 'Swift was her own genre-jumping jukebox, jumping from one style to the next, unafraid to cast the widest net possible.'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 1. According to paragraph 6, decide whether the following statements are True (T), False (F) or Not Given (NG).",
+        "sets": [
+         {
+          "template": "(i) Scooter Braun sued Taylor Swift for rerecording the 1989 album. [[NG]]",
+          "blanks": [
+           {
+            "answer": "NG",
+            "alternatives": [
+             "NG"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "(ii) It was difficult for Swift to rerecord all her old records. [[NG]]",
+          "blanks": [
+           {
+            "answer": "NG",
+            "alternatives": [
+             "NG"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "(iii) The rerecorded albums all became No. 1 hits. [[T]]",
+          "blanks": [
+           {
+            "answer": "T",
+            "alternatives": [
+             "T"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         },
+         {
+          "template": "(iv) Taylor's Version of 1989 wasn't as successful as the original. [[F]]",
+          "blanks": [
+           {
+            "answer": "F",
+            "alternatives": [
+             "F"
+            ],
+            "selection": "T/F/NG"
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a true or false reference question. Refer to Text 1, paragraph 6: We are not told if Scooter Braun sued Taylor Swift for rerecording the 1989 album or how difficult it was for Swift to rerecord all her albums. The text says it 'sounded' like a painstaking process, but it doesn't specifically tell us if it was or not, so the answer to the first two questions is 'Not Given.' It's true that the rerecorded albums all became No. 1 hits, but it's not true that the new 1989 version was less successful – it actually outsold the original in its first week of release."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What is the meaning of the idiom 'pumping the brakes'?",
+        "options": [
+         "change direction and do something different",
+         "stop a car from moving too fast",
+         "slow down or stop something from happening",
+         "try to make something happen"
+        ],
+        "correct_raw": "a",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "slow down or stop something from happening"
+         }
+        ],
+        "explanation": "This is a vocabulary and inference question. Refer to Text 1, paragraph 7: '... it was only after 1989 (Taylor's Version) went platinum in one week that label execs began frantically pumping the brakes.' To 'pump the brakes' means to slow down or stop something from happening."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. When were all of Taylor Swift's albums last on Spotify?",
+        "options": [
+         "2006",
+         "2014",
+         "2015",
+         "2020"
+        ],
+        "correct_raw": "P",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "2014"
+         }
+        ],
+        "explanation": "This is a factual question. Refer to Text 2, paragraph 1: 'Taylor Swift's entire catalogue is back on Spotify. Her first four albums haven't been available since November 2014 ...'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 2. Complete the sentence, using a word from the text.",
+        "sets": [
+         {
+          "template": "• The situation with Taylor Swift and streaming platforms has been the biggest [[controversy]] of the paid streaming era.",
+          "blanks": [
+           {
+            "answer": "controversy",
+            "alternatives": [
+             "controversy"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 2, paragraph 1: 'It's the end of the biggest controversy of the paid streaming era.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What does the writer imply about Taylor Swift's past reasons for using only certain streaming platforms?",
+        "options": [
+         "She doesn't like the new start-ups.",
+         "She will only stream if she gets paid.",
+         "She is willing to stream to get musical exposure.",
+         "She uses the platforms most popular with her fans."
+        ],
+        "correct_raw": "P",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "She will only stream if she gets paid."
+         }
+        ],
+        "explanation": "This is an inference and thematic question. Refer to Text 2. The writer implies that Swift will only use streaming platforms if they pay her, stating that Apple 'agreed to pay royalties to everyone during its free trial' due to her demands. '... the following week, she announced via Twitter that 1989 would stream for the first time on Apple Music (alongside her back catalogue).'"
+       },
+       {
+        "type": "fillin",
+        "text": "Refer to Text 2. Complete the sentence, using words from the text.",
+        "sets": [
+         {
+          "template": "• Swift found it [[ironic]] that Apple responded to her criticism with [[humility]], whereas Spotify reacted like a corporate machine.",
+          "blanks": [
+           {
+            "answer": "ironic",
+            "alternatives": [
+             "ironic"
+            ],
+            "selection": null
+           },
+           {
+            "answer": "humility",
+            "alternatives": [
+             "humility"
+            ],
+            "selection": null
+           }
+          ]
+         }
+        ],
+        "explanation": "This is a reference question. Refer to Text 2, paragraph 8: 'Apple treated me like I was a voice of a creative community that they actually cared about. And I found it really ironic that the multi-billion-dollar company reacted to criticism with humility, and the start-up with no cash flow reacted to criticism like a corporate machine.'"
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What makes Taylor Swift such a powerful artist in the music industry?",
+        "options": [
+         "She has changed the music industry to fit her needs.",
+         "She has sold a lot of music and is worth millions of dollars.",
+         "She is a popular artist and has many fans.",
+         "She can rerecord records and still be popular."
+        ],
+        "correct_raw": "c",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "She has changed the music industry to fit her needs."
+         }
+        ],
+        "explanation": "This is an inference question. Refer to Text 1, paragraph 7: 'Swift hasn't just dominated the music industry during the past decade; she's shaped it to suit her own needs.' We can infer that what makes Taylor Swift so powerful is that she has been so powerful and so successful that she has been able to change the music industry. There are many other successful artists who have fans and make millions of dollars but they don't have the power to make the music industry change, as Swift has done."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 1. What is the purpose of the text?",
+        "options": [
+         "to inform the reader about Taylor Swift's influence in the music industry",
+         "to entertain the reader with stories of Taylor Swift",
+         "to persuade the reader to become a fan",
+         "to describe why she is so popular and why she has so many fans"
+        ],
+        "correct_raw": "c",
+        "correct_decoded": "1",
+        "answers": [
+         {
+          "index": 1,
+          "text": "to inform the reader about Taylor Swift's influence in the music industry"
+         }
+        ],
+        "explanation": "This is a thematic question. Refer to Text 1. The purpose of the text is to inform the reader about Taylor Swift's influence over the music industry. The writer gives us examples of her dominance over the past two decades and shows that she is still able to make a difference."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What is the writer's attitude to Taylor Swift's decisions with streaming platforms?",
+        "options": [
+         "cautious",
+         "angry",
+         "negative",
+         "positive"
+        ],
+        "correct_raw": "a",
+        "correct_decoded": "3",
+        "answers": [
+         {
+          "index": 3,
+          "text": "negative"
+         }
+        ],
+        "explanation": "This is a thematic and inference question. Refer to Text 2. We can infer that the writer's stance is negative about the way that Taylor Swift has dealt with streaming platforms. The writer describes her as 'watery', 'odd' and 'conflicting'. None of these are very positive ways to describe someone."
+       },
+       {
+        "type": "smc",
+        "text": "Refer to Text 2. What is meant by the term 'watery' in the sentence, 'as a symbol for the rights of artist in the digital age, she's a watery one at best'?",
+        "options": [
+         "willing to change",
+         "weak and changeable",
+         "strong and powerful",
+         "transforming"
+        ],
+        "correct_raw": "P",
+        "correct_decoded": "2",
+        "answers": [
+         {
+          "index": 2,
+          "text": "weak and changeable"
+         }
+        ],
+        "explanation": "This is a vocabulary and inference question. Refer to Text 2, paragraph 10: 'She was always going to surrender, and as a symbol for the rights of artists in the digital age, she's a watery one at best.' 'Watery' is a word used to metaphorically something as rather weak, as if it has been 'watered down', and so is not at full strength. It suggests a person who is weak and changeable."
+       },
+       {
+        "type": "polling",
+        "text": ""
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "course_base": "https://lms1.wiseman.com.hk/lms/course/eb/lessons/celebfluence/eb05_a_phenomenal_era_taylor_swift_reading/",
+  "config": {
+   "translator": "eb2018",
+   "languages": [
+    "en"
+   ],
+   "skin": "skin-eb2023",
+   "courseXml": "course/course_pc.exml",
+   "allowMoveSplit": true,
+   "showDictionary": true,
+   "showUploadRecord": true,
+   "dictionaryApi": "https://dictionary.wiseman.com.hk/api/$language/$phrase"
+  }
+ }
+}
