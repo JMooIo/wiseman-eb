@@ -10,3 +10,5 @@ _st.js
 # 旧的探索脚本与产物
 out/
 *.log
+
+.wrangler/
